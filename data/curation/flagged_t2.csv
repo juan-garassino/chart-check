@@ -1,0 +1,54 @@
+key,site,misleading,p,labels
+r1862,i.imgur.com,0,0.9987311959266663,
+r0278,raw.githubusercontent.com,1,0.003144128480926156,dual axis
+r0122,raw.githubusercontent.com,1,0.004274693783372641,3d
+r1991,i.imgur.com,0,0.9951438903808594,
+r2555,i.redd.it,0,0.994128942489624,
+r2477,i.redd.it,0,0.9850317239761353,
+r1362,i.imgur.com,1,0.01573677733540535,dual axis;inappropriate use of line chart
+r1526,i.redd.it,1,0.01827022060751915,inconsistent tick intervals
+r2116,i.redd.it,0,0.9774795174598694,
+r1857,i.imgur.com,0,0.9687215089797974,
+r1793,i.imgur.com,0,0.9683892726898193,
+r1403,i.imgur.com,1,0.0330391488969326,inconsistent tick intervals
+r0039,raw.githubusercontent.com,1,0.03345276415348053,dual axis
+r2599,media.economist.com,0,0.9642434120178223,
+r2051,i.redd.it,0,0.9642207622528076,
+r2277,i.redd.it,0,0.9616576433181763,
+r1722,i.redd.it,1,0.03979127109050751,inappropriate use of line chart
+r1432,pbs.twimg.com,1,0.04484958574175835,inconsistent tick intervals
+r1814,i.imgur.com,0,0.9497941136360168,
+r1342,i.imgur.com,1,0.050394315272569656,3d
+r1329,i.imgur.com,1,0.05354663357138634,truncated axis
+r0274,raw.githubusercontent.com,1,0.054204314947128296,discretized continuous variable
+r1721,i.redd.it,1,0.05447869747877121,inappropriate use of line chart
+r2232,i.redd.it,0,0.9408169388771057,
+r1375,i.redditmedia.com,1,0.06449119001626968,discretized continuous variable;inconsistent binning size
+r2557,i.redd.it,0,0.9337849020957947,
+r1828,www.guttmacher.org,0,0.9318844079971313,
+r2373,i.redd.it,0,0.9132388830184937,
+r1785,i.redd.it,1,0.08866418153047562,discretized continuous variable
+r2594,i.imgur.com,0,0.9096333980560303,
+r1424,i.redd.it,1,0.09079888463020325,truncated axis
+r1811,cdn.static-economist.com,0,0.9046456217765808,
+r1673,i.redd.it,1,0.09646274894475937,discretized continuous variable
+r1692,i.redd.it,1,0.09772910177707672,inappropriate use of line chart;truncated axis
+r1387,media.breitbart.com,1,0.10145009309053421,dual axis;truncated axis
+r1045,64.media.tumblr.com,1,0.10847876965999603,misrepresentation
+r2415,i.redd.it,0,0.8915201425552368,
+r0318,raw.githubusercontent.com,1,0.10928221791982651,truncated axis
+r1826,i.imgur.com,0,0.8830409049987793,
+r2267,i.redd.it,0,0.8828485608100891,
+r1842,cdn.static-economist.com,0,0.8789547681808472,
+r2421,i.redd.it,0,0.8787950873374939,
+r1855,i.imgur.com,0,0.8785577416419983,
+r0267,raw.githubusercontent.com,1,0.1275762915611267,discretized continuous variable
+r1790,i.imgur.com,1,0.12873220443725586,discretized continuous variable
+r1797,i.imgur.com,0,0.8655640482902527,
+r1688,i.imgur.com,1,0.13756340742111206,inappropriate item order
+r0275,raw.githubusercontent.com,1,0.13828276097774506,misrepresentation
+r2151,i.redd.it,0,0.8609563112258911,
+r0160,raw.githubusercontent.com,1,0.14135918021202087,dual axis
+r2214,i.imgur.com,0,0.8554062247276306,
+r0094,raw.githubusercontent.com,1,0.14832086861133575,dual axis
+r1426,i.redd.it,1,0.14935530722141266,dual axis

@@ -1,0 +1,2306 @@
+{
+ "t1": {
+  "E0 dummy (label rates)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.0,
+     "hit_at_2": 0.6305555555555555,
+     "binary_roc_auc": 0.5,
+     "reddit_roc_auc": 0.5
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.0,
+     "hit_at_2": 0.6305555555555555,
+     "binary_roc_auc": 0.5,
+     "reddit_roc_auc": 0.5
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.0,
+     "hit_at_2": 0.6305555555555555,
+     "binary_roc_auc": 0.5,
+     "reddit_roc_auc": 0.5
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "website only (no image)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.7576388888888889,
+     "hit_at_2": 0.6916666666666667,
+     "binary_roc_auc": 0.8755721212919079,
+     "reddit_roc_auc": 0.5
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.7576388888888889,
+     "hit_at_2": 0.6916666666666667,
+     "binary_roc_auc": 0.8755721212919079,
+     "reddit_roc_auc": 0.5
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.7576388888888889,
+     "hit_at_2": 0.6916666666666667,
+     "binary_roc_auc": 0.8755721212919079,
+     "reddit_roc_auc": 0.5
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E8 fine-tuned small CNN from scratch, synthetic pretraining": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.4340277777777778,
+     "hit_at_2": 0.39444444444444443,
+     "binary_roc_auc": 0.7239259698086712,
+     "reddit_roc_auc": 0.6604387043870439
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.12569444444444444,
+     "hit_at_2": 0.58125,
+     "binary_roc_auc": 0.5888631077760225,
+     "reddit_roc_auc": 0.5864042640426403
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.12569444444444444,
+     "hit_at_2": 0.58125,
+     "binary_roc_auc": 0.5888631077760225,
+     "reddit_roc_auc": 0.5864042640426403
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.300798269160903,
+      "ci95": [
+       -0.3444550597787572,
+       -0.24095074431716637
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.1844875063473615,
+      "ci95": [
+       0.15385260113050322,
+       0.22110616477799083
+      ],
+      "beats": true
+     },
+     "binary_roc_auc": {
+      "diff": -0.13488276835039661,
+      "ci95": [
+       -0.1600029770087782,
+       -0.10857009950143133
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.07195721566754941,
+      "ci95": [
+       -0.11325540600496023,
+       -0.031983146424945985
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.300798269160903,
+      "ci95": [
+       -0.3444550597787572,
+       -0.24095074431716637
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.1844875063473615,
+      "ci95": [
+       0.15385260113050322,
+       0.22110616477799083
+      ],
+      "beats": true
+     },
+     "binary_roc_auc": {
+      "diff": -0.13488276835039661,
+      "ci95": [
+       -0.1600029770087782,
+       -0.10857009950143133
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.07195721566754941,
+      "ci95": [
+       -0.11325540600496023,
+       -0.031983146424945985
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E1 real only: effb0": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.5743055555555555,
+     "hit_at_2": 0.7409722222222223,
+     "binary_roc_auc": 0.8278518299104793,
+     "reddit_roc_auc": 0.7980565805658058
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.5819444444444445,
+     "hit_at_2": 0.7430555555555556,
+     "binary_roc_auc": 0.831566504300509,
+     "reddit_roc_auc": 0.7981467814678147
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.5763888888888888,
+     "hit_at_2": 0.7430555555555556,
+     "binary_roc_auc": 0.8268353958223627,
+     "reddit_roc_auc": 0.7933415334153342
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.009952011896492353,
+      "ci95": [
+       -0.013053982465781853,
+       0.035008605001170985
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0021318709107250853,
+      "ci95": [
+       -0.0013821700069108767,
+       0.006250162654521841
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0037898971926574915,
+      "ci95": [
+       0.0012358937196747495,
+       0.006308855198035327
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.00017019748682985835,
+      "ci95": [
+       -0.004419763160813741,
+       0.00434727812763902
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0067133869391330266,
+      "ci95": [
+       -0.02427447453657499,
+       0.04474161162123908
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0023806831089523053,
+      "ci95": [
+       -0.0061213931482274496,
+       0.011102277321115753
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.0008058647722241041,
+      "ci95": [
+       -0.0060015025892262265,
+       0.004425635261135799
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.004644810512704859,
+      "ci95": [
+       -0.012369904079826041,
+       0.003008474500554174
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E1 real only: siglip_so400m + clip_l336": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8583333333333333,
+     "hit_at_2": 0.7729166666666667,
+     "binary_roc_auc": 0.9477460724942953,
+     "reddit_roc_auc": 0.9458466584665847
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8597222222222223,
+     "hit_at_2": 0.7743055555555556,
+     "binary_roc_auc": 0.9479567096717572,
+     "reddit_roc_auc": 0.9451414514145142
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.8340277777777778,
+     "hit_at_2": 0.7701388888888889,
+     "binary_roc_auc": 0.9422925443215727,
+     "reddit_roc_auc": 0.9363017630176302
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.0014422357426253992,
+      "ci95": [
+       -0.016356006341815756,
+       0.011388697450034492
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0014193447825616068,
+      "ci95": [
+       -0.0020722056165965314,
+       0.004934877856532993
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.00022040376008046646,
+      "ci95": [
+       -0.0007383065334997275,
+       0.001175916034404636
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0006464941955946579,
+      "ci95": [
+       -0.002680703526258807,
+       0.0016382039309254211
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.025090749407817383,
+      "ci95": [
+       -0.049946590538214014,
+       -0.004824803435914483
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.0030658730409352255,
+      "ci95": [
+       -0.013065022897880196,
+       0.006170829842865486
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.005440207462315739,
+      "ci95": [
+       -0.007977759411487987,
+       -0.0025383986654418525
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.009392014695534186,
+      "ci95": [
+       -0.01495524067627078,
+       -0.004256609052192888
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E8 fine-tuned EfficientNetB3 300 px, synthetic pretraining, website-balanced": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.5722222222222222,
+     "hit_at_2": 0.6756944444444445,
+     "binary_roc_auc": 0.844827869931543,
+     "reddit_roc_auc": 0.8185075850758509
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.5597222222222222,
+     "hit_at_2": 0.6958333333333333,
+     "binary_roc_auc": 0.8354665832894506,
+     "reddit_roc_auc": 0.8006642066420664
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.5597222222222222,
+     "hit_at_2": 0.6958333333333333,
+     "binary_roc_auc": 0.8354665832894506,
+     "reddit_roc_auc": 0.8006642066420664
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.01914622971150636,
+      "ci95": [
+       -0.09195482403901296,
+       0.05711565760849525
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.019521324782528306,
+      "ci95": [
+       -0.005325642993291617,
+       0.045016268755210115
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.009753923238734648,
+      "ci95": [
+       -0.0263844910420428,
+       0.004909462229979421
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.018258652157414998,
+      "ci95": [
+       -0.04683897048521938,
+       0.008605748511587593
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.01914622971150636,
+      "ci95": [
+       -0.09195482403901296,
+       0.05711565760849525
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.019521324782528306,
+      "ci95": [
+       -0.005325642993291617,
+       0.045016268755210115
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.009753923238734648,
+      "ci95": [
+       -0.0263844910420428,
+       0.004909462229979421
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.018258652157414998,
+      "ci95": [
+       -0.04683897048521938,
+       0.008605748511587593
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E8 fine-tuned EfficientNetB0, synthetic pretraining": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.6048611111111111,
+     "hit_at_2": 0.7354166666666667,
+     "binary_roc_auc": 0.8586789099526067,
+     "reddit_roc_auc": 0.8205617056170561
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.6111111111111112,
+     "hit_at_2": 0.7284722222222222,
+     "binary_roc_auc": 0.8654768957345973,
+     "reddit_roc_auc": 0.8274620746207462
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.6111111111111112,
+     "hit_at_2": 0.7284722222222222,
+     "binary_roc_auc": 0.8654768957345973,
+     "reddit_roc_auc": 0.8274620746207462
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.007592610102558641,
+      "ci95": [
+       -0.061417061034364825,
+       0.07793203335718606
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.006799040090401407,
+      "ci95": [
+       -0.026514373716632435,
+       0.012691049090431276
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.006720639218102772,
+      "ci95": [
+       -0.005339936124168376,
+       0.01890029709780578
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.006237987671070021,
+      "ci95": [
+       -0.016444509120590037,
+       0.02892058206572839
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.007592610102558641,
+      "ci95": [
+       -0.061417061034364825,
+       0.07793203335718606
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.006799040090401407,
+      "ci95": [
+       -0.026514373716632435,
+       0.012691049090431276
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.006720639218102772,
+      "ci95": [
+       -0.005339936124168376,
+       0.01890029709780578
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.006237987671070021,
+      "ci95": [
+       -0.016444509120590037,
+       0.02892058206572839
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E14a curated labels (near-duplicates merged)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8583333333333333,
+     "hit_at_2": 0.7729166666666667,
+     "binary_roc_auc": 0.9477460724942953,
+     "reddit_roc_auc": 0.9458466584665847
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8597222222222223,
+     "hit_at_2": 0.7743055555555556,
+     "binary_roc_auc": 0.9479567096717572,
+     "reddit_roc_auc": 0.9451414514145142
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.8340277777777778,
+     "hit_at_2": 0.7701388888888889,
+     "binary_roc_auc": 0.9422925443215727,
+     "reddit_roc_auc": 0.9363017630176302
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.0014422357426253992,
+      "ci95": [
+       -0.016356006341815756,
+       0.011388697450034492
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0014193447825616068,
+      "ci95": [
+       -0.0020722056165965314,
+       0.004934877856532993
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.00022040376008046646,
+      "ci95": [
+       -0.0007383065334997275,
+       0.001175916034404636
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0006464941955946579,
+      "ci95": [
+       -0.002680703526258807,
+       0.0016382039309254211
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.025090749407817383,
+      "ci95": [
+       -0.049946590538214014,
+       -0.004824803435914483
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.0030658730409352255,
+      "ci95": [
+       -0.013065022897880196,
+       0.006170829842865486
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.005440207462315739,
+      "ci95": [
+       -0.007977759411487987,
+       -0.0025383986654418525
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.009392014695534186,
+      "ci95": [
+       -0.01495524067627078,
+       -0.004256609052192888
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E14b curated labels + likely mislabelled left out": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8472222222222222,
+     "hit_at_2": 0.7736111111111111,
+     "binary_roc_auc": 0.9494059373354398,
+     "reddit_roc_auc": 0.9501599015990161
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8458333333333333,
+     "hit_at_2": 0.7743055555555556,
+     "binary_roc_auc": 0.9510625109706863,
+     "reddit_roc_auc": 0.9504223042230423
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.85,
+     "hit_at_2": 0.7715277777777778,
+     "binary_roc_auc": 0.9494926057574162,
+     "reddit_roc_auc": 0.9488068880688808
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.005399121370135533,
+      "ci95": [
+       -0.01107036061320891,
+       0.01945213407282371
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0007497991548517728,
+      "ci95": [
+       -0.00451061592754336,
+       0.00559936846724023
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0016254840754940303,
+      "ci95": [
+       0.0003107109337063624,
+       0.0033725849582470586
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0002375421272827516,
+      "ci95": [
+       -0.0022407904885522025,
+       0.0027144202176154035
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.005594879339660041,
+      "ci95": [
+       -0.011294053897372005,
+       0.023298576423576425
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.0025079249342868613,
+      "ci95": [
+       -0.01173899271460247,
+       0.00554866236916569
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 2.717294383305517e-05,
+      "ci95": [
+       -0.002072130708193656,
+       0.0026531069038863734
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0013074305175550672,
+      "ci95": [
+       -0.00597852534829772,
+       0.003159231994659841
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E17 LLM zero-shot (Claude Haiku 5.5, no training)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.6006944444444444,
+     "hit_at_2": 0.8458333333333333,
+     "binary_roc_auc": 0.7888828550114096,
+     "reddit_roc_auc": 0.7672160721607215
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.6006944444444444,
+     "hit_at_2": 0.8458333333333333,
+     "binary_roc_auc": 0.7888828550114096,
+     "reddit_roc_auc": 0.7672160721607215
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.6006944444444444,
+     "hit_at_2": 0.8458333333333333,
+     "binary_roc_auc": 0.7888828550114096,
+     "reddit_roc_auc": 0.7672160721607215
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E18 image embedding + LLM chart facts": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.9076388888888889,
+     "hit_at_2": 0.8645833333333334,
+     "binary_roc_auc": 0.9674351632438125,
+     "reddit_roc_auc": 0.9639032390323903
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.9076388888888889,
+     "hit_at_2": 0.8638888888888889,
+     "binary_roc_auc": 0.9678218799368089,
+     "reddit_roc_auc": 0.9634850348503485
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.8881944444444444,
+     "hit_at_2": 0.8569444444444444,
+     "binary_roc_auc": 0.9639629410215902,
+     "reddit_roc_auc": 0.9575071750717508
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0008084613741250102,
+      "ci95": [
+       -0.01052613512547875,
+       0.014776324820798038
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.0005561831491636086,
+      "ci95": [
+       -0.0027954488740607047,
+       0.0014147527208706403
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0004127725581114265,
+      "ci95": [
+       -0.0004753455095784703,
+       0.0015571410504186224
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0003508907999901112,
+      "ci95": [
+       -0.0029965995418122253,
+       0.0025338418806246515
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.01733044490262813,
+      "ci95": [
+       -0.0345073080466986,
+       -0.00032736044107514083
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.007516937980556954,
+      "ci95": [
+       -0.014630850247611023,
+       -0.00032713498622595385
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.003422075346539027,
+      "ci95": [
+       -0.005973336637435872,
+       -0.0010431972008004974
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.006298058621593297,
+      "ci95": [
+       -0.012558820933613744,
+       -0.0013172792908478974
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E15 stacked: E14b | E8": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8555555555555555,
+     "hit_at_2": 0.8090277777777778,
+     "binary_roc_auc": 0.9526971432332807,
+     "reddit_roc_auc": 0.9531529315293154
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8666666666666667,
+     "hit_at_2": 0.8076388888888889,
+     "binary_roc_auc": 0.9563207609268036,
+     "reddit_roc_auc": 0.9549815498154982
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.8680555555555556,
+     "hit_at_2": 0.8090277777777778,
+     "binary_roc_auc": 0.954914318939793,
+     "reddit_roc_auc": 0.9539647396473965
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.013075459775315454,
+      "ci95": [
+       -0.002437486180626788,
+       0.02823706742792939
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.001873600913360937,
+      "ci95": [
+       -0.01526757216175322,
+       0.011172991602273693
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0035797146375225073,
+      "ci95": [
+       0.0017153043997758383,
+       0.0059249022824496315
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0018181806536502032,
+      "ci95": [
+       -0.001967176938040088,
+       0.005325973642302508
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.013599243121366011,
+      "ci95": [
+       -0.004207092562224601,
+       0.03074881822088523
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.00042975944614424404,
+      "ci95": [
+       -0.015624175856964352,
+       0.014080308531294689
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.002171987331493095,
+      "ci95": [
+       4.681784204766118e-05,
+       0.004736676478670054
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0009003982252104233,
+      "ci95": [
+       -0.00396673821481906,
+       0.0051774896402428045
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E19 stacked with the LLM: E14b | E8 | E17 | E18": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.9145833333333333,
+     "hit_at_2": 0.8881944444444444,
+     "binary_roc_auc": 0.9703884720028085,
+     "reddit_roc_auc": 0.967790077900779
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.91875,
+     "hit_at_2": 0.8930555555555556,
+     "binary_roc_auc": 0.9724657714586624,
+     "reddit_roc_auc": 0.969520295202952
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.9138888888888889,
+     "hit_at_2": 0.8868055555555555,
+     "binary_roc_auc": 0.9706429919255748,
+     "reddit_roc_auc": 0.9671094710947109
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0034529868567297907,
+      "ci95": [
+       -0.006169043025315735,
+       0.012450673343691444
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0046407129067409245,
+      "ci95": [
+       -0.0034259910860896135,
+       0.012435890827556036
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0020577462848354535,
+      "ci95": [
+       0.0009624915033782655,
+       0.0034263168275831656
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.001755653228535812,
+      "ci95": [
+       -0.0005142780679775082,
+       0.004251066110562293
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0005097606833253325,
+      "ci95": [
+       -0.013204564964904297,
+       0.011693671380596158
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.0018312941064104837,
+      "ci95": [
+       -0.010759232428061188,
+       0.008404281143109276
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0002467446874569342,
+      "ci95": [
+       -0.001331725339590345,
+       0.0022711244628383694
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0005842138587048521,
+      "ci95": [
+       -0.004371595414658253,
+       0.0032235038436823093
+      ],
+      "beats": false
+     }
+    }
+   }
+  }
+ },
+ "t2": {
+  "E0 dummy (label rates)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.0,
+     "hit_at_2": 0.6263736263736264,
+     "binary_roc_auc": 0.5,
+     "reddit_roc_auc": 0.5
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.0,
+     "hit_at_2": 0.6263736263736264,
+     "binary_roc_auc": 0.5,
+     "reddit_roc_auc": 0.5
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.0,
+     "hit_at_2": 0.6263736263736264,
+     "binary_roc_auc": 0.5,
+     "reddit_roc_auc": 0.5
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "website only (no image)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.7637362637362637,
+     "hit_at_2": 0.695054945054945,
+     "binary_roc_auc": 0.881607316733899,
+     "reddit_roc_auc": 0.5
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.7637362637362637,
+     "hit_at_2": 0.695054945054945,
+     "binary_roc_auc": 0.8814334399777438,
+     "reddit_roc_auc": 0.5
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.7637362637362637,
+     "hit_at_2": 0.695054945054945,
+     "binary_roc_auc": 0.881607316733899,
+     "reddit_roc_auc": 0.5
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.00016810383538793346,
+      "ci95": [
+       -0.0005618844619679541,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E8 fine-tuned small CNN from scratch, synthetic pretraining": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.5357142857142857,
+     "hit_at_2": 0.5796703296703297,
+     "binary_roc_auc": 0.8474579218250105,
+     "reddit_roc_auc": 0.8298471440064361
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.3269230769230769,
+     "hit_at_2": 0.6565934065934066,
+     "binary_roc_auc": 0.7788461538461537,
+     "reddit_roc_auc": 0.7799007776883884
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.3269230769230769,
+     "hit_at_2": 0.6565934065934066,
+     "binary_roc_auc": 0.7788461538461537,
+     "reddit_roc_auc": 0.7799007776883884
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.21686872118504216,
+      "ci95": [
+       -0.3522408063801507,
+       -0.08216013862551498
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.07694111755491467,
+      "ci95": [
+       0.019268375566694165,
+       0.13901915287329522
+      ],
+      "beats": true
+     },
+     "binary_roc_auc": {
+      "diff": -0.06910214371892724,
+      "ci95": [
+       -0.10011338486098095,
+       -0.03695411694962991
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.051355124864340705,
+      "ci95": [
+       -0.10590945512820518,
+       0.0021406145568231122
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.21686872118504216,
+      "ci95": [
+       -0.3522408063801507,
+       -0.08216013862551498
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.07694111755491467,
+      "ci95": [
+       0.019268375566694165,
+       0.13901915287329522
+      ],
+      "beats": true
+     },
+     "binary_roc_auc": {
+      "diff": -0.06910214371892724,
+      "ci95": [
+       -0.10011338486098095,
+       -0.03695411694962991
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.051355124864340705,
+      "ci95": [
+       -0.10590945512820518,
+       0.0021406145568231122
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E1 real only: effb0": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.7005494505494505,
+     "hit_at_2": 0.771978021978022,
+     "binary_roc_auc": 0.8912227013492837,
+     "reddit_roc_auc": 0.8744971842316974
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.6923076923076923,
+     "hit_at_2": 0.7747252747252747,
+     "binary_roc_auc": 0.889814299624426,
+     "reddit_roc_auc": 0.8702064896755163
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.7032967032967034,
+     "hit_at_2": 0.7664835164835165,
+     "binary_roc_auc": 0.8852761162887745,
+     "reddit_roc_auc": 0.8660498793242156
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.00494143086277836,
+      "ci95": [
+       -0.04116142799078716,
+       0.02767591411564622
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0027580008537682102,
+      "ci95": [
+       0.0,
+       0.008800536649552401
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.001369261172878726,
+      "ci95": [
+       -0.004003794928773649,
+       0.0013773632189414803
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.004555245272630374,
+      "ci95": [
+       -0.011401786406371777,
+       0.001162500851813199
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.013960571478081463,
+      "ci95": [
+       -0.0669468676246527,
+       0.037245553359683735
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.005504648146822254,
+      "ci95": [
+       -0.02573790569503982,
+       0.011237621809287068
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.006043715520524109,
+      "ci95": [
+       -0.012116589582960007,
+       -0.0009464227246450218
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.008507824745873258,
+      "ci95": [
+       -0.02004569180837873,
+       0.0014668119615271027
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E8 fine-tuned EfficientNetB3 300 px, synthetic pretraining, website-balanced": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.717032967032967,
+     "hit_at_2": 0.7802197802197802,
+     "binary_roc_auc": 0.9015683683405201,
+     "reddit_roc_auc": 0.8739608474121748
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.7005494505494505,
+     "hit_at_2": 0.782967032967033,
+     "binary_roc_auc": 0.8924746139936013,
+     "reddit_roc_auc": 0.8845534995977474
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.7005494505494505,
+     "hit_at_2": 0.782967032967033,
+     "binary_roc_auc": 0.8924746139936013,
+     "reddit_roc_auc": 0.8845534995977474
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.008777841967075916,
+      "ci95": [
+       -0.2852473702246856,
+       0.14919155625421052
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0032367160315404336,
+      "ci95": [
+       -0.03386743314488984,
+       0.047173865619546215
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.008868009148120332,
+      "ci95": [
+       -0.03890055053235994,
+       0.01909568324600986
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.011420132259864973,
+      "ci95": [
+       -0.03310391175380046,
+       0.059771143354744594
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.008777841967075916,
+      "ci95": [
+       -0.2852473702246856,
+       0.14919155625421052
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0032367160315404336,
+      "ci95": [
+       -0.03386743314488984,
+       0.047173865619546215
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.008868009148120332,
+      "ci95": [
+       -0.03890055053235994,
+       0.01909568324600986
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.011420132259864973,
+      "ci95": [
+       -0.03310391175380046,
+       0.059771143354744594
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E8 fine-tuned EfficientNetB0, synthetic pretraining": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.7417582417582418,
+     "hit_at_2": 0.7774725274725275,
+     "binary_roc_auc": 0.9071671998887187,
+     "reddit_roc_auc": 0.8663180477339769
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.771978021978022,
+     "hit_at_2": 0.7637362637362637,
+     "binary_roc_auc": 0.9271456391709555,
+     "reddit_roc_auc": 0.9002413515687852
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.771978021978022,
+     "hit_at_2": 0.7637362637362637,
+     "binary_roc_auc": 0.9271456391709555,
+     "reddit_roc_auc": 0.9002413515687852
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.05187677039455456,
+      "ci95": [
+       -0.065165709235528,
+       0.17717775634844096
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.012855890496773489,
+      "ci95": [
+       -0.051868206521739124,
+       0.023589865052222932
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.020517556464349853,
+      "ci95": [
+       0.00191544800223441,
+       0.03887239265964615
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0362937452234504,
+      "ci95": [
+       -0.0012536464891218734,
+       0.0749002196507018
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.05187677039455456,
+      "ci95": [
+       -0.065165709235528,
+       0.17717775634844096
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.012855890496773489,
+      "ci95": [
+       -0.051868206521739124,
+       0.023589865052222932
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.020517556464349853,
+      "ci95": [
+       0.00191544800223441,
+       0.03887239265964615
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0362937452234504,
+      "ci95": [
+       -0.0012536464891218734,
+       0.0749002196507018
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E14a curated labels (near-duplicates merged)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8846153846153846,
+     "hit_at_2": 0.8269230769230769,
+     "binary_roc_auc": 0.9612080957017666,
+     "reddit_roc_auc": 0.940734781442746
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8873626373626373,
+     "hit_at_2": 0.8296703296703297,
+     "binary_roc_auc": 0.9613819724579218,
+     "reddit_roc_auc": 0.9388576025744167
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.7994505494505495,
+     "hit_at_2": 0.8214285714285714,
+     "binary_roc_auc": 0.9494714146612881,
+     "reddit_roc_auc": 0.9231697506033789
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0034252619777395813,
+      "ci95": [
+       -0.016601239669421432,
+       0.02729570564936415
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.002735233608382419,
+      "ci95": [
+       -0.0055500407836619105,
+       0.011235955056179803
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.000215560347381664,
+      "ci95": [
+       -0.0015756721731458422,
+       0.001833084021679813
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0019240637415928856,
+      "ci95": [
+       -0.005774502361673262,
+       0.0013098672257738472
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.06358538480364241,
+      "ci95": [
+       -0.1411317567567568,
+       0.03168010142294881
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.006200162207507831,
+      "ci95": [
+       -0.0410958904109589,
+       0.0257115178558323
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.012171004808524304,
+      "ci95": [
+       -0.023849409805607305,
+       0.0004990972816105717
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.018751547937820565,
+      "ci95": [
+       -0.04573449337121217,
+       0.00543962944088523
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E14b curated labels + likely mislabelled left out": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8653846153846154,
+     "hit_at_2": 0.8241758241758241,
+     "binary_roc_auc": 0.9611385449993045,
+     "reddit_roc_auc": 0.9371145079109681
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8818681318681318,
+     "hit_at_2": 0.8214285714285714,
+     "binary_roc_auc": 0.9631381276950898,
+     "reddit_roc_auc": 0.9364440868865648
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.8489010989010989,
+     "hit_at_2": 0.8324175824175825,
+     "binary_roc_auc": 0.9504625121713729,
+     "reddit_roc_auc": 0.9178063824081524
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.009106165499671883,
+      "ci95": [
+       -0.042101022838727735,
+       0.04824235501278899
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.002249668761086397,
+      "ci95": [
+       -0.014088921687655276,
+       0.008415753942026215
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0019452032729957503,
+      "ci95": [
+       -0.0014188203594975883,
+       0.004975301018833038
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0009192696925459169,
+      "ci95": [
+       -0.00844008123134327,
+       0.006097105508870131
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.03060997750918812,
+      "ci95": [
+       -0.09214092140921415,
+       0.03900294847920545
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.006809023693858913,
+      "ci95": [
+       -0.02237923102201775,
+       0.03683881064162748
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.011284437241296658,
+      "ci95": [
+       -0.02327538510173161,
+       0.0004298377787233259
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.02067187910094987,
+      "ci95": [
+       -0.04640662796323183,
+       -0.00032037706611569864
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E17 LLM zero-shot (Claude Haiku 5.5, no training)": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.5604395604395604,
+     "hit_at_2": 0.8461538461538461,
+     "binary_roc_auc": 0.7959817081652524,
+     "reddit_roc_auc": 0.7624027889514616
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.5604395604395604,
+     "hit_at_2": 0.8461538461538461,
+     "binary_roc_auc": 0.7959817081652524,
+     "reddit_roc_auc": 0.7624027889514616
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.5604395604395604,
+     "hit_at_2": 0.8461538461538461,
+     "binary_roc_auc": 0.7959817081652524,
+     "reddit_roc_auc": 0.7624027889514616
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E18 image embedding + LLM chart facts": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.9093406593406593,
+     "hit_at_2": 0.8983516483516484,
+     "binary_roc_auc": 0.9734316316594797,
+     "reddit_roc_auc": 0.9545454545454545
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.9120879120879121,
+     "hit_at_2": 0.8928571428571429,
+     "binary_roc_auc": 0.9740923633328696,
+     "reddit_roc_auc": 0.95360686511129
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.9175824175824175,
+     "hit_at_2": 0.8846153846153846,
+     "binary_roc_auc": 0.9674502712477396,
+     "reddit_roc_auc": 0.9431482971305981
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.0008472282241308482,
+      "ci95": [
+       -0.02465263793797826,
+       0.020688233137829914
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.005555028642422767,
+      "ci95": [
+       -0.014331223264940796,
+       0.0
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.0006710487371369804,
+      "ci95": [
+       -0.0008097073424502748,
+       0.002041947475808339
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0009484744988533752,
+      "ci95": [
+       -0.004508530196964611,
+       0.002471379950495078
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.012791633583187358,
+      "ci95": [
+       -0.09527489818585708,
+       0.03354950483459363
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.013729804299684477,
+      "ci95": [
+       -0.034202864337425226,
+       0.010841656874265537
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.006177375896021613,
+      "ci95": [
+       -0.013446590444024284,
+       0.0017676928245546248
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.011771627107008726,
+      "ci95": [
+       -0.02758302895021643,
+       0.003069717417484733
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E15 stacked: E14b | E8": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.8846153846153846,
+     "hit_at_2": 0.8681318681318682,
+     "binary_roc_auc": 0.9655897899568785,
+     "reddit_roc_auc": 0.943952802359882
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.8956043956043956,
+     "hit_at_2": 0.8626373626373627,
+     "binary_roc_auc": 0.9710842954513841,
+     "reddit_roc_auc": 0.9489139179404666
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.8653846153846154,
+     "hit_at_2": 0.8598901098901099,
+     "binary_roc_auc": 0.9636249826123244,
+     "reddit_roc_auc": 0.9380530973451328
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.017813295655560165,
+      "ci95": [
+       -0.025217937149358507,
+       0.05063679245283018
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.004863977119007893,
+      "ci95": [
+       -0.029403409090909036,
+       0.021600711038582576
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.005523728838807777,
+      "ci95": [
+       0.0014155316765970178,
+       0.009962364095776452
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.0050491973530037,
+      "ci95": [
+       -0.004915378227687936,
+       0.014735871429310285
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.007061704580512586,
+      "ci95": [
+       -0.05162532128670454,
+       0.04952881478796659
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.007594359354992419,
+      "ci95": [
+       -0.032876712328767155,
+       0.01698319327731088
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.002305288289187426,
+      "ci95": [
+       -0.012301053296948954,
+       0.006543810699720505
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.006448309125447224,
+      "ci95": [
+       -0.027981899998726578,
+       0.010865110185748353
+      ],
+      "beats": false
+     }
+    }
+   }
+  },
+  "E19 stacked with the LLM: E14b | E8 | E17 | E18": {
+   "scores": {
+    "v1": {
+     "recall_at_10pct_false_alarms": 0.9203296703296703,
+     "hit_at_2": 0.9148351648351648,
+     "binary_roc_auc": 0.9786131589929058,
+     "reddit_roc_auc": 0.9580316438723517
+    },
+    "v2": {
+     "recall_at_10pct_false_alarms": 0.9175824175824175,
+     "hit_at_2": 0.9038461538461539,
+     "binary_roc_auc": 0.9799520100153012,
+     "reddit_roc_auc": 0.9573612228479484
+    },
+    "v3": {
+     "recall_at_10pct_false_alarms": 0.9230769230769231,
+     "hit_at_2": 0.8928571428571429,
+     "binary_roc_auc": 0.9748052580331061,
+     "reddit_roc_auc": 0.9519978546527219
+    }
+   },
+   "paired": {
+    "v2 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.0015654077647580503,
+      "ci95": [
+       -0.015521879483500733,
+       0.02528101802757159
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.010490215027698622,
+      "ci95": [
+       -0.028173205103789713,
+       0.005520419501651536
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": 0.001448845390511102,
+      "ci95": [
+       -0.0006274450351312577,
+       0.0035833913206088823
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0005025531843284748,
+      "ci95": [
+       -0.006287830046791504,
+       0.004875610500610477
+      ],
+      "beats": false
+     }
+    },
+    "v3 - v1": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.007204182897604635,
+      "ci95": [
+       -0.0491952341137124,
+       0.027837837837837835
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.021091093738165246,
+      "ci95": [
+       -0.03873622589531682,
+       -0.005310555500684321
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.00416119666157144,
+      "ci95": [
+       -0.010392748429596473,
+       0.0015541738444819376
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0065288796567086835,
+      "ci95": [
+       -0.02178829503829499,
+       0.007317518857647764
+      ],
+      "beats": false
+     }
+    }
+   }
+  }
+ }
+}
