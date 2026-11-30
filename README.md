@@ -16,6 +16,7 @@ code Apache-2.0 (arXiv 2508.21675).
 | `runpod/` | GPU jobs on RunPod (`launch.py`, `boot.sh`, one `run_*.sh` per job); pods delete themselves |
 | `slides/final-set.html` | the results deck (open in a browser: ← → keys, P = PDF) |
 | `slides/runpod-explained.html` | how to train on a rented GPU, step by step (RunPod, plus Colab, a Google Cloud VM and Cloud Run jobs) |
+| `NEXT-RUN.md` | the next run, not done yet: train with 9 (or 7) issue labels and compare with the 12-label results |
 
 ## Results in one table (official test, 2,073 real charts never used for any choice)
 
