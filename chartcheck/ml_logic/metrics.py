@@ -46,11 +46,12 @@ def evaluate(Y: pd.DataFrame, P: np.ndarray, th: dict) -> dict:
     clean = y == 0
     out["clean_charts_warned"] = float(F[clean].any(1).mean()) if clean.any() else None
     true = Y[LABELS].to_numpy().astype(bool)
-    mis = y == 1
+    mis = (y == 1) & true.any(1)  # misleading charts with at least one kept issue (all of them with 12 labels)
+    out["misleading_without_kept_issue"] = int(((y == 1) & ~true.any(1)).sum())
     L = P[:, 1:]
     top2 = np.argsort(-L, axis=1)[:, :2]
-    out["hit_at_1"] = float(np.mean([true[i, top2[i, 0]] for i in np.flatnonzero(y == 1)]))
-    out["hit_at_2"] = float(np.mean([true[i, top2[i]].any() for i in np.flatnonzero(y == 1)]))
+    out["hit_at_1"] = float(np.mean([true[i, top2[i, 0]] for i in np.flatnonzero(mis)]))
+    out["hit_at_2"] = float(np.mean([true[i, top2[i]].any() for i in np.flatnonzero(mis)]))
     out["exact_match"] = float((F[mis] == true[mis]).all(1).mean())
     out["partial_match"] = float(((F[mis] <= true[mis]).all(1) & F[mis].any(1)).mean())  # a non-empty subset of the truth
     inside = {}
@@ -104,7 +105,7 @@ def fast(Y: pd.DataFrame, P: np.ndarray) -> dict:
     y = Y["misleading"].to_numpy()
     p = P[:, 0]
     true = Y[LABELS].to_numpy().astype(bool)
-    mis = np.flatnonzero(y == 1)
+    mis = np.flatnonzero((y == 1) & true.any(1))
     top2 = np.argsort(-P[mis, 1:], axis=1)[:, :2]
     out = {"binary": {"recall_at_10pct_false_alarms": recall_at_fpr(y, p, 0.10),
                       "roc_auc": float(roc_auc_score(y, p)) if 0 < y.mean() < 1 else None},
@@ -134,6 +135,29 @@ def paired_diff_ci(Y: pd.DataFrame, A: np.ndarray, th_a: dict, B: np.ndarray, th
             continue
     lo, hi = np.percentile(vals, [2.5, 97.5])
     return {"diff": float(np.mean(vals)), "ci95": [float(lo), float(hi)], "beats": bool(lo > 0)}
+
+
+def paired_fast(Y: pd.DataFrame, A: np.ndarray, B: np.ndarray, n: int = 300, seed: int = 42) -> dict:
+    """Caught at 10% false warnings and Hit@2, model A minus model B, on the same resampled charts (near-duplicate
+    groups kept together): the same resamples and numbers as paired_diff_ci for these two metrics, in one pass."""
+    rng = np.random.default_rng(seed)
+    groups = list(pd.Series(range(len(Y))).groupby(Y.group.to_numpy()).indices.values())
+    y, true = Y["misleading"].to_numpy(), Y[LABELS].to_numpy().astype(bool)
+    mis = (y == 1) & true.any(1)
+
+    def hits(P):
+        return np.take_along_axis(true, np.argsort(-P[:, 1:], axis=1)[:, :2], axis=1).any(1)
+    ha, hb, vals = hits(A), hits(B), {"caught": [], "Hit@2": []}
+    for _ in range(n):
+        i = np.concatenate([groups[j] for j in rng.integers(0, len(groups), len(groups))])
+        yi, mi = y[i], mis[i]
+        vals["caught"].append(recall_at_fpr(yi, A[i, 0], 0.10) - recall_at_fpr(yi, B[i, 0], 0.10))
+        vals["Hit@2"].append(ha[i][mi].mean() - hb[i][mi].mean())
+    out = {}
+    for k, v in vals.items():
+        lo, hi = np.percentile(v, [2.5, 97.5])
+        out[k] = {"diff": float(np.mean(v)), "ci95": [float(lo), float(hi)], "beats": bool(lo > 0)}
+    return out
 
 
 COMPARE = {  # what "above the baseline" is checked on

@@ -1,5 +1,5 @@
 {
- "started": "2026-11-28T11:38:58.421796+00:00",
+ "started": "2026-12-01T08:32:51.061665+00:00",
  "tracks": {
   "t1": {
    "best_cnn": "E8 fine-tuned EfficientNetB0, synthetic pretraining",
@@ -143,6 +143,27 @@
      "roc": 0.9619158109531333,
      "reddit_roc": 0.9596145961459615,
      "macro_f1": 0.8683202704779469
+    },
+    "E24a embedding + OCR axis reading (no LLM anywhere)": {
+     "caught_at_10pct_false_alarms": 0.8666666666666667,
+     "top2": 0.7861111111111111,
+     "roc": 0.949663748464104,
+     "reddit_roc": 0.9471176711767118,
+     "macro_f1": 0.826064148028012
+    },
+    "E24 embedding + teacher facts + OCR axis reading": {
+     "caught_at_10pct_false_alarms": 0.8604166666666667,
+     "top2": 0.7840277777777778,
+     "roc": 0.9503132130946113,
+     "reddit_roc": 0.9484132841328413,
+     "macro_f1": 0.8482291571337055
+    },
+    "E25 pure ML stack + teacher + OCR + SigLIP": {
+     "caught_at_10pct_false_alarms": 0.8826388888888889,
+     "top2": 0.8479166666666667,
+     "roc": 0.9599323108653677,
+     "reddit_roc": 0.9578433784337844,
+     "macro_f1": 0.8622575460407578
     }
    },
    "paired": {
@@ -553,6 +574,142 @@
       ],
       "beats": false
      }
+    },
+    "E24 embedding + teacher facts + OCR axis reading vs E15 best pure ML: stack (E14b + CNN)": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.00798340785540003,
+      "ci95": [
+       -0.012332730667831778,
+       0.027665576367245696
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.025551251341987314,
+      "ci95": [
+       -0.040767318012013685,
+       -0.009740109109135739
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.0025408685680312093,
+      "ci95": [
+       -0.005950904239281054,
+       0.0009499589962045556
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.005153221777525804,
+      "ci95": [
+       -0.011564664607041183,
+       0.0019102744916506412
+      ],
+      "beats": false
+     }
+    },
+    "E24 embedding + teacher facts + OCR axis reading vs E19 stack with the LLM": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.05211845044674012,
+      "ci95": [
+       -0.07269245824634656,
+       -0.0271200082240036
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.10501594958856854,
+      "ci95": [
+       -0.12578902953586493,
+       -0.083119918699187
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.020299489639874786,
+      "ci95": [
+       -0.026109713925214086,
+       -0.014609724848701239
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.019942603513024633,
+      "ci95": [
+       -0.03265802088406366,
+       -0.009403143714718686
+      ],
+      "beats": false
+     }
+    },
+    "E25 pure ML stack + teacher + OCR + SigLIP vs E15 best pure ML: stack (E14b + CNN)": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.030537472893478745,
+      "ci95": [
+       0.010018313791445277,
+       0.050368962077291204
+      ],
+      "beats": true
+     },
+     "hit_at_2": {
+      "diff": 0.03887759821676373,
+      "ci95": [
+       0.023841292134831403,
+       0.05722463437818972
+      ],
+      "beats": true
+     },
+     "binary_roc_auc": {
+      "diff": 0.007111058363938229,
+      "ci95": [
+       0.003396181718359556,
+       0.01089630028378832
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.004776899898072352,
+      "ci95": [
+       -0.002466715175404313,
+       0.012878761048523335
+      ],
+      "beats": false
+     }
+    },
+    "E25 pure ML stack + teacher + OCR + SigLIP vs E19 stack with the LLM": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.02956438540866141,
+      "ci95": [
+       -0.05141944328169798,
+       -0.008328056097737287
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.040587100029817476,
+      "ci95": [
+       -0.058159461860962304,
+       -0.022232166465698155
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.010647562707905346,
+      "ci95": [
+       -0.01503602527299783,
+       -0.0060525856353448185
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.010012481837426479,
+      "ci95": [
+       -0.02201564443162802,
+       0.0006858116885841095
+      ],
+      "beats": false
+     }
     }
    },
    "check_vs_ladder": {
@@ -708,6 +865,27 @@
      "roc": 0.9765961886215051,
      "reddit_roc": 0.9599088227406811,
      "macro_f1": 0.906951871657754
+    },
+    "E24a embedding + OCR axis reading (no LLM anywhere)": {
+     "caught_at_10pct_false_alarms": 0.9038461538461539,
+     "top2": 0.8324175824175825,
+     "roc": 0.9637293086660175,
+     "reddit_roc": 0.9406006972378653,
+     "macro_f1": 0.8851698930553675
+    },
+    "E24 embedding + teacher facts + OCR axis reading": {
+     "caught_at_10pct_false_alarms": 0.9038461538461539,
+     "top2": 0.8296703296703297,
+     "roc": 0.9633293921268604,
+     "reddit_roc": 0.9418074550817914,
+     "macro_f1": 0.8869395711500975
+    },
+    "E25 pure ML stack + teacher + OCR + SigLIP": {
+     "caught_at_10pct_false_alarms": 0.9258241758241759,
+     "top2": 0.9038461538461539,
+     "roc": 0.9763005981360412,
+     "reddit_roc": 0.9576293912577098,
+     "macro_f1": 0.9011009830958044
     }
    },
    "paired": {
@@ -1118,6 +1296,142 @@
       ],
       "beats": false
      }
+    },
+    "E24 embedding + teacher facts + OCR axis reading vs E15 best pure ML: stack (E14b + CNN)": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.011895899790443145,
+      "ci95": [
+       -0.06632088685161314,
+       0.06952611649404165
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.037533560840055526,
+      "ci95": [
+       -0.06375503626107976,
+       -0.0136789804626094
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.0025000371232219137,
+      "ci95": [
+       -0.009435744232227258,
+       0.005450039691645535
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.002329957744619757,
+      "ci95": [
+       -0.01608927224736043,
+       0.011392780677779723
+      ],
+      "beats": false
+     }
+    },
+    "E24 embedding + teacher facts + OCR axis reading vs E19 stack with the LLM": {
+     "recall_at_10pct_false_alarms": {
+      "diff": -0.02566625160904851,
+      "ci95": [
+       -0.12487450867998687,
+       0.018006086823367233
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.08326510301345018,
+      "ci95": [
+       -0.11966772975787557,
+       -0.05034622787662548
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.015271959684415781,
+      "ci95": [
+       -0.023919157569980608,
+       -0.006159432560458663
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.016373499765287024,
+      "ci95": [
+       -0.03504130884777963,
+       -0.0002930997522042946
+      ],
+      "beats": false
+     }
+    },
+    "E25 pure ML stack + teacher + OCR + SigLIP vs E15 best pure ML: stack (E14b + CNN)": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.041874127420280044,
+      "ci95": [
+       0.0,
+       0.09276954494524156
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": 0.035038379816906814,
+      "ci95": [
+       0.013582321013181681,
+       0.05971463288901983
+      ],
+      "beats": true
+     },
+     "binary_roc_auc": {
+      "diff": 0.010709728751690472,
+      "ci95": [
+       0.004481867420776861,
+       0.01825896055130591
+      ],
+      "beats": true
+     },
+     "reddit_roc_auc": {
+      "diff": 0.01305003461497141,
+      "ci95": [
+       -0.0013419636422755314,
+       0.033462999459991906
+      ],
+      "beats": false
+     }
+    },
+    "E25 pure ML stack + teacher + OCR + SigLIP vs E19 stack with the LLM": {
+     "recall_at_10pct_false_alarms": {
+      "diff": 0.00431197602078839,
+      "ci95": [
+       -0.034247231806598576,
+       0.04142686894926422
+      ],
+      "beats": false
+     },
+     "hit_at_2": {
+      "diff": -0.010693162356487852,
+      "ci95": [
+       -0.03746789560894777,
+       0.022270546355053444
+      ],
+      "beats": false
+     },
+     "binary_roc_auc": {
+      "diff": -0.002062193809503397,
+      "ci95": [
+       -0.01091106816557413,
+       0.00693497510272616
+      ],
+      "beats": false
+     },
+     "reddit_roc_auc": {
+      "diff": -0.0009935074056958597,
+      "ci95": [
+       -0.02335426755447946,
+       0.021931554384042217
+      ],
+      "beats": false
+     }
     }
    },
    "check_vs_ladder": {
@@ -1132,5 +1446,5 @@
    }
   }
  },
- "seconds": 3239.4219034709968
+ "seconds": 3493.4438305639997
 }

@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import json
+import os
 import logging
 import time
 from pathlib import Path
@@ -78,7 +79,8 @@ def main() -> None:
         bank[n] = PCA(256, random_state=SEED).fit(v).transform(v).astype(np.float32)
     E = np.hstack([bank["siglip_so400m"], bank["clip_l336"]])
     HF, HP = haiku(df)
-    ladder = json.loads((ROOT / "reports" / "ladder_v1.json").read_text())
+    tag = f"_{os.environ['RUN_TAG']}" if os.getenv("RUN_TAG") else ""  # DROP_LABELS runs: ladder_v1_drop3.json, data/ft_drop3/ …
+    ladder = json.loads((ROOT / "reports" / f"ladder_v1{tag}.json").read_text())
     out = {"started": pd.Timestamp.now(tz="UTC").isoformat(), "tracks": {}}
     for track in ("t1", "t2"):
         tr, te = df[df[track].eq("train")], df[df[track].eq("test")]
@@ -95,7 +97,7 @@ def main() -> None:
         e1 = run(df, E, track)
         noisy = noisy_labels(df, track, e1[0])
         record("E14b embedding model (curated)", *run(df, E, track, curate=True, drop=noisy))
-        cnns = {v: load_ft(DATA / "ft", track, v, tr, te) for v in FT}
+        cnns = {v: load_ft(DATA / f"ft{tag}", track, v, tr, te) for v in FT}
         cnns = {v: x for v, x in cnns.items() if x is not None}
         for v, x in cnns.items():
             record(f"E8 fine-tuned {FT[v]}", *x)
@@ -110,7 +112,7 @@ def main() -> None:
         pure = ["E14b embedding model (curated)", best_cnn, "E20 embedding + facts learned from Haiku (no LLM at serving)"]
         record("E21 pure ML stack + Haiku as teacher", *stack(df, track, [P[k][:2] for k in pure]))
         # SigLIP fine-tuned on GPU (t2), when the pod's files are there
-        sig = load_ft(DATA / "ft_next", track, "siglip_imagenet", tr, te)
+        sig = load_ft(DATA / f"ft_next{tag}", track, "siglip_imagenet", tr, te)
         if sig is not None:
             record("E22 SigLIP so400m fine-tuned (GPU)", *sig)
             record("E23 pure ML stack + teacher + fine-tuned SigLIP", *stack(df, track, [P[k][:2] for k in pure + ["E22 SigLIP so400m fine-tuned (GPU)"]]))
@@ -127,6 +129,7 @@ def main() -> None:
         ocr = DATA / "ocr" / "axis_features.npy"
         if ocr.exists():
             A = np.load(ocr).astype(np.float32)
+            record("E24a embedding + OCR axis reading (no LLM anywhere)", *run(df, E, track, extra=A))
             record("E24 embedding + teacher facts + OCR axis reading", *run(df, E, track, extra=np.hstack([PF, A])))
             members = pure + (["E22 SigLIP so400m fine-tuned (GPU)"] if sig is not None else []) + ["E24 embedding + teacher facts + OCR axis reading"]
             record("E25 pure ML stack + teacher + OCR" + (" + SigLIP" if sig is not None else ""), *stack(df, track, [P[k][:2] for k in members]))
@@ -150,7 +153,7 @@ def main() -> None:
         log.info("%s check vs ladder: %s", track, res["check_vs_ladder"])
         out["tracks"][track] = res
     out["seconds"] = time.perf_counter() - t0
-    (ROOT / "reports" / "next_steps.json").write_text(json.dumps(out, indent=1, default=float))
+    (ROOT / "reports" / f"next_steps{tag}.json").write_text(json.dumps(out, indent=1, default=float))
     for track, res in out["tracks"].items():
         print(f"\n{track}")
         for k, v in res["test"].items():

@@ -19,7 +19,8 @@ from pathlib import Path
 import anthropic
 import pandas as pd
 
-from chartcheck.ml_logic.data import DATA, LABELS
+from chartcheck.ml_logic.data import DATA
+from chartcheck.ml_logic.data import ALL_LABELS as LABELS
 
 MODEL = "claude-haiku-5-5"
 PRICE_IN, PRICE_OUT = 0.10 / 1e6, 0.50 / 1e6  # $ per token, prompts under 100K tokens (claude-api skill, 2026-11-03)

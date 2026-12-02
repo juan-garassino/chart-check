@@ -1,0 +1,48 @@
+{
+ "charts": {
+  "real": 2599,
+  "synthetic": 4000
+ },
+ "chart_type_share": {
+  "real": {
+   "bar chart": 0.37,
+   "line chart": 0.184,
+   "map": 0.048,
+   "other": 0.155,
+   "pie chart": 0.219,
+   "scatter plot": 0.024
+  },
+  "synth": {
+   "bar chart": 0.267,
+   "line chart": 0.338,
+   "map": 0.144,
+   "other": 0.0,
+   "pie chart": 0.07,
+   "scatter plot": 0.181
+  }
+ },
+ "encoders": {
+  "SigLIP so400m": {
+   "real_vs_synthetic_auc": 0.9997687572143131,
+   "auc_within_type": {
+    "bar chart": 0.999930894593816,
+    "line chart": 0.9996858829937362,
+    "map": 0.9999032133178474,
+    "pie chart": 1.0
+   },
+   "real_neighbours_synthetic_share": 0.02981916121585225,
+   "expected_by_chance": 0.6061524473405061
+  },
+  "EfficientNetB0": {
+   "real_vs_synthetic_auc": 0.9787809734513274,
+   "auc_within_type": {
+    "bar chart": 0.9752028389668839,
+    "line chart": 0.9935938699215171,
+    "map": 0.9991150931917482,
+    "pie chart": 0.9999686732494611
+   },
+   "real_neighbours_synthetic_share": 0.2121585225086572,
+   "expected_by_chance": 0.6061524473405061
+  }
+ }
+}

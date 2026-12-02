@@ -5,18 +5,6 @@ folder is Juan's reference build for the team's project: data, every model on th
 data that nothing was tuned on. **Private**: the Misviz images are not ours (academic use only). Labels CC BY-SA,
 code Apache-2.0 (arXiv 2508.21675).
 
-
-## In this repo
-
-| folder | what |
-|---|---|
-| `chartcheck/`, `app.py`, `get_data.py`, `Makefile` | the reference build (data, models, API, app) |
-| `reports/` | every result as JSON: the numbers in this README come from there |
-| `starter/` | the day-1 starter for the team (data, splits, dummy baseline, metrics, `PLAN.md`), no models |
-| `runpod/` | GPU jobs on RunPod (`launch.py`, `boot.sh`, one `run_*.sh` per job); pods delete themselves |
-| `slides/final-set.html` | the results deck (open in a browser: ← → keys, P = PDF) |
-| `slides/runpod-explained.html` | how to train on a rented GPU, step by step (RunPod, plus Colab, a Google Cloud VM and Cloud Run jobs) |
-
 ## Results in one table (official test, 2,073 real charts never used for any choice)
 
 | step | what it is | recall at 10% false alarms | Hit@2 | macro-F1 | ROC inside reddit |
@@ -126,6 +114,31 @@ Lessons: fine-tuning pays off on a strong encoder (EfficientNet fine-tuned stays
 model does not fit a 24 GB card, freezing the first 21 blocks does; the student-from-teacher copies what a chart looks like
 (chart type, 3D: ROC 0.9-1.0) but not what needs reading the numbers (axis from zero 0.81, uneven ticks 0.66).
 
+## Same data, every model (2026-12-01/02)
+
+Every model trained on the same charts and scored on the same test charts, pixels only (`X_y.md` = inputs, targets,
+preprocessing). Recipes: real only · synthetic only (11,997 synthetic charts) · synthetic → real, for the CNN from
+scratch, EfficientNetB0 and SigLIP, seeds 42 and 7.
+
+| result | where |
+|---|---|
+| models × recipes, paired against the website shortcut | `reports/setups.md` (`chartcheck.compare_setups`) |
+| learning curve: 526 → 2,077 real charts, the same 510 test charts | `reports/curve.md` (`chartcheck.curve`) |
+| averaging trained SigLIPs (4 networks: 91.5% / 94% caught) | `reports/ensemble.md` (`chartcheck.ensemble`) |
+| real vs synthetic in embedding space (UMAP 2D/3D, AUC 1.00) | `reports/domain_gap.{html,png}` (`chartcheck.domain_gap`) |
+| deck: data, models, curve, real vs synthetic, conclusion | `slides/same-data.html` |
+
+**Data for teams:** `chartcheck.build_arrow` writes Hugging Face Arrow datasets with every split ready
+(`real/`: track 1, track 2, learning curve · `synth_13855/` · `synth_all/` 57,665 charts); `chartcheck.arrow_to_files`
+rebuilds `charts.parquet` + `img/` from them byte for byte, and `runpod/run_arrow_check.sh` retrains EfficientNetB0 and
+SigLIP from the Arrow files only (same test numbers). Public labels and splits: `chartcheck.export_public`.
+
+**Notebook:** `notebooks/chart_check_gpu.ipynb` (written by `notebooks/make_gpu_notebook.py`) runs any experiment of
+the slides from the Arrow datasets: `MODEL` cnn / efficientnet / siglip, `TRACK` track1 / track2 / curve1026 /
+curve1526 / curve2077, `RECIPE` real / synth_only / synth_then_real / mix (`SYNTH_PER_REAL` 0.25, 1, 4, 10…), `SEED`.
+Each run saves weights, metrics and per-chart test predictions; the last cell compares and averages runs.
+Needs a 24 GB GPU for SigLIP (an L4); a Tesla P4 is too old for TensorFlow 2.21.
+
 ## How to run
 
 ```bash
@@ -134,7 +147,7 @@ make data        # real images (Wayback fallback) + synthetic sample → data/
 make prepare     # standardise images, near-duplicate groups, splits → data/charts.parquet
 make gpu-embed   # RunPod: EfficientNetB0/B3, CLIP B/32 + L/14-336, SigLIP → data/emb/ (pull with make pull RUN=…)
 make gpu-finetune  # RunPod: fine-tuned CNNs (PRESET, SIZE, BALANCE, VARIANTS, CURATED env vars) → data/ft*/
-runpod/run_siglip.sh  # SigLIP so400m fine-tuned (t2; run_siglip_t1.sh for t1) → data/ft_next/
+../runpod/run_siglip.sh  # SigLIP so400m fine-tuned (t2; run_siglip_t1.sh for t1) → data/ft_next/
 uv run python -m chartcheck.next_steps                # E20-E27 → reports/next_steps.json
 uv run python -m chartcheck.vlm                       # Claude Haiku reads every real chart (~$0.75)
 uv run python -m chartcheck.curate                    # dataset v2 from data/curation/
@@ -152,7 +165,7 @@ the RunPod run, thresholds from CV), not the final stack: Grad-CAM needs a CNN, 
 large encoders per request. Serving the stack (encoders + one Haiku call, ~$0.0003 per chart) is the next step.
 
 The Anthropic key comes from the shell (`ANTHROPIC_API_KEY`), never from a file in this folder. RunPod pods
-self-terminate and are watched with a deadline (`runpod/launch.py watch`).
+self-terminate and are watched with a deadline (`../runpod/launch.py watch`).
 
 ## Files
 

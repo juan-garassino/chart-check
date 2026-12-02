@@ -16,7 +16,8 @@ import argparse
 
 import pandas as pd
 
-from chartcheck.ml_logic.data import DATA, LABELS
+from chartcheck.ml_logic.data import DATA
+from chartcheck.ml_logic.data import ALL_LABELS as LABELS
 from chartcheck.ml_logic.metrics import TARGETS
 
 

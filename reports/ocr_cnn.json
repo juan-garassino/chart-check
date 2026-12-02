@@ -1,0 +1,836 @@
+{
+ "t1": {
+  "test": {
+   "EfficientNetB0 image only, seed 42": {
+    "caught": 0.6305555555555555,
+    "hit_at_2": 0.7368055555555556,
+    "roc": 0.8573695585395822,
+    "pr_auc truncated axis": 0.1469492853565013,
+    "pr_auc inconsistent tick intervals": 0.0912748727270104,
+    "pr_auc inverted axis": 0.014117996401217733,
+    "pr_auc inappropriate item order": 0.016641936351503014,
+    "pr_auc inappropriate use of pie chart": 0.21745308860068263,
+    "pr_auc dual axis": 0.06559019688611244,
+    "pr_auc 3d": 0.4525323771108595,
+    "pr_auc misrepresentation": 0.716884990133181
+   },
+   "EfficientNetB0 image only, seed 7": {
+    "caught": 0.6715277777777777,
+    "hit_at_2": 0.7298611111111111,
+    "roc": 0.8678114577847991,
+    "pr_auc truncated axis": 0.18019964287399354,
+    "pr_auc inconsistent tick intervals": 0.08610987826101651,
+    "pr_auc inverted axis": 0.027177450760436827,
+    "pr_auc inappropriate item order": 0.01933894742505588,
+    "pr_auc inappropriate use of pie chart": 0.2379500079511021,
+    "pr_auc dual axis": 0.09481165056333131,
+    "pr_auc 3d": 0.5577759454660695,
+    "pr_auc misrepresentation": 0.7192276367863734
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 42": {
+    "caught": 0.6444444444444445,
+    "hit_at_2": 0.7458333333333333,
+    "roc": 0.8636755090398455,
+    "pr_auc truncated axis": 0.1557704968813572,
+    "pr_auc inconsistent tick intervals": 0.07629624007669472,
+    "pr_auc inverted axis": 0.0180784928712297,
+    "pr_auc inappropriate item order": 0.013847666500872583,
+    "pr_auc inappropriate use of pie chart": 0.2307936657818539,
+    "pr_auc dual axis": 0.06277645733197003,
+    "pr_auc 3d": 0.4422035699896857,
+    "pr_auc misrepresentation": 0.7022777710634249
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 7": {
+    "caught": 0.6680555555555555,
+    "hit_at_2": 0.7506944444444444,
+    "roc": 0.8658169870107074,
+    "pr_auc truncated axis": 0.17038925924931836,
+    "pr_auc inconsistent tick intervals": 0.09301584013689176,
+    "pr_auc inverted axis": 0.016722941378256015,
+    "pr_auc inappropriate item order": 0.01994226357745714,
+    "pr_auc inappropriate use of pie chart": 0.27499502148133975,
+    "pr_auc dual axis": 0.11208149554115793,
+    "pr_auc 3d": 0.4976031580528652,
+    "pr_auc misrepresentation": 0.7119986598071991
+   },
+   "EfficientNetB0 + OCR box set, seed 42": {
+    "caught": 0.6611111111111111,
+    "hit_at_2": 0.7444444444444445,
+    "roc": 0.8726550157977884,
+    "pr_auc truncated axis": 0.1778708918317438,
+    "pr_auc inconsistent tick intervals": 0.06212457855636129,
+    "pr_auc inverted axis": 0.01830422753090822,
+    "pr_auc inappropriate item order": 0.0198703934164919,
+    "pr_auc inappropriate use of pie chart": 0.21101646539709068,
+    "pr_auc dual axis": 0.06678582932891676,
+    "pr_auc 3d": 0.4570813549091878,
+    "pr_auc misrepresentation": 0.7022467318239473
+   },
+   "EfficientNetB0 + OCR box set, seed 7": {
+    "caught": 0.6368055555555555,
+    "hit_at_2": 0.7458333333333333,
+    "roc": 0.8564644769176759,
+    "pr_auc truncated axis": 0.14375650233261203,
+    "pr_auc inconsistent tick intervals": 0.08570513357799123,
+    "pr_auc inverted axis": 0.019955551951455364,
+    "pr_auc inappropriate item order": 0.0167076595371605,
+    "pr_auc inappropriate use of pie chart": 0.1899710249536546,
+    "pr_auc dual axis": 0.054408957544110514,
+    "pr_auc 3d": 0.4882967680754616,
+    "pr_auc misrepresentation": 0.7083841979786558
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 42": {
+    "caught": 0.6569444444444444,
+    "hit_at_2": 0.7180555555555556,
+    "roc": 0.8651554546252413,
+    "pr_auc truncated axis": 0.14914146079973756,
+    "pr_auc inconsistent tick intervals": 0.07010960604596772,
+    "pr_auc inverted axis": 0.023064966212005628,
+    "pr_auc inappropriate item order": 0.017943819908019677,
+    "pr_auc inappropriate use of pie chart": 0.21018236114260008,
+    "pr_auc dual axis": 0.08873895542203518,
+    "pr_auc 3d": 0.5505537341344289,
+    "pr_auc misrepresentation": 0.7170710075819957
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 7": {
+    "caught": 0.6534722222222222,
+    "hit_at_2": 0.7465277777777778,
+    "roc": 0.8576536993154291,
+    "pr_auc truncated axis": 0.18542162920634192,
+    "pr_auc inconsistent tick intervals": 0.09551409668271119,
+    "pr_auc inverted axis": 0.044613002285152296,
+    "pr_auc inappropriate item order": 0.01769077962524364,
+    "pr_auc inappropriate use of pie chart": 0.18766275087381787,
+    "pr_auc dual axis": 0.07982443649125391,
+    "pr_auc 3d": 0.4903162839170399,
+    "pr_auc misrepresentation": 0.6848027577742577
+   },
+   "EfficientNetB0 synthetic-pretrained, image only": {
+    "caught": 0.6027777777777777,
+    "hit_at_2": 0.7381944444444445,
+    "roc": 0.8627868834474286,
+    "pr_auc truncated axis": 0.2556083597208248,
+    "pr_auc inconsistent tick intervals": 0.11611099986378827,
+    "pr_auc inverted axis": 0.06474597515626206,
+    "pr_auc inappropriate item order": 0.014441059979860133,
+    "pr_auc inappropriate use of pie chart": 0.2762773976132467,
+    "pr_auc dual axis": 0.24250210350043205,
+    "pr_auc 3d": 0.5386780391081102,
+    "pr_auc misrepresentation": 0.6865422795963093
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR box set + axis head": {
+    "caught": 0.6208333333333333,
+    "hit_at_2": 0.7465277777777778,
+    "roc": 0.8683808364051255,
+    "pr_auc truncated axis": 0.22078216013918367,
+    "pr_auc inconsistent tick intervals": 0.12224872588324298,
+    "pr_auc inverted axis": 0.03471046785646991,
+    "pr_auc inappropriate item order": 0.027120943945318055,
+    "pr_auc inappropriate use of pie chart": 0.2768927474187554,
+    "pr_auc dual axis": 0.24860591872538199,
+    "pr_auc 3d": 0.5901602404933547,
+    "pr_auc misrepresentation": 0.6987875934456764
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR boxes with text, attention + axis head": {
+    "caught": 0.6930555555555555,
+    "hit_at_2": 0.7604166666666666,
+    "roc": 0.8823092197647886,
+    "pr_auc truncated axis": 0.24834576085453428,
+    "pr_auc inconsistent tick intervals": 0.10007957311968113,
+    "pr_auc inverted axis": 0.029127322414831843,
+    "pr_auc inappropriate item order": 0.01819859240349129,
+    "pr_auc inappropriate use of pie chart": 0.2620911389268484,
+    "pr_auc dual axis": 0.21340294634056534,
+    "pr_auc 3d": 0.625862929302638,
+    "pr_auc misrepresentation": 0.7041588625226876
+   },
+   "SigLIP fine-tuned, image only": {
+    "caught": 0.8965277777777778,
+    "hit_at_2": 0.8104166666666667,
+    "roc": 0.9610370589784097,
+    "pr_auc truncated axis": 0.3731350047393147,
+    "pr_auc inconsistent tick intervals": 0.28287057978977137,
+    "pr_auc inverted axis": 0.02499544953587287,
+    "pr_auc inappropriate item order": 0.044492839084983526,
+    "pr_auc inappropriate use of pie chart": 0.4344024476274755,
+    "pr_auc dual axis": 0.2276236809562583,
+    "pr_auc 3d": 0.9111365827532952,
+    "pr_auc misrepresentation": 0.8314806779179484
+   },
+   "SigLIP fine-tuned + 12 OCR rule features": {
+    "caught": 0.8881944444444444,
+    "hit_at_2": 0.8034722222222223,
+    "roc": 0.9616415437949799,
+    "pr_auc truncated axis": 0.3321803751868237,
+    "pr_auc inconsistent tick intervals": 0.28683658563382886,
+    "pr_auc inverted axis": 0.019285106848855926,
+    "pr_auc inappropriate item order": 0.07602130046702109,
+    "pr_auc inappropriate use of pie chart": 0.37042729930588053,
+    "pr_auc dual axis": 0.26835373054377,
+    "pr_auc 3d": 0.8908770760565732,
+    "pr_auc misrepresentation": 0.8342056520627259
+   },
+   "SigLIP fine-tuned + OCR box set": {
+    "caught": 0.8583333333333333,
+    "hit_at_2": 0.8326388888888889,
+    "roc": 0.9517459847288046,
+    "pr_auc truncated axis": 0.4152936726642138,
+    "pr_auc inconsistent tick intervals": 0.23899001526519004,
+    "pr_auc inverted axis": 0.03274123841137025,
+    "pr_auc inappropriate item order": 0.030388902748491056,
+    "pr_auc inappropriate use of pie chart": 0.38681438433332355,
+    "pr_auc dual axis": 0.3042706118965515,
+    "pr_auc 3d": 0.9118759007200571,
+    "pr_auc misrepresentation": 0.816514300711993
+   },
+   "SigLIP fine-tuned + OCR boxes with text, attention": {
+    "caught": 0.8930555555555556,
+    "hit_at_2": 0.8125,
+    "roc": 0.9600661532385466,
+    "pr_auc truncated axis": 0.4129995402648281,
+    "pr_auc inconsistent tick intervals": 0.2695006882812349,
+    "pr_auc inverted axis": 0.034661212200256114,
+    "pr_auc inappropriate item order": 0.07845959476178675,
+    "pr_auc inappropriate use of pie chart": 0.374123238091885,
+    "pr_auc dual axis": 0.27024415706756727,
+    "pr_auc 3d": 0.9182972454924093,
+    "pr_auc misrepresentation": 0.8140505247143228
+   }
+  },
+  "paired": {
+   "EfficientNetB0 image only, seed 42 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.049280841736600876,
+     "ci95": [
+      -0.08494479520289348,
+      -0.010257696869319929
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.006061915891867536,
+     "ci95": [
+      -0.011266312217395581,
+      0.024515999923764416
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 42 vs EfficientNetB0 image only, seed 42": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.017188545690111728,
+     "ci95": [
+      -0.02098567074725115,
+      0.05656288245540019
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.00871632891931192,
+     "ci95": [
+      -0.007624724271724351,
+      0.02438417752846063
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 7 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.019343340916537947,
+     "ci95": [
+      -0.07047002344535004,
+      0.019636400160707106
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.02000023429544042,
+     "ci95": [
+      0.0017326831210191245,
+      0.037677214210466825
+     ],
+     "beats": true
+    }
+   },
+   "EfficientNetB0 + OCR box set, seed 42 vs EfficientNetB0 image only, seed 42": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.035162287949537754,
+     "ci95": [
+      -0.0034312278630459687,
+      0.0824969245495953
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.008259070676184662,
+     "ci95": [
+      -0.008460097209935685,
+      0.024122138311009834
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR box set, seed 7 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.04253681228478714,
+     "ci95": [
+      -0.08413361655961184,
+      -0.0031247263812276232
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.015344656211777075,
+     "ci95": [
+      -0.0017233416606403454,
+      0.03348433766328359
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 42 vs EfficientNetB0 image only, seed 42": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.02926945152071859,
+     "ci95": [
+      -0.013663127286124023,
+      0.07774876522945671
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.01879956698754994,
+     "ci95": [
+      -0.03712912845186187,
+      -0.0020897572522951212
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 7 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.02558871009934853,
+     "ci95": [
+      -0.06488887740334913,
+      0.01089093007527634
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.015358147674481782,
+     "ci95": [
+      -0.004209924114920108,
+      0.03439463859193463
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR box set + axis head vs EfficientNetB0 synthetic-pretrained, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.016747916621223904,
+     "ci95": [
+      -0.04294941502026287,
+      0.08224206479284032
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.009388957354664508,
+     "ci95": [
+      -0.014164951963272833,
+      0.02963595717840239
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR boxes with text, attention + axis head vs EfficientNetB0 synthetic-pretrained, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.08790523188569876,
+     "ci95": [
+      0.03152977412731003,
+      0.14236286358927863
+     ],
+     "beats": true
+    },
+    "hit_at_2": {
+     "diff": 0.02327462188245677,
+     "ci95": [
+      0.0027562772635386645,
+      0.045408423117375134
+     ],
+     "beats": true
+    }
+   },
+   "SigLIP fine-tuned + 12 OCR rule features vs SigLIP fine-tuned, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.006814068477829203,
+     "ci95": [
+      -0.022807521607101165,
+      0.011065168171332478
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.006498290674816921,
+     "ci95": [
+      -0.026853649068323035,
+      0.01277905639534619
+     ],
+     "beats": false
+    }
+   },
+   "SigLIP fine-tuned + OCR box set vs SigLIP fine-tuned, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.036693950156577004,
+     "ci95": [
+      -0.06648190937533907,
+      -0.012134377150722703
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.022521057416124993,
+     "ci95": [
+      0.006257870577243335,
+      0.04070168473955994
+     ],
+     "beats": true
+    }
+   },
+   "SigLIP fine-tuned + OCR boxes with text, attention vs SigLIP fine-tuned, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.0013788206273125962,
+     "ci95": [
+      -0.01920733254397836,
+      0.01578375517924699
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.0015082357642732284,
+     "ci95": [
+      -0.014925911071059107,
+      0.02115241925492206
+     ],
+     "beats": false
+    }
+   }
+  }
+ },
+ "t2": {
+  "test": {
+   "EfficientNetB0 image only, seed 42": {
+    "caught": 0.7307692307692307,
+    "hit_at_2": 0.771978021978022,
+    "roc": 0.9086799276672695,
+    "pr_auc truncated axis": 0.34146026686594966,
+    "pr_auc inconsistent tick intervals": 0.1797063998572672,
+    "pr_auc inverted axis": 0.11921699651822323,
+    "pr_auc inappropriate item order": 0.06065395977623354,
+    "pr_auc inappropriate use of pie chart": 0.32374941202365154,
+    "pr_auc dual axis": 0.3154488226077705,
+    "pr_auc 3d": 0.768182321250073,
+    "pr_auc misrepresentation": 0.7510875132942438
+   },
+   "EfficientNetB0 image only, seed 7": {
+    "caught": 0.7554945054945055,
+    "hit_at_2": 0.7857142857142857,
+    "roc": 0.9010467380720545,
+    "pr_auc truncated axis": 0.3808987585556672,
+    "pr_auc inconsistent tick intervals": 0.12745360731525326,
+    "pr_auc inverted axis": 0.14468151523827702,
+    "pr_auc inappropriate item order": 0.17400032188870937,
+    "pr_auc inappropriate use of pie chart": 0.3075389007717892,
+    "pr_auc dual axis": 0.34485814441752577,
+    "pr_auc 3d": 0.7830454625656325,
+    "pr_auc misrepresentation": 0.7524420765753779
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 42": {
+    "caught": 0.7664835164835165,
+    "hit_at_2": 0.782967032967033,
+    "roc": 0.9088711920990402,
+    "pr_auc truncated axis": 0.3321371663789671,
+    "pr_auc inconsistent tick intervals": 0.15497618067562413,
+    "pr_auc inverted axis": 0.04392083973407586,
+    "pr_auc inappropriate item order": 0.05067028156342783,
+    "pr_auc inappropriate use of pie chart": 0.30558451617993193,
+    "pr_auc dual axis": 0.21851004305246027,
+    "pr_auc 3d": 0.7822404701230932,
+    "pr_auc misrepresentation": 0.7569744837593746
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 7": {
+    "caught": 0.7445054945054945,
+    "hit_at_2": 0.7857142857142857,
+    "roc": 0.9002642926693559,
+    "pr_auc truncated axis": 0.36517839020050463,
+    "pr_auc inconsistent tick intervals": 0.16099306473036626,
+    "pr_auc inverted axis": 0.08243224682209636,
+    "pr_auc inappropriate item order": 0.11012290002660877,
+    "pr_auc inappropriate use of pie chart": 0.3776452864388269,
+    "pr_auc dual axis": 0.3544003673495657,
+    "pr_auc 3d": 0.7735546123432736,
+    "pr_auc misrepresentation": 0.760644766245655
+   },
+   "EfficientNetB0 + OCR box set, seed 42": {
+    "caught": 0.7554945054945055,
+    "hit_at_2": 0.760989010989011,
+    "roc": 0.9065412435665601,
+    "pr_auc truncated axis": 0.3395710232273259,
+    "pr_auc inconsistent tick intervals": 0.1942605614275188,
+    "pr_auc inverted axis": 0.08618705855547962,
+    "pr_auc inappropriate item order": 0.08559372494700695,
+    "pr_auc inappropriate use of pie chart": 0.3410864707651137,
+    "pr_auc dual axis": 0.21747213919509498,
+    "pr_auc 3d": 0.7399892975766016,
+    "pr_auc misrepresentation": 0.7418667724371995
+   },
+   "EfficientNetB0 + OCR box set, seed 7": {
+    "caught": 0.7554945054945055,
+    "hit_at_2": 0.7884615384615384,
+    "roc": 0.9001078035888164,
+    "pr_auc truncated axis": 0.27097806182875617,
+    "pr_auc inconsistent tick intervals": 0.2211885420708937,
+    "pr_auc inverted axis": 0.04942972191201931,
+    "pr_auc inappropriate item order": 0.05592070138032119,
+    "pr_auc inappropriate use of pie chart": 0.34103347950119156,
+    "pr_auc dual axis": 0.2367550274891793,
+    "pr_auc 3d": 0.774597130180546,
+    "pr_auc misrepresentation": 0.7772937025195208
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 42": {
+    "caught": 0.75,
+    "hit_at_2": 0.7802197802197802,
+    "roc": 0.9072889136180275,
+    "pr_auc truncated axis": 0.33581128368991053,
+    "pr_auc inconsistent tick intervals": 0.13378138360083722,
+    "pr_auc inverted axis": 0.11525140002660958,
+    "pr_auc inappropriate item order": 0.08518438175935199,
+    "pr_auc inappropriate use of pie chart": 0.343266741571737,
+    "pr_auc dual axis": 0.25483898654771875,
+    "pr_auc 3d": 0.7770627494172655,
+    "pr_auc misrepresentation": 0.7603169948213727
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 7": {
+    "caught": 0.7884615384615384,
+    "hit_at_2": 0.7912087912087912,
+    "roc": 0.9044373348170817,
+    "pr_auc truncated axis": 0.3907898356128228,
+    "pr_auc inconsistent tick intervals": 0.18369015996493135,
+    "pr_auc inverted axis": 0.12651843979417743,
+    "pr_auc inappropriate item order": 0.030236155273958436,
+    "pr_auc inappropriate use of pie chart": 0.33835888072272746,
+    "pr_auc dual axis": 0.32144748401645773,
+    "pr_auc 3d": 0.789150208903471,
+    "pr_auc misrepresentation": 0.7578449935812214
+   },
+   "EfficientNetB0 synthetic-pretrained, image only": {
+    "caught": 0.7307692307692307,
+    "hit_at_2": 0.7802197802197802,
+    "roc": 0.913548476839616,
+    "pr_auc truncated axis": 0.41018470654504646,
+    "pr_auc inconsistent tick intervals": 0.19255566383264155,
+    "pr_auc inverted axis": 0.06316700843016633,
+    "pr_auc inappropriate item order": 0.06064160659491371,
+    "pr_auc inappropriate use of pie chart": 0.4078592101683835,
+    "pr_auc dual axis": 0.5550800355622086,
+    "pr_auc 3d": 0.7321133730489016,
+    "pr_auc misrepresentation": 0.7881414084125132
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR box set + axis head": {
+    "caught": 0.7417582417582418,
+    "hit_at_2": 0.771978021978022,
+    "roc": 0.9095493114480456,
+    "pr_auc truncated axis": 0.47971873808611054,
+    "pr_auc inconsistent tick intervals": 0.1986526255572351,
+    "pr_auc inverted axis": 0.04124785461887935,
+    "pr_auc inappropriate item order": 0.040692820188152894,
+    "pr_auc inappropriate use of pie chart": 0.28372268236809006,
+    "pr_auc dual axis": 0.3656326026955864,
+    "pr_auc 3d": 0.6650802968337955,
+    "pr_auc misrepresentation": 0.7482163762073909
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR boxes with text, attention + axis head": {
+    "caught": 0.7197802197802198,
+    "hit_at_2": 0.804945054945055,
+    "roc": 0.9092015579357351,
+    "pr_auc truncated axis": 0.3710355621406868,
+    "pr_auc inconsistent tick intervals": 0.12958787264029145,
+    "pr_auc inverted axis": 0.02553484745392219,
+    "pr_auc inappropriate item order": 0.07885799177967107,
+    "pr_auc inappropriate use of pie chart": 0.37816554960263316,
+    "pr_auc dual axis": 0.4092400557184328,
+    "pr_auc 3d": 0.7493501985084151,
+    "pr_auc misrepresentation": 0.7711122629323097
+   },
+   "SigLIP fine-tuned, image only": {
+    "caught": 0.9285714285714286,
+    "hit_at_2": 0.8379120879120879,
+    "roc": 0.9765614132702741,
+    "pr_auc truncated axis": 0.4275398992623042,
+    "pr_auc inconsistent tick intervals": 0.3837053667692989,
+    "pr_auc inverted axis": 0.13390469416785206,
+    "pr_auc inappropriate item order": 0.08252010702429102,
+    "pr_auc inappropriate use of pie chart": 0.5912305611984605,
+    "pr_auc dual axis": 0.534753221927087,
+    "pr_auc 3d": 0.9252711139539713,
+    "pr_auc misrepresentation": 0.9010529690989033
+   },
+   "SigLIP fine-tuned + 12 OCR rule features": {
+    "caught": 0.9340659340659341,
+    "hit_at_2": 0.8598901098901099,
+    "roc": 0.9781089164000557,
+    "pr_auc truncated axis": 0.5271835047349215,
+    "pr_auc inconsistent tick intervals": 0.46072941674339546,
+    "pr_auc inverted axis": 0.08290862290862289,
+    "pr_auc inappropriate item order": 0.09696068798003456,
+    "pr_auc inappropriate use of pie chart": 0.524865907367974,
+    "pr_auc dual axis": 0.5936401760590863,
+    "pr_auc 3d": 0.887210619547712,
+    "pr_auc misrepresentation": 0.8646496866882168
+   },
+   "SigLIP fine-tuned + OCR box set": {
+    "caught": 0.9148351648351648,
+    "hit_at_2": 0.8269230769230769,
+    "roc": 0.9775351231047433,
+    "pr_auc truncated axis": 0.4176180108273973,
+    "pr_auc inconsistent tick intervals": 0.42096798077481723,
+    "pr_auc inverted axis": 0.06781847781847783,
+    "pr_auc inappropriate item order": 0.10960360091369707,
+    "pr_auc inappropriate use of pie chart": 0.5759823021468483,
+    "pr_auc dual axis": 0.34892607256306957,
+    "pr_auc 3d": 0.8951173317487057,
+    "pr_auc misrepresentation": 0.875260922698067
+   },
+   "SigLIP fine-tuned + OCR boxes with text, attention": {
+    "caught": 0.9285714285714286,
+    "hit_at_2": 0.8434065934065934,
+    "roc": 0.9765092502434275,
+    "pr_auc truncated axis": 0.44744940006836975,
+    "pr_auc inconsistent tick intervals": 0.40404855098984127,
+    "pr_auc inverted axis": 0.06341376703941415,
+    "pr_auc inappropriate item order": 0.2846770077149509,
+    "pr_auc inappropriate use of pie chart": 0.6159916749016721,
+    "pr_auc dual axis": 0.5337470076630166,
+    "pr_auc 3d": 0.8620121514788797,
+    "pr_auc misrepresentation": 0.8587278986466376
+   }
+  },
+  "paired": {
+   "EfficientNetB0 image only, seed 42 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.021388450497220938,
+     "ci95": [
+      -0.12877520661157024,
+      0.12960515359343516
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.015460499583513296,
+     "ci95": [
+      -0.05684421594907017,
+      0.02214721954355514
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 42 vs EfficientNetB0 image only, seed 42": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.03280074591229546,
+     "ci95": [
+      -0.03831858605821057,
+      0.12380833738454043
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.011484450495886485,
+     "ci95": [
+      -0.020460940392447256,
+      0.041084860173577625
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + 12 OCR rule features, seed 7 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.033305985631397285,
+     "ci95": [
+      -0.16332114428575534,
+      0.09836816468800734
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.0012004449950793578,
+     "ci95": [
+      -0.03838963963963965,
+      0.03865888746803068
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR box set, seed 42 vs EfficientNetB0 image only, seed 42": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.01967670340534128,
+     "ci95": [
+      -0.056701877754064864,
+      0.11857340992218365
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.011713965051399464,
+     "ci95": [
+      -0.049586776859504134,
+      0.01711965811965808
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR box set, seed 7 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.00921100665040827,
+     "ci95": [
+      -0.1185450697950698,
+      0.13355533281360205
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.0019829242924953067,
+     "ci95": [
+      -0.041123755334281684,
+      0.04175991419294983
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 42 vs EfficientNetB0 image only, seed 42": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.01625588981063706,
+     "ci95": [
+      -0.06395716766351538,
+      0.09270264465852611
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.009556678218988751,
+     "ci95": [
+      -0.026323443862710835,
+      0.046575009948268936
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 + OCR boxes with text, attention, seed 7 vs EfficientNetB0 image only, seed 7": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.02424224625061919,
+     "ci95": [
+      -0.04508454940049678,
+      0.16321111457278598
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.0032802587727746566,
+     "ci95": [
+      -0.03681899338898811,
+      0.038865245497922064
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR box set + axis head vs EfficientNetB0 synthetic-pretrained, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.004796286061306298,
+     "ci95": [
+      -0.08201388888888887,
+      0.091694959720979
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.007580677926485663,
+     "ci95": [
+      -0.045144348601075864,
+      0.032157071617540285
+     ],
+     "beats": false
+    }
+   },
+   "EfficientNetB0 synthetic-pretrained + OCR boxes with text, attention + axis head vs EfficientNetB0 synthetic-pretrained, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.012664238479598017,
+     "ci95": [
+      -0.07533011947180891,
+      0.05694705023973324
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.023605792970053042,
+     "ci95": [
+      -0.010900748396293685,
+      0.0573248930597634
+     ],
+     "beats": false
+    }
+   },
+   "SigLIP fine-tuned + 12 OCR rule features vs SigLIP fine-tuned, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": 0.005741242578724825,
+     "ci95": [
+      -0.024531240739643242,
+      0.048101592509603
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.022869305792727525,
+     "ci95": [
+      -0.008292401535228016,
+      0.05703252032520324
+     ],
+     "beats": false
+    }
+   },
+   "SigLIP fine-tuned + OCR box set vs SigLIP fine-tuned, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.005798612127660728,
+     "ci95": [
+      -0.045682642042202515,
+      0.03630701276463255
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": -0.009104634057018703,
+     "ci95": [
+      -0.037903592042424814,
+      0.02031464597761603
+     ],
+     "beats": false
+    }
+   },
+   "SigLIP fine-tuned + OCR boxes with text, attention vs SigLIP fine-tuned, image only": {
+    "recall_at_10pct_false_alarms": {
+     "diff": -0.0068624307009628495,
+     "ci95": [
+      -0.05663183494574803,
+      0.03292413066385673
+     ],
+     "beats": false
+    },
+    "hit_at_2": {
+     "diff": 0.005049707011170328,
+     "ci95": [
+      -0.019584872147976603,
+      0.03541066455392294
+     ],
+     "beats": false
+    }
+   }
+  }
+ }
+}

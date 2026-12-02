@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from ast import literal_eval
 from pathlib import Path
 from urllib.parse import urlparse
@@ -23,10 +24,16 @@ from sklearn.model_selection import StratifiedGroupKFold
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 SIDE, SEED = 448, 42
-LABELS = ["misrepresentation", "3d", "truncated axis", "inappropriate use of pie chart", "inconsistent tick intervals",
+ALL_LABELS = ["misrepresentation", "3d", "truncated axis", "inappropriate use of pie chart", "inconsistent tick intervals",
           "dual axis", "inconsistent binning size", "discretized continuous variable", "inappropriate use of line chart",
           "inappropriate item order", "inverted axis", "inappropriate axis range"]
-FOCUS = LABELS[:4]  # enough real examples to learn from
+# DROP_LABELS="a,b": train and score only the other issues. "misleading" stays "has any of the 12" (labels are
+# dropped, never charts), so recall at 10% false alarms stays comparable with the 12-label runs.
+DROP_LABELS = [s.strip() for s in os.getenv("DROP_LABELS", "").split(",") if s.strip()]
+if set(DROP_LABELS) - set(ALL_LABELS):
+    raise ValueError(f"unknown DROP_LABELS: {sorted(set(DROP_LABELS) - set(ALL_LABELS))}")
+LABELS = [lab for lab in ALL_LABELS if lab not in DROP_LABELS]
+FOCUS = [lab for lab in ALL_LABELS[:4] if lab in LABELS]  # enough real examples to learn from
 log = logging.getLogger(__name__)
 
 
@@ -128,7 +135,7 @@ def build() -> pd.DataFrame:
     df["scale"], df["dx"], df["dy"] = zip(*geo)
     df["img"] = df.key + ".jpg"
     df["misleading"] = df.labels.str.len().gt(0).astype(int)
-    for lab in LABELS:
+    for lab in ALL_LABELS:
         df[lab] = df.labels.map(lambda m, lab=lab: int(lab in m))
     real_rows = df.source.eq("real").to_numpy()
     df["group"] = -1

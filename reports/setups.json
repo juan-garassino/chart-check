@@ -1,0 +1,7810 @@
+{
+ "t1": {
+  "test": {
+   "CNN from scratch | real only | seed 42": {
+    "caught": 0.3625,
+    "Hit@2": 0.4388888888888889,
+    "roc": 0.7020608434263648,
+    "pr_auc truncated axis": 0.08636213521359354,
+    "pr_auc inconsistent tick intervals": 0.057310760925196345,
+    "pr_auc inverted axis": 0.058598151770248325,
+    "pr_auc inappropriate item order": 0.015481570020266245,
+    "pr_auc 3d": 0.17650842416255336,
+    "pr_auc misrepresentation": 0.495051233610606
+   },
+   "CNN from scratch | real only | seed 7": {
+    "caught": 0.30833333333333335,
+    "Hit@2": 0.5402777777777777,
+    "roc": 0.7207461163770406,
+    "pr_auc truncated axis": 0.09551904206990794,
+    "pr_auc inconsistent tick intervals": 0.05252312522553914,
+    "pr_auc inverted axis": 0.0286159063497287,
+    "pr_auc inappropriate item order": 0.015929576183201982,
+    "pr_auc 3d": 0.19185679792536114,
+    "pr_auc misrepresentation": 0.4759293146355419
+   },
+   "CNN from scratch | synthetic only | seed 42": {
+    "caught": 0.04513888888888889,
+    "Hit@2": 0.14375,
+    "roc": 0.35828835351939614,
+    "pr_auc truncated axis": 0.10030144431502132,
+    "pr_auc inconsistent tick intervals": 0.05546618367969608,
+    "pr_auc inverted axis": 0.013393915810323415,
+    "pr_auc inappropriate item order": 0.017801643384211994,
+    "pr_auc 3d": 0.15013767907742362,
+    "pr_auc misrepresentation": 0.41207363031809535
+   },
+   "CNN from scratch | synthetic only | seed 7": {
+    "caught": 0.16041666666666668,
+    "Hit@2": 0.22777777777777777,
+    "roc": 0.5849696111988766,
+    "pr_auc truncated axis": 0.11486398398327802,
+    "pr_auc inconsistent tick intervals": 0.059058234094828174,
+    "pr_auc inverted axis": 0.020015190445470708,
+    "pr_auc inappropriate item order": 0.012417584892349497,
+    "pr_auc 3d": 0.14105460413266166,
+    "pr_auc misrepresentation": 0.3798598843009609
+   },
+   "CNN from scratch | synthetic \u2192 real | seed 42": {
+    "caught": 0.3715277777777778,
+    "Hit@2": 0.4361111111111111,
+    "roc": 0.7169140556433211,
+    "pr_auc truncated axis": 0.12210463023477475,
+    "pr_auc inconsistent tick intervals": 0.086538870687799,
+    "pr_auc inverted axis": 0.01820900022227606,
+    "pr_auc inappropriate item order": 0.019173259642452426,
+    "pr_auc 3d": 0.2096046887003378,
+    "pr_auc misrepresentation": 0.5603629932809413
+   },
+   "CNN from scratch | synthetic \u2192 real | seed 7": {
+    "caught": 0.4,
+    "Hit@2": 0.5534722222222223,
+    "roc": 0.7492172415306302,
+    "pr_auc truncated axis": 0.11898150843691443,
+    "pr_auc inconsistent tick intervals": 0.06589084968143867,
+    "pr_auc inverted axis": 0.015355514786406978,
+    "pr_auc inappropriate item order": 0.01628519058269673,
+    "pr_auc 3d": 0.28244560902500976,
+    "pr_auc misrepresentation": 0.5850540231965314
+   },
+   "EfficientNetB0 | real only | seed 42": {
+    "caught": 0.6305555555555555,
+    "Hit@2": 0.7368055555555556,
+    "roc": 0.8573695585395822,
+    "pr_auc truncated axis": 0.1469492853565013,
+    "pr_auc inconsistent tick intervals": 0.0912748727270104,
+    "pr_auc inverted axis": 0.014117996401217733,
+    "pr_auc inappropriate item order": 0.016641936351503014,
+    "pr_auc 3d": 0.4525323771108595,
+    "pr_auc misrepresentation": 0.716884990133181
+   },
+   "EfficientNetB0 | real only | seed 7": {
+    "caught": 0.6715277777777777,
+    "Hit@2": 0.7298611111111111,
+    "roc": 0.8678114577847991,
+    "pr_auc truncated axis": 0.18019964287399354,
+    "pr_auc inconsistent tick intervals": 0.08610987826101651,
+    "pr_auc inverted axis": 0.027177450760436827,
+    "pr_auc inappropriate item order": 0.01933894742505588,
+    "pr_auc 3d": 0.5577759454660695,
+    "pr_auc misrepresentation": 0.7192276367863734
+   },
+   "EfficientNetB0 | synthetic only | seed 42": {
+    "caught": 0.059722222222222225,
+    "Hit@2": 0.43819444444444444,
+    "roc": 0.4190697955064069,
+    "pr_auc truncated axis": 0.15698670804124473,
+    "pr_auc inconsistent tick intervals": 0.07262703956354605,
+    "pr_auc inverted axis": 0.06529634200793803,
+    "pr_auc inappropriate item order": 0.01591284823217432,
+    "pr_auc 3d": 0.1677782638358693,
+    "pr_auc misrepresentation": 0.40747293323941836
+   },
+   "EfficientNetB0 | synthetic only | seed 7": {
+    "caught": 0.0625,
+    "Hit@2": 0.2986111111111111,
+    "roc": 0.4235074381253291,
+    "pr_auc truncated axis": 0.1442619928675406,
+    "pr_auc inconsistent tick intervals": 0.07163786216484633,
+    "pr_auc inverted axis": 0.03534990189977767,
+    "pr_auc inappropriate item order": 0.017677820236563134,
+    "pr_auc 3d": 0.17351599172381055,
+    "pr_auc misrepresentation": 0.36255818846319254
+   },
+   "EfficientNetB0 | synthetic \u2192 real | seed 42": {
+    "caught": 0.6430555555555556,
+    "Hit@2": 0.7368055555555556,
+    "roc": 0.862153326312094,
+    "pr_auc truncated axis": 0.17896476599945538,
+    "pr_auc inconsistent tick intervals": 0.10235055538962906,
+    "pr_auc inverted axis": 0.10032031806132344,
+    "pr_auc inappropriate item order": 0.014156517249924186,
+    "pr_auc 3d": 0.5182881527916322,
+    "pr_auc misrepresentation": 0.6824043475321688
+   },
+   "EfficientNetB0 | synthetic \u2192 real | seed 7": {
+    "caught": 0.5875,
+    "Hit@2": 0.7527777777777778,
+    "roc": 0.8390002413550992,
+    "pr_auc truncated axis": 0.23309662985698323,
+    "pr_auc inconsistent tick intervals": 0.09847949856731417,
+    "pr_auc inverted axis": 0.03628965622831677,
+    "pr_auc inappropriate item order": 0.02038808478361557,
+    "pr_auc 3d": 0.5177841224089439,
+    "pr_auc misrepresentation": 0.688266246368838
+   },
+   "EfficientNetB0 + OCR text (attention) | real only | seed 42": {
+    "caught": 0.6569444444444444,
+    "Hit@2": 0.7180555555555556,
+    "roc": 0.8651554546252413,
+    "pr_auc truncated axis": 0.14914146079973756,
+    "pr_auc inconsistent tick intervals": 0.07010960604596772,
+    "pr_auc inverted axis": 0.023064966212005628,
+    "pr_auc inappropriate item order": 0.017943819908019677,
+    "pr_auc 3d": 0.5505537341344289,
+    "pr_auc misrepresentation": 0.7170710075819957
+   },
+   "EfficientNetB0 + OCR text (attention) | real only | seed 7": {
+    "caught": 0.6534722222222222,
+    "Hit@2": 0.7465277777777778,
+    "roc": 0.8576536993154291,
+    "pr_auc truncated axis": 0.18542162920634192,
+    "pr_auc inconsistent tick intervals": 0.09551409668271119,
+    "pr_auc inverted axis": 0.044613002285152296,
+    "pr_auc inappropriate item order": 0.01769077962524364,
+    "pr_auc 3d": 0.4903162839170399,
+    "pr_auc misrepresentation": 0.6848027577742577
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic only | seed 42": {
+    "caught": 0.06805555555555555,
+    "Hit@2": 0.44166666666666665,
+    "roc": 0.4598407056345445,
+    "pr_auc truncated axis": 0.20225864374690278,
+    "pr_auc inconsistent tick intervals": 0.060394044244752844,
+    "pr_auc inverted axis": 0.06017540476843202,
+    "pr_auc inappropriate item order": 0.016439765881274368,
+    "pr_auc 3d": 0.167570107562305,
+    "pr_auc misrepresentation": 0.45586693053222305
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic only | seed 7": {
+    "caught": 0.15555555555555556,
+    "Hit@2": 0.30486111111111114,
+    "roc": 0.4918197077409162,
+    "pr_auc truncated axis": 0.1660893315440056,
+    "pr_auc inconsistent tick intervals": 0.0660588193304421,
+    "pr_auc inverted axis": 0.04761051118568993,
+    "pr_auc inappropriate item order": 0.01865624405991394,
+    "pr_auc 3d": 0.17173502946166277,
+    "pr_auc misrepresentation": 0.40652406483569997
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real | seed 42": {
+    "caught": 0.6888888888888889,
+    "Hit@2": 0.7444444444444445,
+    "roc": 0.8701054282955942,
+    "pr_auc truncated axis": 0.2736825912287461,
+    "pr_auc inconsistent tick intervals": 0.09144589368435448,
+    "pr_auc inverted axis": 0.15238852974552947,
+    "pr_auc inappropriate item order": 0.023717587704427626,
+    "pr_auc 3d": 0.49459743603473444,
+    "pr_auc misrepresentation": 0.6858111523749205
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real | seed 7": {
+    "caught": 0.6895833333333333,
+    "Hit@2": 0.7298611111111111,
+    "roc": 0.8684642136212042,
+    "pr_auc truncated axis": 0.2107851351315972,
+    "pr_auc inconsistent tick intervals": 0.09083631801025845,
+    "pr_auc inverted axis": 0.05659252768018381,
+    "pr_auc inappropriate item order": 0.01702345753530415,
+    "pr_auc 3d": 0.5430306547161162,
+    "pr_auc misrepresentation": 0.6605666917116878
+   },
+   "SigLIP | real only | seed 42": {
+    "caught": 0.8965277777777778,
+    "Hit@2": 0.8104166666666667,
+    "roc": 0.9610370589784097,
+    "pr_auc truncated axis": 0.3731350047393147,
+    "pr_auc inconsistent tick intervals": 0.28287057978977137,
+    "pr_auc inverted axis": 0.02499544953587287,
+    "pr_auc inappropriate item order": 0.044492839084983526,
+    "pr_auc 3d": 0.9111365827532952,
+    "pr_auc misrepresentation": 0.8314806779179484
+   },
+   "SigLIP | real only | seed 7": {
+    "caught": 0.8763888888888889,
+    "Hit@2": 0.8215277777777777,
+    "roc": 0.9537009610321223,
+    "pr_auc truncated axis": 0.3402231855537714,
+    "pr_auc inconsistent tick intervals": 0.2523120786005775,
+    "pr_auc inverted axis": 0.027574160671717605,
+    "pr_auc inappropriate item order": 0.05464628171270537,
+    "pr_auc 3d": 0.8825956391958751,
+    "pr_auc misrepresentation": 0.8237947040077654
+   },
+   "SigLIP | synthetic only | seed 42": {
+    "caught": 0.18125,
+    "Hit@2": 0.5958333333333333,
+    "roc": 0.6479896217307355,
+    "pr_auc truncated axis": 0.21613098968464062,
+    "pr_auc inconsistent tick intervals": 0.10115174040658016,
+    "pr_auc inverted axis": 0.06059255785453603,
+    "pr_auc inappropriate item order": 0.017272630094572965,
+    "pr_auc 3d": 0.40985619695474707,
+    "pr_auc misrepresentation": 0.44707697308496075
+   },
+   "SigLIP | synthetic only | seed 7": {
+    "caught": 0.24791666666666667,
+    "Hit@2": 0.40694444444444444,
+    "roc": 0.7452930270317711,
+    "pr_auc truncated axis": 0.2351465383824132,
+    "pr_auc inconsistent tick intervals": 0.08019191641636234,
+    "pr_auc inverted axis": 0.017688965660827824,
+    "pr_auc inappropriate item order": 0.013383310524379122,
+    "pr_auc 3d": 0.6593426321594239,
+    "pr_auc misrepresentation": 0.38474395699007874
+   },
+   "SigLIP | synthetic \u2192 real | seed 42": {
+    "caught": 0.8611111111111112,
+    "Hit@2": 0.8458333333333333,
+    "roc": 0.9521831665789011,
+    "pr_auc truncated axis": 0.42327151359580467,
+    "pr_auc inconsistent tick intervals": 0.28407753444189826,
+    "pr_auc inverted axis": 0.08844884334877612,
+    "pr_auc inappropriate item order": 0.05056772380585528,
+    "pr_auc 3d": 0.9233902276009832,
+    "pr_auc misrepresentation": 0.852988176845766
+   },
+   "SigLIP | synthetic \u2192 real | seed 7": {
+    "caught": 0.8847222222222222,
+    "Hit@2": 0.8465277777777778,
+    "roc": 0.9503099218887134,
+    "pr_auc truncated axis": 0.45057579927624325,
+    "pr_auc inconsistent tick intervals": 0.31675750677499975,
+    "pr_auc inverted axis": 0.1039764838825332,
+    "pr_auc inappropriate item order": 0.052831654137021664,
+    "pr_auc 3d": 0.8898254890724108,
+    "pr_auc misrepresentation": 0.8303671176774681
+   },
+   "SigLIP + OCR text (attention) | real only | seed 42": {
+    "caught": 0.8930555555555556,
+    "Hit@2": 0.8125,
+    "roc": 0.9600661532385466,
+    "pr_auc truncated axis": 0.4129995402648281,
+    "pr_auc inconsistent tick intervals": 0.2695006882812349,
+    "pr_auc inverted axis": 0.034661212200256114,
+    "pr_auc inappropriate item order": 0.07845959476178675,
+    "pr_auc 3d": 0.9182972454924093,
+    "pr_auc misrepresentation": 0.8140505247143228
+   },
+   "SigLIP + OCR text (attention) | real only | seed 7": {
+    "caught": 0.8791666666666667,
+    "Hit@2": 0.8055555555555556,
+    "roc": 0.9562845576619274,
+    "pr_auc truncated axis": 0.34518354827751313,
+    "pr_auc inconsistent tick intervals": 0.16847409121366994,
+    "pr_auc inverted axis": 0.029055100942243665,
+    "pr_auc inappropriate item order": 0.028217412105563652,
+    "pr_auc 3d": 0.9087181071628717,
+    "pr_auc misrepresentation": 0.8022393609577113
+   },
+   "SigLIP + OCR text (attention) | synthetic only | seed 42": {
+    "caught": 0.17916666666666667,
+    "Hit@2": 0.6673611111111111,
+    "roc": 0.6392701202387221,
+    "pr_auc truncated axis": 0.1525912921700155,
+    "pr_auc inconsistent tick intervals": 0.1024676845138822,
+    "pr_auc inverted axis": 0.03363320703757713,
+    "pr_auc inappropriate item order": 0.019225506891257058,
+    "pr_auc 3d": 0.46744475271701713,
+    "pr_auc misrepresentation": 0.45671355053119805
+   },
+   "SigLIP + OCR text (attention) | synthetic only | seed 7": {
+    "caught": 0.18958333333333333,
+    "Hit@2": 0.45694444444444443,
+    "roc": 0.6345494339125854,
+    "pr_auc truncated axis": 0.24678156153457767,
+    "pr_auc inconsistent tick intervals": 0.07556509741234668,
+    "pr_auc inverted axis": 0.061755196941815936,
+    "pr_auc inappropriate item order": 0.013923616496572545,
+    "pr_auc 3d": 0.6522360067664138,
+    "pr_auc misrepresentation": 0.41396142109690426
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real | seed 42": {
+    "caught": 0.8590277777777777,
+    "Hit@2": 0.8215277777777777,
+    "roc": 0.9383584562050201,
+    "pr_auc truncated axis": 0.31669922142019785,
+    "pr_auc inconsistent tick intervals": 0.3062437134100913,
+    "pr_auc inverted axis": 0.09019685914748032,
+    "pr_auc inappropriate item order": 0.052271624943878096,
+    "pr_auc 3d": 0.8977701818659237,
+    "pr_auc misrepresentation": 0.8426664075842579
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real | seed 7": {
+    "caught": 0.8784722222222222,
+    "Hit@2": 0.8361111111111111,
+    "roc": 0.952374056520976,
+    "pr_auc truncated axis": 0.46994499218747043,
+    "pr_auc inconsistent tick intervals": 0.26451378292744643,
+    "pr_auc inverted axis": 0.08957108903657683,
+    "pr_auc inappropriate item order": 0.015631565207341797,
+    "pr_auc 3d": 0.9129679698083712,
+    "pr_auc misrepresentation": 0.8563818118615869
+   },
+   "baseline: dummy": {
+    "caught": 0.0,
+    "Hit@2": 0.6305555555555555
+   },
+   "baseline: website only": {
+    "caught": 0.7576388888888889,
+    "Hit@2": 0.6916666666666667
+   }
+  },
+  "vs_baselines": {
+   "CNN from scratch | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.4067068983954701,
+        "ci95": [
+         -0.5060919592505003,
+         -0.3252697769152433
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.4531937397349535,
+        "ci95": [
+         -0.5051938566689088,
+         -0.4113368587979345
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.4299503190652118,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.2528280031341459,
+        "ci95": [
+         -0.28166298936952955,
+         -0.22266578427522352
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.15235556610627357,
+        "ci95": [
+         -0.1824939431873352,
+         -0.12163999231457483
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.20259178462020971,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.35063178917124416,
+        "ci95": [
+         0.24928475290399976,
+         0.4303629235801517
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.30414494783176077,
+        "ci95": [
+         0.25483904239661964,
+         0.3510257040599019
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.32738836850150244,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.19211548358663616,
+        "ci95": [
+         -0.2259663714945416,
+         -0.15749696259865484
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.09164304655876386,
+        "ci95": [
+         -0.11606444249693555,
+         -0.06978111130971898
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.14187926507270002,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "CNN from scratch | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.7107810839518135,
+        "ci95": [
+         -0.7385350063063707,
+         -0.6853652490968615
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.5981334919918272,
+        "ci95": [
+         -0.642075825434085,
+         -0.5574510819521179
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.6544572879718203,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.5476544592540418,
+        "ci95": [
+         -0.5762247474747475,
+         -0.5188456166706766
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.4622318583926988,
+        "ci95": [
+         -0.4957620355674736,
+         -0.4295216138577135
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.5049431588233703,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.0465576036149008,
+        "ci95": [
+         0.03341883089958667,
+         0.06087131176363236
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.1592051955748871,
+        "ci95": [
+         0.12601959034106924,
+         0.19557289858526414
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10288139959489395,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.4869419397065322,
+        "ci95": [
+         -0.5244048636892303,
+         -0.4536501976690807
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.4015193388451891,
+        "ci95": [
+         -0.4374591643741403,
+         -0.3652420143415906
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.44423063927586065,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "CNN from scratch | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.3874515688648244,
+        "ci95": [
+         -0.4543945746775936,
+         -0.3246158141038357
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.3556593705058381,
+        "ci95": [
+         -0.39897249629668813,
+         -0.3018250005008715
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.37155546968533126,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.2538633873232037,
+        "ci95": [
+         -0.2850729551037986,
+         -0.22297682041241204
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.13849565423162932,
+        "ci95": [
+         -0.16864151356930154,
+         -0.10520607957330874
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.19617952077741652,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.36988711870189,
+        "ci95": [
+         0.30144009918433073,
+         0.4342524293244254
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.40167931706087623,
+        "ci95": [
+         0.3586415115085764,
+         0.460160942049037
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.38578321788138314,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.19315086777569399,
+        "ci95": [
+         -0.22402551381998584,
+         -0.16573712600411347
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.07778313468411963,
+        "ci95": [
+         -0.10547755791225026,
+         -0.05582692051752497
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.1354670012299068,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "EfficientNetB0 | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.12694488648670327,
+        "ci95": [
+         -0.17157569994566307,
+         -0.0746295444086517
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.07766404475010241,
+        "ci95": [
+         -0.12158890866632915,
+         -0.0336086652763197
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.10230446561840284,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.0456868575741806,
+        "ci95": [
+         0.023966775745350912,
+         0.06545298668628514
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.03962494168231307,
+        "ci95": [
+         0.017631824712643678,
+         0.06090291262135914
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.04265589962824684,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.6303938010800111,
+        "ci95": [
+         0.5864024213775806,
+         0.6759183494474424
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.6796746428166119,
+        "ci95": [
+         0.6376151044196212,
+         0.7201343644221808
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.6550342219483115,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.10639937712169031,
+        "ci95": [
+         0.08369722875720138,
+         0.12710932630743946
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.10033746122982277,
+        "ci95": [
+         0.08173612150932096,
+         0.1179450715003109
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10336841917575654,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "EfficientNetB0 | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.6955831830722645,
+        "ci95": [
+         -0.7240091723637795,
+         -0.6679396542914288
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.6957063027773013,
+        "ci95": [
+         -0.7247459942752517,
+         -0.6685053983829059
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.695644742924783,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.25372143441090356,
+        "ci95": [
+         -0.2892222570532915,
+         -0.22084848040510915
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.39168523397606747,
+        "ci95": [
+         -0.4257028053769725,
+         -0.3559839853580417
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.3227033341934855,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.06175550449444979,
+        "ci95": [
+         0.040177810212102545,
+         0.08287757007621716
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.06163238478941305,
+        "ci95": [
+         0.03834255522377785,
+         0.08105815987143222
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.06169394464193142,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.19300891486339386,
+        "ci95": [
+         -0.2293891463024534,
+         -0.16062389233495794
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.3309727144285578,
+        "ci95": [
+         -0.36706591243851266,
+         -0.2967076534667353
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.26199081464597584,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "EfficientNetB0 | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.11158109056705162,
+        "ci95": [
+         -0.150609145091588,
+         -0.07421807747489244
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.1732435494591963,
+        "ci95": [
+         -0.23368722014240623,
+         -0.11383719416970334
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.14241232001312396,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.0456194183223156,
+        "ci95": [
+         0.017482163761285245,
+         0.07208912025700796
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.060997120473204235,
+        "ci95": [
+         0.033400662965231864,
+         0.08862238105097281
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.053308269397759914,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.6457575969996627,
+        "ci95": [
+         0.6099721869040051,
+         0.6806535612946665
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.584095138107518,
+        "ci95": [
+         0.527161200283118,
+         0.6498577591287334
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.6149263675535903,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1063319378698253,
+        "ci95": [
+         0.08170845030576054,
+         0.1335259895075148
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.12170964002071394,
+        "ci95": [
+         0.09438383395162683,
+         0.14688598701959543
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11402078894526962,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "EfficientNetB0 + OCR text (attention) | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.0976754349659847,
+        "ci95": [
+         -0.1371582241082939,
+         -0.043142625759958614
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.10325275484945096,
+        "ci95": [
+         -0.14793851637051136,
+         -0.05618047398604299
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.10046409490771782,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.026887290586630665,
+        "ci95": [
+         0.0037944272222622923,
+         0.047735870818915734
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.05498308935679484,
+        "ci95": [
+         0.02831436052479632,
+         0.07934468307820221
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.040935189971712756,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.6596632526007296,
+        "ci95": [
+         0.6219579745970215,
+         0.7107908684236118
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.6540859327172633,
+        "ci95": [
+         0.6128644813932006,
+         0.6984220340524762
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.6568745926589965,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08759981013414037,
+        "ci95": [
+         0.07119727718048217,
+         0.10573876329301822
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.11569560890430454,
+        "ci95": [
+         0.09505262859229789,
+         0.13576779145144752
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10164770951922245,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.6890818796983856,
+        "ci95": [
+         -0.7148094464427329,
+         -0.6615199530516432
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.6018935035609824,
+        "ci95": [
+         -0.6455975512376897,
+         -0.5631683723506133
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.645487691629684,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.25020861849565446,
+        "ci95": [
+         -0.288619284540673,
+         -0.21471750193847136
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.38600814371971237,
+        "ci95": [
+         -0.4214555140906917,
+         -0.3500741810149826
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.3181083811076834,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.0682568078683287,
+        "ci95": [
+         0.048377632813648236,
+         0.09181817321523203
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.15544518400573193,
+        "ci95": [
+         0.11891084450717479,
+         0.18745324990360074
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11185099593703032,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.18949609894814476,
+        "ci95": [
+         -0.22887022468815563,
+         -0.15381805042556607
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.3252956241722027,
+        "ci95": [
+         -0.3626912087277765,
+         -0.28932457945209616
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.25739586156017374,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.0705061291471904,
+        "ci95": [
+         -0.11793103448275866,
+         -0.034344491249298295
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.07825665017694679,
+        "ci95": [
+         -0.14310763568074023,
+         -0.030658516276799906
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.07438138966206859,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.05415176639409913,
+        "ci95": [
+         0.024535739830097523,
+         0.08127540002918142
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.03936344374044849,
+        "ci95": [
+         0.00769222204712543,
+         0.06583571957431242
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.04675760506727381,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.686832558419524,
+        "ci95": [
+         0.6497290017784374,
+         0.7234424187232231
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.6790820373897676,
+        "ci95": [
+         0.6173149181467159,
+         0.7264548498922333
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.6829572979046458,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.11486428594160884,
+        "ci95": [
+         0.0882829129930383,
+         0.1385198067056437
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.1000759632879582,
+        "ci95": [
+         0.07621656989424504,
+         0.12535563822461082
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10747012461478353,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.13697249745240314,
+        "ci95": [
+         0.10790738266502291,
+         0.1658487529476565
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.12228848499677564,
+        "ci95": [
+         0.08979623044096725,
+         0.1501823968805787
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1296304912245894,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.11996900402844245,
+        "ci95": [
+         0.09279871915352761,
+         0.1464206829965082
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.1302548164640018,
+        "ci95": [
+         0.10655739188129566,
+         0.1555897359481094
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.12511191024622212,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8943111850191174,
+        "ci95": [
+         0.8689427988740002,
+         0.9154546356958507
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.8796271725634898,
+        "ci95": [
+         0.8540455042838517,
+         0.9065256400802053
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8869691787913037,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.18068152357595216,
+        "ci95": [
+         0.1564019925944612,
+         0.20488058898076583
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.19096733601151147,
+        "ci95": [
+         0.16847038278685653,
+         0.218830629073015
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.18582442979373182,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.577723185084233,
+        "ci95": [
+         -0.6156086631814787,
+         -0.540381464549034
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.5116226855338649,
+        "ci95": [
+         -0.5966094395711081,
+         -0.419230185348632
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.5446729353090489,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.09657562502460597,
+        "ci95": [
+         -0.1299395212053459,
+         -0.06372674761939917
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.2837742677844179,
+        "ci95": [
+         -0.31629256259428773,
+         -0.2458247246669553
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.19017494640451194,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.17961550248248115,
+        "ci95": [
+         0.1508571217705575,
+         0.20843592958718493
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.2457160020328495,
+        "ci95": [
+         0.17198674246360846,
+         0.3406756533700136
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.21266575225766532,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.035863105477096265,
+        "ci95": [
+         -0.06960606435572332,
+         -0.0028088915190294882
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.2230617482369082,
+        "ci95": [
+         -0.26292191255538633,
+         -0.18331489480488958
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.12946242685700224,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "SigLIP | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.1022424373479653,
+        "ci95": [
+         0.07252699226866144,
+         0.13339931385926732
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.12175935884472047,
+        "ci95": [
+         0.0863797511093961,
+         0.15319128436188326
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1120008980963429,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1550676822420991,
+        "ci95": [
+         0.12465486820871431,
+         0.18036477697656728
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.15541295351141055,
+        "ci95": [
+         0.1325080906148867,
+         0.17959762663443576
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15524031787675482,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8595811249146796,
+        "ci95": [
+         0.8324122807017544,
+         0.8895146287741911
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.8790980464114349,
+        "ci95": [
+         0.8480750530410184,
+         0.9020945785493362
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8693395856630572,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2157802017896088,
+        "ci95": [
+         0.1894677048861203,
+         0.24144358287947318
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.21612547305892027,
+        "ci95": [
+         0.1901937391271282,
+         0.24078341437898365
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.21595283742426452,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP + OCR text (attention) | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.13559367682509052,
+        "ci95": [
+         0.10690454012444918,
+         0.16647458941951102
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.1193687248190253,
+        "ci95": [
+         0.08882433356117565,
+         0.1497140401825401
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1274812008220579,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.12147723979271569,
+        "ci95": [
+         0.09516245868204518,
+         0.14575618170092844
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.11437021300462057,
+        "ci95": [
+         0.09140140553947909,
+         0.13595432018523781
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11792372639866813,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8929323643918049,
+        "ci95": [
+         0.8676487121252201,
+         0.9164090686724148
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.8767074123857396,
+        "ci95": [
+         0.8533831016513175,
+         0.901218357919577
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8848198883887722,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.18218975934022538,
+        "ci95": [
+         0.15620378037929208,
+         0.20723345641484286
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.17508273255213028,
+        "ci95": [
+         0.15352798838109205,
+         0.19805453431372544
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.17863624594617783,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP + OCR text (attention) | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.5769135064096544,
+        "ci95": [
+         -0.6111912393162393,
+         -0.5437175226699885
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.5646596953524172,
+        "ci95": [
+         -0.6049603404923307,
+         -0.5145752292303418
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.5707866008810358,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.024734873055071896,
+        "ci95": [
+         -0.057589506402829095,
+         0.008373911774719094
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.2342823141760345,
+        "ci95": [
+         -0.2679743511219285,
+         -0.1971929824561404
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.1295085936155532,
+      "verdict": "\u2796"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.18042518115705994,
+        "ci95": [
+         0.1558759183232498,
+         0.2049881153131169
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.192678992214297,
+        "ci95": [
+         0.16003857163218282,
+         0.23686126135114338
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.18655208668567846,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.03597764649243781,
+        "ci95": [
+         0.005901752662042729,
+         0.06622628854705843
+        ],
+        "beats": true
+       },
+       {
+        "diff": -0.17356979462852484,
+        "ci95": [
+         -0.21077103029133706,
+         -0.13665131952090215
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.06879607406804351,
+      "verdict": "\u2796"
+     }
+    }
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.10434191696058676,
+        "ci95": [
+         0.06982039712775857,
+         0.1393423197226357
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.11849677650690119,
+        "ci95": [
+         0.08818067599117423,
+         0.14612102304955396
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11141934673374397,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.13053723299970804,
+        "ci95": [
+         0.1019715949188427,
+         0.15928194619662125
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.14472451567042308,
+        "ci95": [
+         0.11724156672978468,
+         0.1661103720942087
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.13763087433506555,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.861680604527301,
+        "ci95": [
+         0.8296252424064762,
+         0.8919920963644428
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.8758354640736156,
+        "ci95": [
+         0.8481437024733331,
+         0.900459304273377
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8687580343004583,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.19124975254721777,
+        "ci95": [
+         0.16135802938507202,
+         0.2184093569550366
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.20543703521793277,
+        "ci95": [
+         0.1800774618605185,
+         0.2300989514666616
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.19834339388257527,
+      "verdict": "\u2705"
+     }
+    }
+   }
+  },
+  "changes": {
+   "CNN from scratch: synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.3040741855563434,
+       "ci95": [
+        -0.3858680451503346,
+        -0.20173294836416064
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.14493975225687367,
+       "ci95": [
+        -0.1996086551624283,
+        -0.08739476542874601
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.22450696890660854,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.29482645611989594,
+       "ci95": [
+        -0.3197504149639394,
+        -0.2666809303930155
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.3098762922864252,
+       "ci95": [
+        -0.34606223454034984,
+        -0.2751414640319997
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.3023513742031606,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "CNN from scratch: synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.019255329530645723,
+       "ci95": [
+        -0.08807720448359625,
+        0.1232875181584534
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.09753436922911543,
+       "ci95": [
+        0.03808055152394779,
+        0.1613059148624002
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.05839484937988058,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.0010353841890578313,
+       "ci95": [
+        -0.03897157663293764,
+        0.03326702930908499
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.013859911874644238,
+       "ci95": [
+        0.0027433897456080798,
+        0.024781318809797552
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.006412263842793203,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.5686382965855612,
+       "ci95": [
+        -0.622828620850624,
+        -0.5166894586178474
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.6180422580271988,
+       "ci95": [
+        -0.6672979535986511,
+        -0.5680187605829558
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.5933402773063801,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.2994082919850842,
+       "ci95": [
+        -0.3322585706824837,
+        -0.2701622035509347
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.4313101756583806,
+       "ci95": [
+        -0.46329821079821076,
+        -0.3999767509926786
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.3653592338217324,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "EfficientNetB0: synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.015363795919651674,
+       "ci95": [
+        -0.024870956871066982,
+        0.05695848218637036
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.09557950470909388,
+       "ci95": [
+        -0.15776031424942377,
+        -0.03835692339773453
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.0401078543947211,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -6.743925186500502e-05,
+       "ci95": [
+        -0.01961629874673964,
+        0.02272580723163479
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.021372178790891164,
+       "ci95": [
+        -0.003420337928404896,
+        0.04757194396454198
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.01065236976951308,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0 + OCR text (attention): synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.5914064447324009,
+       "ci95": [
+        -0.6436370073498524,
+        -0.5441808281430923
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.4986407487115314,
+       "ci95": [
+        -0.5581152871099385,
+        -0.44402993201930024
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.5450235967219661,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.2770959090822851,
+       "ci95": [
+        -0.30933897202064276,
+        -0.24488155922038984
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.4409912330765073,
+       "ci95": [
+        -0.474790416532949,
+        -0.4086734786328596
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.3590435710793962,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "EfficientNetB0 + OCR text (attention): synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.0271693058187943,
+       "ci95": [
+        -0.01950658822639883,
+        0.07341851950456377
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.02499610467250417,
+       "ci95": [
+        -0.03270387765491988,
+        0.07487143808572372
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.026082705245649235,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.027264475807468463,
+       "ci95": [
+        0.002090522101391537,
+        0.05092698736608348
+       ],
+       "beats": true
+      },
+      {
+       "diff": -0.015619645616346354,
+       "ci95": [
+        -0.037132059192019465,
+        0.008783824450049715
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.005822415095561055,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP: synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.7146956825366363,
+       "ci95": [
+        -0.7515031220926072,
+        -0.6767281320110983
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.6339111705306405,
+       "ci95": [
+        -0.7103998819115098,
+        -0.5346065439414954
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.6743034265336384,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.21654462905304844,
+       "ci95": [
+        -0.24966160179478733,
+        -0.1868545760459901
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.41402908424841967,
+       "ci95": [
+        -0.44530128051412404,
+        -0.3838174273858921
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.3152868566507341,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "SigLIP: synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.03473006010443781,
+       "ci95": [
+        -0.0627712964390769,
+        -0.0034260435061384312
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0005291261520551512,
+       "ci95": [
+        -0.030388580773606372,
+        0.026429792002105462
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.017629593128246482,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.03509867821365665,
+       "ci95": [
+        0.01273206263213528,
+        0.055766550522648096
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.02515813704740877,
+       "ci95": [
+        0.008268356075373615,
+        0.042513638589047144
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.03012840763053271,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP + OCR text (attention): synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.7125071832347449,
+       "ci95": [
+        -0.7456155350159971,
+        -0.6741405840411031
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.6840284201714426,
+       "ci95": [
+        -0.7315362931642001,
+        -0.6336777246359118
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.6982678017030938,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.14621211284778757,
+       "ci95": [
+        -0.17224556862878646,
+        -0.11577420289597963
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.34865252718065504,
+       "ci95": [
+        -0.3790277177386009,
+        -0.31966564697665045
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.2474323200142213,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "SigLIP + OCR text (attention): synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.03125175986450377,
+       "ci95": [
+        -0.06532745197361295,
+        -0.0041999941194054815
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0008719483121241289,
+       "ci95": [
+        -0.030563681864054462,
+        0.026196778913829016
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.01606185408831395,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.009059993206992382,
+       "ci95": [
+        -0.012146794144233905,
+        0.030068364439478704
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.030354302665802524,
+       "ci95": [
+        0.010606730383682497,
+        0.04818095901313173
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.019707147936397454,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: + OCR text vs image only (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.02926945152071859,
+       "ci95": [
+        -0.013663127286124023,
+        0.07774876522945671
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.02558871009934853,
+       "ci95": [
+        -0.06488887740334913,
+        0.01089093007527634
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.0018403707106850308,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.01879956698754994,
+       "ci95": [
+        -0.03712912845186187,
+        -0.0020897572522951212
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.015358147674481782,
+       "ci95": [
+        -0.004209924114920108,
+        0.03439463859193463
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.0017207096565340797,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: + OCR text vs image only (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.006501303373878916,
+       "ci95": [
+        -0.018421961942542222,
+        0.0308228970626886
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.0938127992163189,
+       "ci95": [
+        0.05628189352763185,
+        0.1249262695663731
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.050157051295098905,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.003512815915249117,
+       "ci95": [
+        -0.020916377924951872,
+        0.02828185314436295
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.005677090256355114,
+       "ci95": [
+        -0.01969522993266969,
+        0.028383275117577482
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.004594953085802116,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: + OCR text vs image only (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.04107496141986122,
+       "ci95": [
+        0.002758177861805691,
+        0.07643890722284857
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.0949868992822495,
+       "ci95": [
+        0.031849887295573295,
+        0.1624932549487375
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.06803093035105537,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.008532348071783526,
+       "ci95": [
+        -0.01187962356025842,
+        0.028980746179202845
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.021633676732755736,
+       "ci95": [
+        -0.04279436174291585,
+        -0.001753720298771626
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.006550664330486105,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP: + OCR text vs image only (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.0013788206273125962,
+       "ci95": [
+        -0.01920733254397836,
+        0.01578375517924699
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0029197601777503144,
+       "ci95": [
+        -0.024168520124689775,
+        0.017775781226621233
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.002149290402531455,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.0015082357642732284,
+       "ci95": [
+        -0.014925911071059107,
+        0.02115241925492206
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.015884603459381228,
+       "ci95": [
+        -0.03429196859903383,
+        0.0031909097282734095
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.007188183847554,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP: + OCR text vs image only (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.0008096786745787893,
+       "ci95": [
+        -0.026955212871796627,
+        0.02740542869325682
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0530370098185525,
+       "ci95": [
+        -0.12773876774504342,
+        0.020925943545035193
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.026113665571986855,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.07184075196953407,
+       "ci95": [
+        0.05110119017613194,
+        0.09260071978596034
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.049491953608383384,
+       "ci95": [
+        0.03192909196206655,
+        0.07131938094170015
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.060666352788958725,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP: + OCR text vs image only (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.0020994796126214375,
+       "ci95": [
+        -0.03338012366574721,
+        0.03141562064156203
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0032625823378192925,
+       "ci95": [
+        -0.024716879093711598,
+        0.021523445390275536
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.0005815513625989275,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.024530449242391037,
+       "ci95": [
+        -0.045055812388448316,
+        -0.010548185358710731
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.010688437840987471,
+       "ci95": [
+        -0.025907651397723015,
+        0.0031075133255512232
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.017609443541689255,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0 vs CNN from scratch (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.2797620119087668,
+       "ci95": [
+        0.18781013845616348,
+        0.3834691252144082
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.3755296949848511,
+       "ci95": [
+        0.3226738485819503,
+        0.4324816695711201
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.32764585344680897,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.29851486070832645,
+       "ci95": [
+        0.27028991435870864,
+        0.32366152414285554
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.19198050778858664,
+       "ci95": [
+        0.1686971877186844,
+        0.21654452149791956
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.24524768424845655,
+     "verdict": "\u2705"
+    }
+   },
+   "EfficientNetB0 vs CNN from scratch (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.01519790087954899,
+       "ci95": [
+        -0.008673671159761042,
+        0.0410197376813965
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.09757281078547406,
+       "ci95": [
+        -0.13878446084839413,
+        -0.05669505016066131
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.041187454952962534,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.29393302484313827,
+       "ci95": [
+        0.2594537115804268,
+        0.32575709494930494
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.07054662441663129,
+       "ci95": [
+        0.04065111561866127,
+        0.10185985656590843
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.18223982462988478,
+     "verdict": "\u2705"
+    }
+   },
+   "EfficientNetB0 vs CNN from scratch (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.2758704782977728,
+       "ci95": [
+        0.19816590161270664,
+        0.3517661556900118
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.18241582104664184,
+       "ci95": [
+        0.10724077442827441,
+        0.25849381566697693
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.2291431496722073,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.29948280564551927,
+       "ci95": [
+        0.27142675761065344,
+        0.33115608596443474
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.19949277470483356,
+       "ci95": [
+        0.17567457761119729,
+        0.22372237569060777
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.24948779017517642,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP vs EfficientNetB0 (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.26391738393910646,
+       "ci95": [
+        0.21558865964507287,
+        0.30241084068114366
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.19995252974687805,
+       "ci95": [
+        0.16328271207240372,
+        0.24256180555555545
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.23193495684299226,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.07428214645426183,
+       "ci95": [
+        0.04892040527259059,
+        0.09626317952586784
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.09062987478168871,
+       "ci95": [
+        0.06953753793376438,
+        0.11534393414397416
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.08245601061797528,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP vs EfficientNetB0 (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.11785999798803137,
+       "ci95": [
+        0.08128852133276912,
+        0.15347287720353558
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.18408361724343644,
+       "ci95": [
+        0.10805116334485047,
+        0.27666233942687735
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.15097180761573392,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.1571458093862976,
+       "ci95": [
+        0.12778756077484185,
+        0.18747907857646232
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.10791096619164961,
+       "ci95": [
+        0.07982603167405712,
+        0.13749280328693514
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.1325283877889736,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP vs EfficientNetB0 (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.21382352791501696,
+       "ci95": [
+        0.1745668021634696,
+        0.25581177441216335
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.2950029083039168,
+       "ci95": [
+        0.23371908521639206,
+        0.3535170521711247
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.2544132181094669,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.10944826391978348,
+       "ci95": [
+        0.08426698680462195,
+        0.13285131382058632
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.09441583303820633,
+       "ci95": [
+        0.07333719770196939,
+        0.11938264402961053
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.1019320484789949,
+     "verdict": "\u2705"
+    }
+   }
+  },
+  "per_issue": {
+   "CNN from scratch | real only": {
+    "truncated axis": 0.09094058864175074,
+    "inconsistent tick intervals": 0.05491694307536774,
+    "inverted axis": 0.04360702905998851,
+    "inappropriate item order": 0.015705573101734115,
+    "3d": 0.18418261104395725,
+    "misrepresentation": 0.48549027412307394
+   },
+   "CNN from scratch | synthetic \u2192 real": {
+    "truncated axis": 0.12054306933584459,
+    "inconsistent tick intervals": 0.07621486018461884,
+    "inverted axis": 0.016782257504341522,
+    "inappropriate item order": 0.017729225112574576,
+    "3d": 0.2460251488626738,
+    "misrepresentation": 0.5727085082387364
+   },
+   "EfficientNetB0 | real only": {
+    "truncated axis": 0.16357446411524743,
+    "inconsistent tick intervals": 0.08869237549401346,
+    "inverted axis": 0.020647723580827282,
+    "inappropriate item order": 0.017990441888279446,
+    "3d": 0.5051541612884645,
+    "misrepresentation": 0.7180563134597772
+   },
+   "EfficientNetB0 | synthetic \u2192 real": {
+    "truncated axis": 0.20603069792821932,
+    "inconsistent tick intervals": 0.10041502697847161,
+    "inverted axis": 0.06830498714482011,
+    "inappropriate item order": 0.017272301016769877,
+    "3d": 0.518036137600288,
+    "misrepresentation": 0.6853352969505034
+   },
+   "EfficientNetB0 + OCR text (attention) | real only": {
+    "truncated axis": 0.16728154500303974,
+    "inconsistent tick intervals": 0.08281185136433945,
+    "inverted axis": 0.033838984248578965,
+    "inappropriate item order": 0.017817299766631656,
+    "3d": 0.5204350090257344,
+    "misrepresentation": 0.7009368826781267
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real": {
+    "truncated axis": 0.24223386318017165,
+    "inconsistent tick intervals": 0.09114110584730646,
+    "inverted axis": 0.10449052871285663,
+    "inappropriate item order": 0.02037052261986589,
+    "3d": 0.5188140453754253,
+    "misrepresentation": 0.6731889220433042
+   },
+   "SigLIP | real only": {
+    "truncated axis": 0.35667909514654306,
+    "inconsistent tick intervals": 0.2675913291951745,
+    "inverted axis": 0.026284805103795238,
+    "inappropriate item order": 0.04956956039884445,
+    "3d": 0.8968661109745852,
+    "misrepresentation": 0.8276376909628569
+   },
+   "SigLIP | synthetic \u2192 real": {
+    "truncated axis": 0.43692365643602393,
+    "inconsistent tick intervals": 0.300417520608449,
+    "inverted axis": 0.09621266361565466,
+    "inappropriate item order": 0.05169968897143847,
+    "3d": 0.906607858336697,
+    "misrepresentation": 0.841677647261617
+   },
+   "SigLIP + OCR text (attention) | real only": {
+    "truncated axis": 0.37909154427117064,
+    "inconsistent tick intervals": 0.2189873897474524,
+    "inverted axis": 0.03185815657124989,
+    "inappropriate item order": 0.0533385034336752,
+    "3d": 0.9135076763276405,
+    "misrepresentation": 0.808144942836017
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real": {
+    "truncated axis": 0.39332210680383417,
+    "inconsistent tick intervals": 0.28537874816876885,
+    "inverted axis": 0.08988397409202858,
+    "inappropriate item order": 0.03395159507560995,
+    "3d": 0.9053690758371475,
+    "misrepresentation": 0.8495241097229225
+   }
+  },
+  "appendix": {
+   "EfficientNetB0 + 12 OCR rule features | real only | seed 42": {
+    "caught": 0.6444444444444445,
+    "Hit@2": 0.7458333333333333,
+    "roc": 0.8636755090398455,
+    "pr_auc truncated axis": 0.1557704968813572,
+    "pr_auc inconsistent tick intervals": 0.07629624007669472,
+    "pr_auc inverted axis": 0.0180784928712297,
+    "pr_auc inappropriate item order": 0.013847666500872583,
+    "pr_auc 3d": 0.4422035699896857,
+    "pr_auc misrepresentation": 0.7022777710634249
+   },
+   "EfficientNetB0 + 12 OCR rule features | real only | seed 7": {
+    "caught": 0.6680555555555555,
+    "Hit@2": 0.7506944444444444,
+    "roc": 0.8658169870107074,
+    "pr_auc truncated axis": 0.17038925924931836,
+    "pr_auc inconsistent tick intervals": 0.09301584013689176,
+    "pr_auc inverted axis": 0.016722941378256015,
+    "pr_auc inappropriate item order": 0.01994226357745714,
+    "pr_auc 3d": 0.4976031580528652,
+    "pr_auc misrepresentation": 0.7119986598071991
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic only | seed 42": {
+    "caught": 0.11180555555555556,
+    "Hit@2": 0.3840277777777778,
+    "roc": 0.5203862778655433,
+    "pr_auc truncated axis": 0.20878937897030814,
+    "pr_auc inconsistent tick intervals": 0.0739152161318552,
+    "pr_auc inverted axis": 0.07008659987870969,
+    "pr_auc inappropriate item order": 0.016899424886348154,
+    "pr_auc 3d": 0.253862654234399,
+    "pr_auc misrepresentation": 0.42394636461364704
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic only | seed 7": {
+    "caught": 0.11319444444444444,
+    "Hit@2": 0.3951388888888889,
+    "roc": 0.5251870502018606,
+    "pr_auc truncated axis": 0.1968255801034753,
+    "pr_auc inconsistent tick intervals": 0.07560193611916663,
+    "pr_auc inverted axis": 0.06860791067634658,
+    "pr_auc inappropriate item order": 0.020507417727077204,
+    "pr_auc 3d": 0.134160150787849,
+    "pr_auc misrepresentation": 0.36814512031806745
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic \u2192 real | seed 42": {
+    "caught": 0.7006944444444444,
+    "Hit@2": 0.7395833333333334,
+    "roc": 0.8765825215025452,
+    "pr_auc truncated axis": 0.26942835447435787,
+    "pr_auc inconsistent tick intervals": 0.09505023596413786,
+    "pr_auc inverted axis": 0.06704695200364856,
+    "pr_auc inappropriate item order": 0.020767501407509034,
+    "pr_auc 3d": 0.6005863214513435,
+    "pr_auc misrepresentation": 0.7063296304512352
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic \u2192 real | seed 7": {
+    "caught": 0.6409722222222223,
+    "Hit@2": 0.7576388888888889,
+    "roc": 0.8658027251184834,
+    "pr_auc truncated axis": 0.2877474249204922,
+    "pr_auc inconsistent tick intervals": 0.12156942977664387,
+    "pr_auc inverted axis": 0.08403266680988106,
+    "pr_auc inappropriate item order": 0.019955925825233378,
+    "pr_auc 3d": 0.5631339804452186,
+    "pr_auc misrepresentation": 0.6976620516718176
+   },
+   "EfficientNetB0 + OCR box set | real only | seed 42": {
+    "caught": 0.6611111111111111,
+    "Hit@2": 0.7444444444444445,
+    "roc": 0.8726550157977884,
+    "pr_auc truncated axis": 0.1778708918317438,
+    "pr_auc inconsistent tick intervals": 0.06212457855636129,
+    "pr_auc inverted axis": 0.01830422753090822,
+    "pr_auc inappropriate item order": 0.0198703934164919,
+    "pr_auc 3d": 0.4570813549091878,
+    "pr_auc misrepresentation": 0.7022467318239473
+   },
+   "EfficientNetB0 + OCR box set | real only | seed 7": {
+    "caught": 0.6368055555555555,
+    "Hit@2": 0.7458333333333333,
+    "roc": 0.8564644769176759,
+    "pr_auc truncated axis": 0.14375650233261203,
+    "pr_auc inconsistent tick intervals": 0.08570513357799123,
+    "pr_auc inverted axis": 0.019955551951455364,
+    "pr_auc inappropriate item order": 0.0167076595371605,
+    "pr_auc 3d": 0.4882967680754616,
+    "pr_auc misrepresentation": 0.7083841979786558
+   },
+   "EfficientNetB0 + OCR box set | synthetic only | seed 42": {
+    "caught": 0.09236111111111112,
+    "Hit@2": 0.5152777777777777,
+    "roc": 0.5181416754432158,
+    "pr_auc truncated axis": 0.17120576775384833,
+    "pr_auc inconsistent tick intervals": 0.06445166997840056,
+    "pr_auc inverted axis": 0.08535322924773704,
+    "pr_auc inappropriate item order": 0.018191498562780753,
+    "pr_auc 3d": 0.17691402884159854,
+    "pr_auc misrepresentation": 0.45632006439247713
+   },
+   "EfficientNetB0 + OCR box set | synthetic only | seed 7": {
+    "caught": 0.10208333333333333,
+    "Hit@2": 0.32916666666666666,
+    "roc": 0.5267004563805512,
+    "pr_auc truncated axis": 0.16461865306844758,
+    "pr_auc inconsistent tick intervals": 0.0753130153050994,
+    "pr_auc inverted axis": 0.03025920186708242,
+    "pr_auc inappropriate item order": 0.015074786164890289,
+    "pr_auc 3d": 0.15459561130026975,
+    "pr_auc misrepresentation": 0.39001666363517973
+   },
+   "EfficientNetB0 + OCR box set | synthetic \u2192 real | seed 42": {
+    "caught": 0.6173611111111111,
+    "Hit@2": 0.7458333333333333,
+    "roc": 0.8645268342987538,
+    "pr_auc truncated axis": 0.22893216424501,
+    "pr_auc inconsistent tick intervals": 0.104372247323066,
+    "pr_auc inverted axis": 0.07142194395144252,
+    "pr_auc inappropriate item order": 0.01573022445259345,
+    "pr_auc 3d": 0.5423334081886222,
+    "pr_auc misrepresentation": 0.6705650587577487
+   },
+   "EfficientNetB0 + OCR box set | synthetic \u2192 real | seed 7": {
+    "caught": 0.6597222222222222,
+    "Hit@2": 0.7666666666666667,
+    "roc": 0.8622218931016323,
+    "pr_auc truncated axis": 0.2020602410012694,
+    "pr_auc inconsistent tick intervals": 0.10712521699300943,
+    "pr_auc inverted axis": 0.044225431596640996,
+    "pr_auc inappropriate item order": 0.0159076042458685,
+    "pr_auc 3d": 0.6210127143958717,
+    "pr_auc misrepresentation": 0.6763856512573238
+   },
+   "SigLIP + 12 OCR rule features | real only | seed 42": {
+    "caught": 0.8881944444444444,
+    "Hit@2": 0.8034722222222223,
+    "roc": 0.9616415437949799,
+    "pr_auc truncated axis": 0.3321803751868237,
+    "pr_auc inconsistent tick intervals": 0.28683658563382886,
+    "pr_auc inverted axis": 0.019285106848855926,
+    "pr_auc inappropriate item order": 0.07602130046702109,
+    "pr_auc 3d": 0.8908770760565732,
+    "pr_auc misrepresentation": 0.8342056520627259
+   },
+   "SigLIP + OCR box set | real only | seed 42": {
+    "caught": 0.8583333333333333,
+    "Hit@2": 0.8326388888888889,
+    "roc": 0.9517459847288046,
+    "pr_auc truncated axis": 0.4152936726642138,
+    "pr_auc inconsistent tick intervals": 0.23899001526519004,
+    "pr_auc inverted axis": 0.03274123841137025,
+    "pr_auc inappropriate item order": 0.030388902748491056,
+    "pr_auc 3d": 0.9118759007200571,
+    "pr_auc misrepresentation": 0.816514300711993
+   }
+  },
+  "ladder_vs_baselines": {
+   "E8 fine-tuned small CNN from scratch, real charts only": {
+    "caught": 0.3611111111111111,
+    "Hit@2": 0.4597222222222222,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.3974436173299503,
+        "ci95": [
+         -0.4636579037800687,
+         -0.3298650820220958
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.3974436173299503,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.23256054759267433,
+        "ci95": [
+         -0.268071875,
+         -0.1999212633296936
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.23256054759267433,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.359895070236764,
+        "ci95": [
+         0.29620471164693896,
+         0.421439691027645
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.359895070236764,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.17184802804516464,
+        "ci95": [
+         -0.20310078134689324,
+         -0.13901458138724496
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.17184802804516464,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned small CNN from scratch, synthetic pretraining": {
+    "caught": 0.4340277777777778,
+    "Hit@2": 0.39444444444444443,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.32804840039525907,
+        "ci95": [
+         -0.3906316753466738,
+         -0.27502702359308806
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.32804840039525907,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.2955250229799278,
+        "ci95": [
+         -0.32554087101686974,
+         -0.26754037492923105
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.2955250229799278,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.42929028717145534,
+        "ci95": [
+         0.37247162463309624,
+         0.47587327667925844
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.42929028717145534,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.23481250343241805,
+        "ci95": [
+         -0.27325672101187903,
+         -0.20047691993464054
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.23481250343241805,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     }
+    }
+   },
+   "E1 real only: effb0": {
+    "caught": 0.5743055555555555,
+    "Hit@2": 0.7409722222222223,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.18766863305021206,
+        "ci95": [
+         -0.26497919334186937,
+         -0.13171945315072503
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.18766863305021206,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.05054172098660816,
+        "ci95": [
+         0.022820558946068638,
+         0.07592641054001883
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.05054172098660816,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5696700545165023,
+        "ci95": [
+         0.49141335340540593,
+         0.6241302748937723
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.5696700545165023,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.11125424053411789,
+        "ci95": [
+         0.08833080752617321,
+         0.13460750549471392
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11125424053411789,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E1 real only: siglip_so400m + clip_l336": {
+    "caught": 0.8583333333333333,
+    "Hit@2": 0.7729166666666667,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.10106350128105732,
+        "ci95": [
+         0.06262812885205955,
+         0.13899667114023306
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10106350128105732,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08226763980661067,
+        "ci95": [
+         0.058969657587114414,
+         0.10817816091954016
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08226763980661067,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8584021888477716,
+        "ci95": [
+         0.8254831659486376,
+         0.8887654681018686
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8584021888477716,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.14298015935412034,
+        "ci95": [
+         0.11659221719565505,
+         0.16586522965350523
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.14298015935412034,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB0, synthetic pretraining, website-balanced": {
+    "caught": 0.5006944444444444,
+    "Hit@2": 0.6680555555555555,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.2548529286639795,
+        "ci95": [
+         -0.3065054443677632,
+         -0.18542550278844636
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.2548529286639795,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.022469040344649454,
+        "ci95": [
+         -0.05452276051527282,
+         0.004291160234670835
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.022469040344649454,
+      "verdict": "\u2796 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5024857589027348,
+        "ci95": [
+         0.452232942345738,
+         0.564690931708991
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.5024857589027348,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.03824347920286025,
+        "ci95": [
+         0.009253169081272593,
+         0.06842834276380125
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.03824347920286025,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB3 300 px, synthetic pretraining, website-balanced": {
+    "caught": 0.5722222222222222,
+    "Hit@2": 0.6756944444444445,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.18640261799556634,
+        "ci95": [
+         -0.2739928593729542,
+         -0.12418236501773838
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.18640261799556634,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.014215069980904615,
+        "ci95": [
+         -0.04322485996265668,
+         0.013014913299593473
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.014215069980904615,
+      "verdict": "\u2796 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.570936069571148,
+        "ci95": [
+         0.49067446662078457,
+         0.6339351709891387
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.570936069571148,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.04649744956660509,
+        "ci95": [
+         0.015078827663359823,
+         0.07336854027017606
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.04649744956660509,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB0, ImageNet start": {
+    "caught": 0.5680555555555555,
+    "Hit@2": 0.6881944444444444,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.1845855352749897,
+        "ci95": [
+         -0.2370459600436923,
+         -0.13075999389685694
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.1845855352749897,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.003272905244057734,
+        "ci95": [
+         -0.029268644882825077,
+         0.023347690263320484
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.003272905244057734,
+      "verdict": "\u2796 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5727531522917246,
+        "ci95": [
+         0.5277995856353591,
+         0.6274933765186576
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.5727531522917246,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.05743961430345197,
+        "ci95": [
+         0.036470798921287746,
+         0.07691489790570641
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.05743961430345197,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB0, synthetic pretraining": {
+    "caught": 0.6048611111111111,
+    "Hit@2": 0.7354166666666667,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.14671439192364266,
+        "ci95": [
+         -0.23331810421759205,
+         -0.06652048314744019
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.14671439192364266,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.0440796730462933,
+        "ci95": [
+         0.015837059332537012,
+         0.07021982706125929
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.0440796730462933,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.6106242956430716,
+        "ci95": [
+         0.5274544581538819,
+         0.6885319326691008
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.6106242956430716,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.10479219259380303,
+        "ci95": [
+         0.0771023132215333,
+         0.131949074509067
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10479219259380303,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E14a curated labels (near-duplicates merged)": {
+    "caught": 0.8583333333333333,
+    "Hit@2": 0.7729166666666667,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.10106350128105732,
+        "ci95": [
+         0.06262812885205955,
+         0.13899667114023306
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10106350128105732,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08226763980661067,
+        "ci95": [
+         0.058969657587114414,
+         0.10817816091954016
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08226763980661067,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8584021888477716,
+        "ci95": [
+         0.8254831659486376,
+         0.8887654681018686
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8584021888477716,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.14298015935412034,
+        "ci95": [
+         0.11659221719565505,
+         0.16586522965350523
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.14298015935412034,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E14b curated labels + likely mislabelled left out": {
+    "caught": 0.8472222222222222,
+    "Hit@2": 0.7736111111111111,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.08764745301383059,
+        "ci95": [
+         0.0502267588954083,
+         0.11950563299200316
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08764745301383059,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08300829222820273,
+        "ci95": [
+         0.05791268364662866,
+         0.11048364586830359
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08300829222820273,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8449861405805448,
+        "ci95": [
+         0.8176184744548782,
+         0.8703325837081459
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8449861405805448,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.14372081177571247,
+        "ci95": [
+         0.1208673173909896,
+         0.1670798332975562
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.14372081177571247,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E17 LLM zero-shot (Claude Haiku 5.5, no training)": {
+    "caught": 0.6006944444444444,
+    "Hit@2": 0.8458333333333333,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.16685436156389333,
+        "ci95": [
+         -0.21778969333579856,
+         -0.1259799449722083
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.16685436156389333,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15422836876810858,
+        "ci95": [
+         0.1289310954063604,
+         0.17987417596631608
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15422836876810858,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5904843260028211,
+        "ci95": [
+         0.5442104634397329,
+         0.6256989586076999
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.5904843260028211,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2149408883156183,
+        "ci95": [
+         0.19170858825225168,
+         0.23507297587955137
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2149408883156183,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E18 image embedding + LLM chart facts": {
+    "caught": 0.9076388888888889,
+    "Hit@2": 0.8645833333333334,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.1488245057921905,
+        "ci95": [
+         0.11779367956574348,
+         0.17735377026074697
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1488245057921905,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.17389559960703596,
+        "ci95": [
+         0.14912994471911675,
+         0.1965702600917971
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.17389559960703596,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9061631933589048,
+        "ci95": [
+         0.8820705286416096,
+         0.928657339666227
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9061631933589048,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2346081191545456,
+        "ci95": [
+         0.21032852920934372,
+         0.2561389810657817
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2346081191545456,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E15 stacked: E14b | E8": {
+    "caught": 0.8555555555555555,
+    "Hit@2": 0.8090277777777778,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.09682699332089617,
+        "ci95": [
+         0.0590886330547771,
+         0.1289323993585956
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.09682699332089617,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.11859320982322946,
+        "ci95": [
+         0.09153284653707147,
+         0.14457654769002543
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11859320982322946,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8541656808876104,
+        "ci95": [
+         0.8249367580553985,
+         0.8829107908297041
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8541656808876104,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1793057293707392,
+        "ci95": [
+         0.15381103672652197,
+         0.20305282993129312
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1793057293707392,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E19 stacked with the LLM: E14b | E8 | E17 | E18": {
+    "caught": 0.9145833333333333,
+    "Hit@2": 0.8881944444444444,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.15692885162303633,
+        "ci95": [
+         0.129540911747516,
+         0.18485249064115272
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15692885162303633,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1980579080698107,
+        "ci95": [
+         0.17239937543372658,
+         0.2223064473041026
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1980579080698107,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9142675391897505,
+        "ci95": [
+         0.8967766127149638,
+         0.9304106414826335
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9142675391897505,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.25877042761732044,
+        "ci95": [
+         0.23597808120750036,
+         0.28201667199328456
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.25877042761732044,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   }
+  }
+ },
+ "t2": {
+  "test": {
+   "CNN from scratch | real only | seed 42": {
+    "caught": 0.47802197802197804,
+    "Hit@2": 0.5412087912087912,
+    "roc": 0.825392961468911,
+    "pr_auc truncated axis": 0.21602218577522478,
+    "pr_auc inconsistent tick intervals": 0.08995903078381634,
+    "pr_auc inverted axis": 0.01816057060532797,
+    "pr_auc inappropriate item order": 0.02465229070142727,
+    "pr_auc 3d": 0.4070149896441221,
+    "pr_auc misrepresentation": 0.59070588028254
+   },
+   "CNN from scratch | real only | seed 7": {
+    "caught": 0.44505494505494503,
+    "Hit@2": 0.510989010989011,
+    "roc": 0.8099005424954792,
+    "pr_auc truncated axis": 0.2398080218858253,
+    "pr_auc inconsistent tick intervals": 0.08564949733446289,
+    "pr_auc inverted axis": 0.0091426340704857,
+    "pr_auc inappropriate item order": 0.04130993130000199,
+    "pr_auc 3d": 0.29464462758842913,
+    "pr_auc misrepresentation": 0.6334176246389879
+   },
+   "CNN from scratch | synthetic only | seed 42": {
+    "caught": 0.024725274725274724,
+    "Hit@2": 0.13186813186813187,
+    "roc": 0.3364341354847684,
+    "pr_auc truncated axis": 0.08260212014853552,
+    "pr_auc inconsistent tick intervals": 0.09563440679737525,
+    "pr_auc inverted axis": 0.0842475099841077,
+    "pr_auc inappropriate item order": 0.038744840282751894,
+    "pr_auc 3d": 0.14715549768892155,
+    "pr_auc misrepresentation": 0.4502980503225581
+   },
+   "CNN from scratch | synthetic only | seed 7": {
+    "caught": 0.1346153846153846,
+    "Hit@2": 0.1978021978021978,
+    "roc": 0.6032827931562109,
+    "pr_auc truncated axis": 0.08495059126639648,
+    "pr_auc inconsistent tick intervals": 0.14573599378233074,
+    "pr_auc inverted axis": 0.043000354979459324,
+    "pr_auc inappropriate item order": 0.014434078722671117,
+    "pr_auc 3d": 0.1385071097159631,
+    "pr_auc misrepresentation": 0.4165844401834385
+   },
+   "CNN from scratch | synthetic \u2192 real | seed 42": {
+    "caught": 0.5659340659340659,
+    "Hit@2": 0.5906593406593407,
+    "roc": 0.8397204061761023,
+    "pr_auc truncated axis": 0.30954921494771165,
+    "pr_auc inconsistent tick intervals": 0.09284409276944258,
+    "pr_auc inverted axis": 0.026502598575336034,
+    "pr_auc inappropriate item order": 0.03661043266215247,
+    "pr_auc 3d": 0.5077695520837634,
+    "pr_auc misrepresentation": 0.6376645221748216
+   },
+   "CNN from scratch | synthetic \u2192 real | seed 7": {
+    "caught": 0.3269230769230769,
+    "Hit@2": 0.5934065934065934,
+    "roc": 0.7322906523855891,
+    "pr_auc truncated axis": 0.22910946450049752,
+    "pr_auc inconsistent tick intervals": 0.19962930458321076,
+    "pr_auc inverted axis": 0.022518556451257655,
+    "pr_auc inappropriate item order": 0.026699466274704618,
+    "pr_auc 3d": 0.5432933878934362,
+    "pr_auc misrepresentation": 0.6994154584697161
+   },
+   "EfficientNetB0 | real only | seed 42": {
+    "caught": 0.7307692307692307,
+    "Hit@2": 0.771978021978022,
+    "roc": 0.9086799276672695,
+    "pr_auc truncated axis": 0.34146026686594966,
+    "pr_auc inconsistent tick intervals": 0.1797063998572672,
+    "pr_auc inverted axis": 0.11921699651822323,
+    "pr_auc inappropriate item order": 0.06065395977623354,
+    "pr_auc 3d": 0.768182321250073,
+    "pr_auc misrepresentation": 0.7510875132942438
+   },
+   "EfficientNetB0 | real only | seed 7": {
+    "caught": 0.7554945054945055,
+    "Hit@2": 0.7857142857142857,
+    "roc": 0.9010467380720545,
+    "pr_auc truncated axis": 0.3808987585556672,
+    "pr_auc inconsistent tick intervals": 0.12745360731525326,
+    "pr_auc inverted axis": 0.14468151523827702,
+    "pr_auc inappropriate item order": 0.17400032188870937,
+    "pr_auc 3d": 0.7830454625656325,
+    "pr_auc misrepresentation": 0.7524420765753779
+   },
+   "EfficientNetB0 | synthetic only | seed 42": {
+    "caught": 0.054945054945054944,
+    "Hit@2": 0.4340659340659341,
+    "roc": 0.403220197523995,
+    "pr_auc truncated axis": 0.18162435087814616,
+    "pr_auc inconsistent tick intervals": 0.06412490113934907,
+    "pr_auc inverted axis": 0.11523842206752297,
+    "pr_auc inappropriate item order": 0.018092198933662276,
+    "pr_auc 3d": 0.1893931022307824,
+    "pr_auc misrepresentation": 0.444902568586629
+   },
+   "EfficientNetB0 | synthetic only | seed 7": {
+    "caught": 0.0521978021978022,
+    "Hit@2": 0.2774725274725275,
+    "roc": 0.40958408679927655,
+    "pr_auc truncated axis": 0.13991758709517105,
+    "pr_auc inconsistent tick intervals": 0.0959397865906813,
+    "pr_auc inverted axis": 0.03468018697951541,
+    "pr_auc inappropriate item order": 0.029999531311208034,
+    "pr_auc 3d": 0.16367449764630645,
+    "pr_auc misrepresentation": 0.3802708845138801
+   },
+   "EfficientNetB0 | synthetic \u2192 real | seed 42": {
+    "caught": 0.7692307692307693,
+    "Hit@2": 0.771978021978022,
+    "roc": 0.9097058005285854,
+    "pr_auc truncated axis": 0.38988346770444965,
+    "pr_auc inconsistent tick intervals": 0.14639206337845045,
+    "pr_auc inverted axis": 0.2496318757049058,
+    "pr_auc inappropriate item order": 0.051783141426206956,
+    "pr_auc 3d": 0.7048259001455667,
+    "pr_auc misrepresentation": 0.7740599335073675
+   },
+   "EfficientNetB0 | synthetic \u2192 real | seed 7": {
+    "caught": 0.7637362637362637,
+    "Hit@2": 0.7912087912087912,
+    "roc": 0.9025768535262206,
+    "pr_auc truncated axis": 0.37829759960156695,
+    "pr_auc inconsistent tick intervals": 0.16269767230916574,
+    "pr_auc inverted axis": 0.07897844579662762,
+    "pr_auc inappropriate item order": 0.08738045556371601,
+    "pr_auc 3d": 0.7251367117972232,
+    "pr_auc misrepresentation": 0.7688283232406726
+   },
+   "EfficientNetB0 + OCR text (attention) | real only | seed 42": {
+    "caught": 0.75,
+    "Hit@2": 0.7802197802197802,
+    "roc": 0.9072889136180275,
+    "pr_auc truncated axis": 0.33581128368991053,
+    "pr_auc inconsistent tick intervals": 0.13378138360083722,
+    "pr_auc inverted axis": 0.11525140002660958,
+    "pr_auc inappropriate item order": 0.08518438175935199,
+    "pr_auc 3d": 0.7770627494172655,
+    "pr_auc misrepresentation": 0.7603169948213727
+   },
+   "EfficientNetB0 + OCR text (attention) | real only | seed 7": {
+    "caught": 0.7884615384615384,
+    "Hit@2": 0.7912087912087912,
+    "roc": 0.9044373348170817,
+    "pr_auc truncated axis": 0.3907898356128228,
+    "pr_auc inconsistent tick intervals": 0.18369015996493135,
+    "pr_auc inverted axis": 0.12651843979417743,
+    "pr_auc inappropriate item order": 0.030236155273958436,
+    "pr_auc 3d": 0.789150208903471,
+    "pr_auc misrepresentation": 0.7578449935812214
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic only | seed 42": {
+    "caught": 0.06318681318681318,
+    "Hit@2": 0.43956043956043955,
+    "roc": 0.4495757407149813,
+    "pr_auc truncated axis": 0.26719415180845396,
+    "pr_auc inconsistent tick intervals": 0.0736592651331046,
+    "pr_auc inverted axis": 0.0865071622144793,
+    "pr_auc inappropriate item order": 0.013974022336192368,
+    "pr_auc 3d": 0.16213189715077847,
+    "pr_auc misrepresentation": 0.5270584087638952
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic only | seed 7": {
+    "caught": 0.10714285714285714,
+    "Hit@2": 0.32967032967032966,
+    "roc": 0.4954618166643483,
+    "pr_auc truncated axis": 0.17276755555271614,
+    "pr_auc inconsistent tick intervals": 0.0851263522746668,
+    "pr_auc inverted axis": 0.16515750727615136,
+    "pr_auc inappropriate item order": 0.017343881757385205,
+    "pr_auc 3d": 0.1814000124401582,
+    "pr_auc misrepresentation": 0.4314925630779255
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real | seed 42": {
+    "caught": 0.717032967032967,
+    "Hit@2": 0.7857142857142857,
+    "roc": 0.9211816664348309,
+    "pr_auc truncated axis": 0.4665048850547638,
+    "pr_auc inconsistent tick intervals": 0.15013894792632432,
+    "pr_auc inverted axis": 0.023365375609388103,
+    "pr_auc inappropriate item order": 0.02179068406638337,
+    "pr_auc 3d": 0.6982503051428343,
+    "pr_auc misrepresentation": 0.7648551249128729
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real | seed 7": {
+    "caught": 0.7664835164835165,
+    "Hit@2": 0.7802197802197802,
+    "roc": 0.9182083739045765,
+    "pr_auc truncated axis": 0.44976973207699633,
+    "pr_auc inconsistent tick intervals": 0.1633434982300182,
+    "pr_auc inverted axis": 0.09273665761856927,
+    "pr_auc inappropriate item order": 0.060123226548010236,
+    "pr_auc 3d": 0.7268728667716085,
+    "pr_auc misrepresentation": 0.7714892090635568
+   },
+   "SigLIP | real only | seed 42": {
+    "caught": 0.9285714285714286,
+    "Hit@2": 0.8379120879120879,
+    "roc": 0.9765614132702741,
+    "pr_auc truncated axis": 0.4275398992623042,
+    "pr_auc inconsistent tick intervals": 0.3837053667692989,
+    "pr_auc inverted axis": 0.13390469416785206,
+    "pr_auc inappropriate item order": 0.08252010702429102,
+    "pr_auc 3d": 0.9252711139539713,
+    "pr_auc misrepresentation": 0.9010529690989033
+   },
+   "SigLIP | real only | seed 7": {
+    "caught": 0.9010989010989011,
+    "Hit@2": 0.8351648351648352,
+    "roc": 0.9751877868966475,
+    "pr_auc truncated axis": 0.5318485149680793,
+    "pr_auc inconsistent tick intervals": 0.38663226834789516,
+    "pr_auc inverted axis": 0.049005120296066455,
+    "pr_auc inappropriate item order": 0.07218281187596083,
+    "pr_auc 3d": 0.9207099740942349,
+    "pr_auc misrepresentation": 0.8672747692243991
+   },
+   "SigLIP | synthetic only | seed 42": {
+    "caught": 0.1978021978021978,
+    "Hit@2": 0.6236263736263736,
+    "roc": 0.6761893170121018,
+    "pr_auc truncated axis": 0.17902428219424418,
+    "pr_auc inconsistent tick intervals": 0.12849477211336463,
+    "pr_auc inverted axis": 0.025770417281551956,
+    "pr_auc inappropriate item order": 0.029586393586448018,
+    "pr_auc 3d": 0.43259658823228897,
+    "pr_auc misrepresentation": 0.479749690825729
+   },
+   "SigLIP | synthetic only | seed 7": {
+    "caught": 0.23076923076923078,
+    "Hit@2": 0.41208791208791207,
+    "roc": 0.7448358603421894,
+    "pr_auc truncated axis": 0.2193969767406586,
+    "pr_auc inconsistent tick intervals": 0.08960553809435609,
+    "pr_auc inverted axis": 0.013421831020673838,
+    "pr_auc inappropriate item order": 0.02341370445661861,
+    "pr_auc 3d": 0.6367229705507279,
+    "pr_auc misrepresentation": 0.42601982025663554
+   },
+   "SigLIP | synthetic \u2192 real | seed 42": {
+    "caught": 0.9093406593406593,
+    "Hit@2": 0.8846153846153846,
+    "roc": 0.9714842119905411,
+    "pr_auc truncated axis": 0.47974437320431235,
+    "pr_auc inconsistent tick intervals": 0.36780063207668745,
+    "pr_auc inverted axis": 0.23674979089599985,
+    "pr_auc inappropriate item order": 0.2082935130729454,
+    "pr_auc 3d": 0.8731402895172049,
+    "pr_auc misrepresentation": 0.8796052971232986
+   },
+   "SigLIP | synthetic \u2192 real | seed 7": {
+    "caught": 0.9395604395604396,
+    "Hit@2": 0.8901098901098901,
+    "roc": 0.9813256363889276,
+    "pr_auc truncated axis": 0.5273935506688398,
+    "pr_auc inconsistent tick intervals": 0.4849232276065326,
+    "pr_auc inverted axis": 0.18021399347556794,
+    "pr_auc inappropriate item order": 0.21703092082279715,
+    "pr_auc 3d": 0.9212844873399179,
+    "pr_auc misrepresentation": 0.8755073649460038
+   },
+   "SigLIP + OCR text (attention) | real only | seed 42": {
+    "caught": 0.9285714285714286,
+    "Hit@2": 0.8434065934065934,
+    "roc": 0.9765092502434275,
+    "pr_auc truncated axis": 0.44744940006836975,
+    "pr_auc inconsistent tick intervals": 0.40404855098984127,
+    "pr_auc inverted axis": 0.06341376703941415,
+    "pr_auc inappropriate item order": 0.2846770077149509,
+    "pr_auc 3d": 0.8620121514788797,
+    "pr_auc misrepresentation": 0.8587278986466376
+   },
+   "SigLIP + OCR text (attention) | real only | seed 7": {
+    "caught": 0.9230769230769231,
+    "Hit@2": 0.8736263736263736,
+    "roc": 0.9773960216998192,
+    "pr_auc truncated axis": 0.5017644029122519,
+    "pr_auc inconsistent tick intervals": 0.32735612615907966,
+    "pr_auc inverted axis": 0.4012568639414277,
+    "pr_auc inappropriate item order": 0.09160508400672335,
+    "pr_auc 3d": 0.9067784230926578,
+    "pr_auc misrepresentation": 0.8787191213762702
+   },
+   "SigLIP + OCR text (attention) | synthetic only | seed 42": {
+    "caught": 0.20054945054945056,
+    "Hit@2": 0.6868131868131868,
+    "roc": 0.6741201836138545,
+    "pr_auc truncated axis": 0.1534899890279995,
+    "pr_auc inconsistent tick intervals": 0.11706201702187463,
+    "pr_auc inverted axis": 0.059900733533585826,
+    "pr_auc inappropriate item order": 0.03195302209812036,
+    "pr_auc 3d": 0.5338037299574449,
+    "pr_auc misrepresentation": 0.5209145500432895
+   },
+   "SigLIP + OCR text (attention) | synthetic only | seed 7": {
+    "caught": 0.20054945054945056,
+    "Hit@2": 0.45879120879120877,
+    "roc": 0.6638266796494644,
+    "pr_auc truncated axis": 0.21550260091250206,
+    "pr_auc inconsistent tick intervals": 0.08323799231341006,
+    "pr_auc inverted axis": 0.03516491983494636,
+    "pr_auc inappropriate item order": 0.022701218596371704,
+    "pr_auc 3d": 0.6672599855190379,
+    "pr_auc misrepresentation": 0.4659538240856048
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real | seed 42": {
+    "caught": 0.9395604395604396,
+    "Hit@2": 0.8708791208791209,
+    "roc": 0.9755529280845737,
+    "pr_auc truncated axis": 0.5592215569451687,
+    "pr_auc inconsistent tick intervals": 0.4382059490767836,
+    "pr_auc inverted axis": 0.04027901738990665,
+    "pr_auc inappropriate item order": 0.20558789496468077,
+    "pr_auc 3d": 0.9018800940955528,
+    "pr_auc misrepresentation": 0.8899752875083496
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real | seed 7": {
+    "caught": 0.9203296703296703,
+    "Hit@2": 0.8873626373626373,
+    "roc": 0.9719362915565448,
+    "pr_auc truncated axis": 0.5126740891605459,
+    "pr_auc inconsistent tick intervals": 0.41658645225650653,
+    "pr_auc inverted axis": 0.16431399237484723,
+    "pr_auc inappropriate item order": 0.13672148036814996,
+    "pr_auc 3d": 0.9249939695193722,
+    "pr_auc misrepresentation": 0.8844516735168467
+   },
+   "baseline: dummy": {
+    "caught": 0.0,
+    "Hit@2": 0.6263736263736264
+   },
+   "baseline: website only": {
+    "caught": 0.7637362637362637,
+    "Hit@2": 0.695054945054945
+   }
+  },
+  "vs_baselines": {
+   "CNN from scratch | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.27951372776773464,
+        "ci95": [
+         -0.42269278482975564,
+         -0.17001003287525185
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.2998995660694368,
+        "ci95": [
+         -0.46713975926219925,
+         -0.14951997237251066
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.2897066469185857,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.15495668976013094,
+        "ci95": [
+         -0.2099515845070423,
+         -0.10661376320510266
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.183863461284515,
+        "ci95": [
+         -0.25456807093626577,
+         -0.11884836493952515
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.16941007552232296,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.4834413719431637,
+        "ci95": [
+         0.3448549556809025,
+         0.5931952618304107
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.4630555336414615,
+        "ci95": [
+         0.2891990158181868,
+         0.5947142935860701
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.47324845279231265,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.08600584753951883,
+        "ci95": [
+         -0.13685754189944133,
+         -0.03902783615898376
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.1149126190639029,
+        "ci95": [
+         -0.1846287579714546,
+         -0.05455418565174664
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.10045923330171086,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "CNN from scratch | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.7377600908723663,
+        "ci95": [
+         -0.7767238261592208,
+         -0.6922935225728521
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.6287157860979972,
+        "ci95": [
+         -0.7019258485793282,
+         -0.5588949041154925
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.6832379384851817,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.5643870049923542,
+        "ci95": [
+         -0.6205167464849266,
+         -0.5084942689269891
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.4986066544977073,
+        "ci95": [
+         -0.5650661059899372,
+         -0.43235853040540545
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.5314968297450308,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.02519500883853211,
+        "ci95": [
+         0.008305637640557239,
+         0.046612254025044715
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.13423931361290115,
+        "ci95": [
+         0.07739366415595925,
+         0.20137801028758473
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.07971716122571662,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.4954361627717422,
+        "ci95": [
+         -0.5722439931350114,
+         -0.4315701677287044
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.4296558122770953,
+        "ci95": [
+         -0.4979465522548868,
+         -0.3605186702228997
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.4625459875244188,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "CNN from scratch | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.2128635662010441,
+        "ci95": [
+         -0.38918918918918916,
+         -0.08104144647440738
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.42222957613951484,
+        "ci95": [
+         -0.5344808743169398,
+         -0.2759095545732745
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.31754657117027946,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.10670749375209046,
+        "ci95": [
+         -0.1655259365994236,
+         -0.04691387559808614
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.1011463130181608,
+        "ci95": [
+         -0.15491139773423146,
+         -0.045139482564679416
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.10392690338512563,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5500915335098543,
+        "ci95": [
+         0.37683246073298426,
+         0.6746508379888267
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.3407255235713835,
+        "ci95": [
+         0.22624178172255097,
+         0.4837679746526931
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.4454085285406189,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.037756651531478384,
+        "ci95": [
+         -0.09805371602535934,
+         0.020314470019058808
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.03219547079754871,
+        "ci95": [
+         -0.08771684798588648,
+         0.02384273975183061
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.034976061164513544,
+      "verdict": "\u2796"
+     }
+    }
+   },
+   "EfficientNetB0 | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.024427704800691754,
+        "ci95": [
+         -0.13347718386208127,
+         0.061935556220095514
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.0030392543034708144,
+        "ci95": [
+         -0.21839823694662405,
+         0.08678345882924456
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.013733479552081283,
+      "verdict": "\u2796"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.07517299124102925,
+        "ci95": [
+         0.02191497027562593,
+         0.12630339575249164
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.09063349082454251,
+        "ci95": [
+         0.03893131838370701,
+         0.14248633879781425
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08290324103278587,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7385273949102066,
+        "ci95": [
+         0.6454064952048824,
+         0.8193203105647757
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.7599158454074275,
+        "ci95": [
+         0.5505543844680335,
+         0.8439999999999999
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7492216201588171,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1441238334616413,
+        "ci95": [
+         0.09378571428571426,
+         0.1891958039126773
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.15958433304515462,
+        "ci95": [
+         0.10634083414753298,
+         0.20776309326456688
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15185408325339794,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "EfficientNetB0 | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.7067739825338755,
+        "ci95": [
+         -0.7567224309871369,
+         -0.6518521462639111
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.7149417175890583,
+        "ci95": [
+         -0.7668923613547998,
+         -0.6637771480984048
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.7108578500614668,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.26230081464760874,
+        "ci95": [
+         -0.32518665073913694,
+         -0.19829650868611906
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.41782198792570985,
+        "ci95": [
+         -0.4905513066857043,
+         -0.34982870989304815
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.3400614012866593,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.05618111717702291,
+        "ci95": [
+         0.02705855209187859,
+         0.09376126392294737
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.048013382121840066,
+        "ci95": [
+         0.01794447646493756,
+         0.07880146855631431
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.05209724964943149,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.1933499724269966,
+        "ci95": [
+         -0.25989964515413616,
+         -0.12649438385731726
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.34887114570509775,
+        "ci95": [
+         -0.4183926634936892,
+         -0.2795893702981332
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.2711105590660472,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "EfficientNetB0 | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.008717533568019454,
+        "ci95": [
+         -0.11491915562542111,
+         0.05732199803296266
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.019014678526037068,
+        "ci95": [
+         -0.1564134263649912,
+         0.05635102099511066
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.013866106047028261,
+      "verdict": "\u2796"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.07602523398799858,
+        "ci95": [
+         0.02083336567193139,
+         0.12343233349078878
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.09501883750086076,
+        "ci95": [
+         0.034465101297499925,
+         0.14789391823260536
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08552203574442968,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.754237566142879,
+        "ci95": [
+         0.6578924320682685,
+         0.8192844239261341
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.7439404211848614,
+        "ci95": [
+         0.6128913642352377,
+         0.813043007127721
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7490889936638702,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.14497607620861067,
+        "ci95": [
+         0.09901839097858176,
+         0.1912194337194337
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.16396967972147286,
+        "ci95": [
+         0.10875816052227347,
+         0.21354392654438664
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15447287796504178,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "EfficientNetB0 + OCR text (attention) | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.008171814990054692,
+        "ci95": [
+         -0.0962581724782068,
+         0.0731727922308633
+        ],
+        "beats": false
+       },
+       {
+        "diff": 0.021202991947148375,
+        "ci95": [
+         -0.05337621115937188,
+         0.08502331681725445
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": 0.006515588478546841,
+      "verdict": "\u2796"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.084729669460018,
+        "ci95": [
+         0.03864322070982749,
+         0.13491271241526606
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.09391374959731719,
+        "ci95": [
+         0.04591926540910025,
+         0.1446253661030061
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.0893217095286676,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7547832847208437,
+        "ci95": [
+         0.6794897756882293,
+         0.822680972733094
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.7841580916580467,
+        "ci95": [
+         0.726027979115927,
+         0.8368989355907938
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7694706881894452,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15368051168063007,
+        "ci95": [
+         0.10875639386189258,
+         0.20346026396284134
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.16286459181792926,
+        "ci95": [
+         0.10924580103359169,
+         0.20911521388216298
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15827255174927968,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.6918236964604502,
+        "ci95": [
+         -0.7562893405494441,
+         -0.6164910728056582
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.6492440030775488,
+        "ci95": [
+         -0.7155158871542397,
+         -0.5807693202979516
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.6705338497689994,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.2590935766505984,
+        "ci95": [
+         -0.33246575342465756,
+         -0.19623655913978488
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.365899379839246,
+        "ci95": [
+         -0.4351508147733109,
+         -0.2849372061142967
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.3124964782449222,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.07113140325044821,
+        "ci95": [
+         0.02986957863867881,
+         0.12826825127334462
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.11371109663334945,
+        "ci95": [
+         0.06609949531362654,
+         0.16964256306609773
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.09242124994189883,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.1901427344299863,
+        "ci95": [
+         -0.2592244807777287,
+         -0.11951202615827979
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.2969485376186339,
+        "ci95": [
+         -0.3667193732193732,
+         -0.2254270932319713
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.2435456360243101,
+      "verdict": "\ud83d\udd3b"
+     }
+    }
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.025594936242810864,
+        "ci95": [
+         -0.09625329815303431,
+         0.053444846935151585
+        ],
+        "beats": false
+       },
+       {
+        "diff": 0.0009544204069131778,
+        "ci95": [
+         -0.13108507933724906,
+         0.0734225310467178
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.012320257917948843,
+      "verdict": "\u2796"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.09004969893734771,
+        "ci95": [
+         0.03197621172726919,
+         0.140365491099632
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.08540941953316503,
+        "ci95": [
+         0.034059441705271615,
+         0.14006313690739916
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08772955923525637,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7373601634680875,
+        "ci95": [
+         0.6768399830220713,
+         0.8163732394366197
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.7639095201178114,
+        "ci95": [
+         0.6285616438356164,
+         0.8361236115506634
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7506348417929495,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15900054115795978,
+        "ci95": [
+         0.1061666666666667,
+         0.20986348217761217
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.1543602617537771,
+        "ci95": [
+         0.10207632093933466,
+         0.20485612426788896
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15668040145586842,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.16493381658013254,
+        "ci95": [
+         0.10260917097807343,
+         0.21751410153102332
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.14239326714631573,
+        "ci95": [
+         0.08853166558998463,
+         0.20700788695366407
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15366354186322412,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.14171341977599786,
+        "ci95": [
+         0.08713318586780154,
+         0.19297073387506347
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.13853662585545948,
+        "ci95": [
+         0.08549181887366814,
+         0.19458713456354965
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.14012502281572867,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9278889162910309,
+        "ci95": [
+         0.880036192403487,
+         0.9608418227626246
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.9053483668572142,
+        "ci95": [
+         0.8587104123602456,
+         0.9600101227795194
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9166186415741225,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.21066426199660993,
+        "ci95": [
+         0.1680216802168022,
+         0.2524072870413648
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.20748746807607152,
+        "ci95": [
+         0.15626737134675311,
+         0.26264902550279906
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.20907586503634074,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.5682768511397173,
+        "ci95": [
+         -0.6393190649757509,
+         -0.504110671936759
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.551746649845933,
+        "ci95": [
+         -0.6969575358441381,
+         -0.3898504666644367
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.5600117504928251,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.07087827064051894,
+        "ci95": [
+         -0.14127395256253447,
+         -0.013068181818181791
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.28409812629142683,
+        "ci95": [
+         -0.3676520092177004,
+         -0.20275769373377836
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.17748819846597289,
+      "verdict": "\ud83d\udd3b"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.19467824857118113,
+        "ci95": [
+         0.1399258857155518,
+         0.24528449491684784
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.21120844986496537,
+        "ci95": [
+         0.0746402291555891,
+         0.352219182246542
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.20294334921807325,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.0019274284199068592,
+        "ci95": [
+         -0.07480184331797232,
+         0.06270010395010395
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.21514728407081476,
+        "ci95": [
+         -0.298134709317272,
+         -0.13682023417769962
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.10853735624536082,
+      "verdict": "\u2796"
+     }
+    }
+   },
+   "SigLIP | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.14769685047064182,
+        "ci95": [
+         0.100113414268799,
+         0.2036701474201474
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.17950325902769634,
+        "ci95": [
+         0.13091965843929199,
+         0.22576623486580305
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.16360005474916908,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.18934359093308561,
+        "ci95": [
+         0.14143789900195528,
+         0.23575258976555802
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.1942437202371856,
+        "ci95": [
+         0.14246173567000842,
+         0.24871923599577217
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.19179365558513561,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9106519501815402,
+        "ci95": [
+         0.875651773510989,
+         0.9458691610077313
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.9424583587385946,
+        "ci95": [
+         0.9097414537825497,
+         0.9691537620194199
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9265551544600674,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.25829443315369766,
+        "ci95": [
+         0.21243595443766936,
+         0.30154002501563476
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.2631945624577977,
+        "ci95": [
+         0.209491348075962,
+         0.32101027397260273
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2607444978057477,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP + OCR text (attention) | real only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.15807138587916966,
+        "ci95": [
+         0.0926731446458849,
+         0.21754658261181814
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.16643668847961113,
+        "ci95": [
+         0.11436414708886619,
+         0.22460960960960963
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1622540371793904,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1467631267871682,
+        "ci95": [
+         0.09265364475678652,
+         0.2014256126206196
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.17771261484980927,
+        "ci95": [
+         0.12054794520547946,
+         0.23652889589519116
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.16223787081848873,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9210264855900681,
+        "ci95": [
+         0.867564026206075,
+         0.9650702514799354
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.9293917881905096,
+        "ci95": [
+         0.8905227987421384,
+         0.9666302985282511
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9252091368902888,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2157139690077803,
+        "ci95": [
+         0.17040996624975185,
+         0.2624751110958008
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.24666345707042137,
+        "ci95": [
+         0.19803678195716334,
+         0.29691666059590593
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.23118871303910082,
+      "verdict": "\u2705"
+     }
+    }
+   },
+   "SigLIP + OCR text (attention) | synthetic only": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.5639294499425239,
+        "ci95": [
+         -0.6355454406364749,
+         -0.5013194444444445
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.54228201062474,
+        "ci95": [
+         -0.6493729660183153,
+         -0.4256059966216218
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.553105730283632,
+      "verdict": "\ud83d\udd3b"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.006400616306221473,
+        "ci95": [
+         -0.07255243059764818,
+         0.0457188461976969
+        ],
+        "beats": false
+       },
+       {
+        "diff": -0.23787968365022805,
+        "ci95": [
+         -0.3191489361702128,
+         -0.16546803652968037
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.12214014997822475,
+      "verdict": "\u2796"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.19902564976837445,
+        "ci95": [
+         0.1440552170780604,
+         0.2493972081218274
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.22067308908615824,
+        "ci95": [
+         0.11656244349346032,
+         0.322352820621812
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.20984936942726634,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.0625502259143906,
+        "ci95": [
+         0.00687861383833286,
+         0.12202513966480444
+        ],
+        "beats": true
+       },
+       {
+        "diff": -0.16892884142961598,
+        "ci95": [
+         -0.236441494797473,
+         -0.09804812711786794
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.053189307757612686,
+      "verdict": "\u2796"
+     }
+    }
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real": {
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.1748326524653921,
+        "ci95": [
+         0.1256525469168901,
+         0.22429464683600714
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.15662680834071116,
+        "ci95": [
+         0.10369601731924903,
+         0.20391042780748658
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1657297304030516,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.17529573918858446,
+        "ci95": [
+         0.12655564597380456,
+         0.22649088376804247
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.19171075492365888,
+        "ci95": [
+         0.1371650609664308,
+         0.23831525238217866
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.18350324705612167,
+      "verdict": "\u2705"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9377877521762904,
+        "ci95": [
+         0.8978493150684931,
+         0.9673163885856854
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.9195819080516094,
+        "ci95": [
+         0.8836752136752137,
+         0.949933844011142
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9286848301139499,
+      "verdict": "\u2705"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2442465814091965,
+        "ci95": [
+         0.19363692969546023,
+         0.2959358762399622
+        ],
+        "beats": true
+       },
+       {
+        "diff": 0.26066159714427095,
+        "ci95": [
+         0.21101481267038188,
+         0.3068936527952921
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.25245408927673374,
+      "verdict": "\u2705"
+     }
+    }
+   }
+  },
+  "changes": {
+   "CNN from scratch: synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.45824636310463157,
+       "ci95": [
+        -0.572972972972973,
+        -0.3255597350101056
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.3288162200285604,
+       "ci95": [
+        -0.4683210096889342,
+        -0.1613069298984794
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.393531291566596,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.4094303152322233,
+       "ci95": [
+        -0.47332395622085266,
+        -0.3444856889386936
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.3147431932131924,
+       "ci95": [
+        -0.38189016821469846,
+        -0.24676164959199967
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.36208675422270786,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "CNN from scratch: synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.06665016156669054,
+       "ci95": [
+        -0.10787849660637922,
+        0.21929948109710892
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.12233001007007806,
+       "ci95": [
+        -0.28555079908675796,
+        0.07791590060727603
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.027839924251693758,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.048249196008040444,
+       "ci95": [
+        -0.005620743803609341,
+        0.10000298023508093
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.0827171482663542,
+       "ci95": [
+        0.014923758576234044,
+        0.14890801951152954
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.06548317213719733,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.6823462777331837,
+       "ci95": [
+        -0.7685103121920112,
+        -0.5751799863678965
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.7119024632855875,
+       "ci95": [
+        -0.8046613712374582,
+        -0.5156948731461267
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.6971243705093856,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.3374738058886379,
+       "ci95": [
+        -0.3891339869281046,
+        -0.2745488871224166
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.5084554787502524,
+       "ci95": [
+        -0.5683977860839562,
+        -0.43662895407785135
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.4229646423194452,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "EfficientNetB0: synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.0157101712326723,
+       "ci95": [
+        -0.05861141431467335,
+        0.09294520547945198
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.015975424222566252,
+       "ci95": [
+        -0.14585905429179916,
+        0.12491901676829253
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.00013262649494697604,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.0008522427469693361,
+       "ci95": [
+        -0.04287866047301438,
+        0.04207838654966446
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.0043853466763182376,
+       "ci95": [
+        -0.04250631997110871,
+        0.05002432826944905
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.0026187947116437867,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0 + OCR text (attention): synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.6836518814703955,
+       "ci95": [
+        -0.771683105022831,
+        -0.595170026357798
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.6704469950246973,
+       "ci95": [
+        -0.7389829053306368,
+        -0.5924922284031415
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.6770494382475464,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.3438232461106164,
+       "ci95": [
+        -0.40390633147113597,
+        -0.28206868950661007
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.4598131294365631,
+       "ci95": [
+        -0.5191309419655876,
+        -0.39216801692080977
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.40181818777358974,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "EfficientNetB0 + OCR text (attention): synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.017423121252756166,
+       "ci95": [
+        -0.10548019604747841,
+        0.0685363247863248
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.020248571540235193,
+       "ci95": [
+        -0.1240068294100552,
+        0.048084826132771256
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.01883584639649568,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.005320029477329715,
+       "ci95": [
+        -0.03450228397411498,
+        0.045706989247311806
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.00850433006415216,
+       "ci95": [
+        -0.045109235352532244,
+        0.028834194160430017
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.0015921502934112225,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP: synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.7332106677198498,
+       "ci95": [
+        -0.8025886284385897,
+        -0.6629967032967033
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.6941399169922486,
+       "ci95": [
+        -0.855767486468804,
+        -0.5381427648578812
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.7136752923560492,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.21259169041651682,
+       "ci95": [
+        -0.2692328611898017,
+        -0.16028725446758244
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.4226347521468863,
+       "ci95": [
+        -0.48614983119251814,
+        -0.3601035414165667
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.31761322128170155,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "SigLIP: synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.017236966109490708,
+       "ci95": [
+        -0.05993563630438324,
+        0.03658976164851857
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.03710999188138063,
+       "ci95": [
+        -0.011102133160956651,
+        0.07884051592161669
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.009936512885944961,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.04763017115708774,
+       "ci95": [
+        0.015703125000000023,
+        0.08200631593092784
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.05570709438172615,
+       "ci95": [
+        0.021145228149357362,
+        0.09054828150572829
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.05166863276940695,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP + OCR text (attention): synthetic only vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.7220008358216936,
+       "ci95": [
+        -0.7939752166059456,
+        -0.6383780245395835
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.7087186991043513,
+       "ci95": [
+        -0.8184522693173293,
+        -0.5947679157704064
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.7153597674630224,
+     "verdict": "\ud83d\udd3b"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.15316374309338968,
+       "ci95": [
+        -0.2039396948739456,
+        -0.09623236685779991
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.4155922985000373,
+       "ci95": [
+        -0.47778551532033425,
+        -0.3596196771978022
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.2843780207967135,
+     "verdict": "\ud83d\udd3b"
+    }
+   },
+   "SigLIP + OCR text (attention): synthetic \u2192 real vs real only": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.016761266586222446,
+       "ci95": [
+        -0.024637852041503847,
+        0.0692100610736097
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.009809880138899994,
+       "ci95": [
+        -0.04906114266622116,
+        0.029862340651558034
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.003475693223661226,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.028532612401416284,
+       "ci95": [
+        -0.005296538978494586,
+        0.061965353938185426
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.013998140073849606,
+       "ci95": [
+        -0.0265268515268515,
+        0.048223124810203445
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.021265376237632944,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: + OCR text vs image only (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.01625588981063706,
+       "ci95": [
+        -0.06395716766351538,
+        0.09270264465852611
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.02424224625061919,
+       "ci95": [
+        -0.04508454940049678,
+        0.16321111457278598
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.020249068030628127,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.009556678218988751,
+       "ci95": [
+        -0.026323443862710835,
+        0.046575009948268936
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.0032802587727746566,
+       "ci95": [
+        -0.03681899338898811,
+        0.038865245497922064
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.006418468495881704,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: + OCR text vs image only (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.014950286073425316,
+       "ci95": [
+        -0.03305785123966942,
+        0.0721005182234785
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.0656977145115094,
+       "ci95": [
+        0.017591895065694724,
+        0.12362606199504594
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.040324000292467355,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.0032072379970103163,
+       "ci95": [
+        -0.035719461111740035,
+        0.04331261003521124
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.05192260808646391,
+       "ci95": [
+        0.006868076142924019,
+        0.09890313943109937
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.027564923041737112,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0: + OCR text vs image only (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.016877402674791406,
+       "ci95": [
+        -0.08209756864389013,
+        0.06265353049384452
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.019969098932950246,
+       "ci95": [
+        -0.09238084166472905,
+        0.1466380617590294
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.0015458481290794197,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.014024464949349133,
+       "ci95": [
+        -0.02248297521443731,
+        0.04795325248895861
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.00960941796769574,
+       "ci95": [
+        -0.05394368755676654,
+        0.03430292837841151
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.0022075234908266964,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP: + OCR text vs image only (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": -0.0068624307009628495,
+       "ci95": [
+        -0.05663183494574803,
+        0.03292413066385673
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.024043421333295425,
+       "ci95": [
+        -0.021045569065615027,
+        0.07046070460704612
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.008590495316166288,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.005049707011170328,
+       "ci95": [
+        -0.019584872147976603,
+        0.03541066455392294
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.03917598899434981,
+       "ci95": [
+        0.005471592185043783,
+        0.07324786324786323
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.02211284800276007,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP: + OCR text vs image only (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.004347401197193341,
+       "ci95": [
+        -0.05397393826077004,
+        0.054960157643403715
+       ],
+       "beats": false
+      },
+      {
+       "diff": 0.009464639221192865,
+       "ci95": [
+        -0.10285783734981598,
+        0.13358907893740996
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.006906020209193103,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.06447765433429746,
+       "ci95": [
+        0.026002238799736052,
+        0.10509064175104224
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.046218442641198794,
+       "ci95": [
+        0.0012872628726287084,
+        0.09047807241203464
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.05534804848774813,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP: + OCR text vs image only (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.0271358019947503,
+       "ci95": [
+        -0.008135443828271319,
+        0.060837297392529965
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0228764506869852,
+       "ci95": [
+        -0.05603986033190787,
+        0.006939652492850894
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.00212967565388255,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": -0.014047851744501128,
+       "ci95": [
+        -0.04029075159826429,
+        0.010608294025157247
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.0025329653135267314,
+       "ci95": [
+        -0.03740747850122844,
+        0.029646655204253768
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.008290408529013929,
+     "verdict": "\u2796"
+    }
+   },
+   "EfficientNetB0 vs CNN from scratch (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.2550860229670428,
+       "ci95": [
+        0.14992847411444143,
+        0.37276661444152054
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.2968603117659659,
+       "ci95": [
+        0.11649243051894256,
+        0.4587578674564974
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.27597316736650435,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.23012968100116013,
+       "ci95": [
+        0.16532018267698612,
+        0.2894061716432814
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.2744969521090575,
+       "ci95": [
+        0.21729502611855553,
+        0.32649739583333326
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.2523133165551088,
+     "verdict": "\u2705"
+    }
+   },
+   "EfficientNetB0 vs CNN from scratch (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.0309861083384908,
+       "ci95": [
+        -0.0027436775553213943,
+        0.07264326859835636
+       ],
+       "beats": false
+      },
+      {
+       "diff": -0.08622593149106111,
+       "ci95": [
+        -0.15386914871934235,
+        -0.025854366763457724
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": -0.027619911576285155,
+     "verdict": "\u2796"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.30208619034474554,
+       "ci95": [
+        0.23532948717948718,
+        0.3590010067373964
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.08078466657199755,
+       "ci95": [
+        0.029517130247031183,
+        0.13680851860169174
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.19143542845837155,
+     "verdict": "\u2705"
+    }
+   },
+   "EfficientNetB0 vs CNN from scratch (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.20414603263302464,
+       "ci95": [
+        0.039410179640718565,
+        0.3836421477929235
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.4032148976134778,
+       "ci95": [
+        0.21093815718320016,
+        0.5271041421856639
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.3036804651232512,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.18273272774008903,
+       "ci95": [
+        0.1347774244833068,
+        0.24129186602870817
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.19616515051902156,
+       "ci95": [
+        0.13489842903575294,
+        0.2510556300268096
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.1894489391295553,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP vs EfficientNetB0 (real only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.18936152138082424,
+       "ci95": [
+        0.09409266208046699,
+        0.2853943684234295
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.14543252144978652,
+       "ci95": [
+        0.05342489725872734,
+        0.3319069069069068
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.16739702141530538,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.06654042853496864,
+       "ci95": [
+        0.029758530010694586,
+        0.10633344348975543
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.047903135030916935,
+       "ci95": [
+        -0.0014266304347825844,
+        0.08840234799451967
+       ],
+       "beats": false
+      }
+     ],
+     "mean_diff": 0.057221781782942786,
+     "verdict": "\u2796"
+    }
+   },
+   "SigLIP vs EfficientNetB0 (synthetic only)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.1384971313941582,
+       "ci95": [
+        0.07232531805998989,
+        0.1993499042524088
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.16319506774312534,
+       "ci95": [
+        0.015226242946793157,
+        0.2920754602713176
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.15084609956864176,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.19142254400708977,
+       "ci95": [
+        0.13175177004771432,
+        0.24581187377095237
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.133723861634283,
+       "ci95": [
+        0.07212232620320856,
+        0.18598382749326148
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.16257320282068638,
+     "verdict": "\u2705"
+    }
+   },
+   "SigLIP vs EfficientNetB0 (synthetic \u2192 real)": {
+    "caught": {
+     "seeds": [
+      {
+       "diff": 0.15641438403866129,
+       "ci95": [
+        0.09212568306010928,
+        0.25898291987001654
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.1985179375537334,
+       "ci95": [
+        0.11484318412284514,
+        0.33285858359480036
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.17746616079619734,
+     "verdict": "\u2705"
+    },
+    "Hit@2": {
+     "seeds": [
+      {
+       "diff": 0.11331835694508705,
+       "ci95": [
+        0.07038289718834685,
+        0.1567780821917808
+       ],
+       "beats": true
+      },
+      {
+       "diff": 0.09922488273632485,
+       "ci95": [
+        0.05760932560590095,
+        0.14572609093284553
+       ],
+       "beats": true
+      }
+     ],
+     "mean_diff": 0.10627161984070595,
+     "verdict": "\u2705"
+    }
+   }
+  },
+  "per_issue": {
+   "CNN from scratch | real only": {
+    "truncated axis": 0.22791510383052505,
+    "inconsistent tick intervals": 0.08780426405913962,
+    "inverted axis": 0.013651602337906835,
+    "inappropriate item order": 0.03298111100071463,
+    "3d": 0.3508298086162756,
+    "misrepresentation": 0.6120617524607639
+   },
+   "CNN from scratch | synthetic \u2192 real": {
+    "truncated axis": 0.26932933972410456,
+    "inconsistent tick intervals": 0.14623669867632666,
+    "inverted axis": 0.024510577513296845,
+    "inappropriate item order": 0.03165494946842855,
+    "3d": 0.5255314699885998,
+    "misrepresentation": 0.6685399903222689
+   },
+   "EfficientNetB0 | real only": {
+    "truncated axis": 0.3611795127108084,
+    "inconsistent tick intervals": 0.15358000358626023,
+    "inverted axis": 0.13194925587825013,
+    "inappropriate item order": 0.11732714083247145,
+    "3d": 0.7756138919078528,
+    "misrepresentation": 0.7517647949348109
+   },
+   "EfficientNetB0 | synthetic \u2192 real": {
+    "truncated axis": 0.38409053365300827,
+    "inconsistent tick intervals": 0.1545448678438081,
+    "inverted axis": 0.1643051607507667,
+    "inappropriate item order": 0.06958179849496149,
+    "3d": 0.714981305971395,
+    "misrepresentation": 0.7714441283740201
+   },
+   "EfficientNetB0 + OCR text (attention) | real only": {
+    "truncated axis": 0.36330055965136665,
+    "inconsistent tick intervals": 0.15873577178288428,
+    "inverted axis": 0.1208849199103935,
+    "inappropriate item order": 0.057710268516655214,
+    "3d": 0.7831064791603682,
+    "misrepresentation": 0.759080994201297
+   },
+   "EfficientNetB0 + OCR text (attention) | synthetic \u2192 real": {
+    "truncated axis": 0.4581373085658801,
+    "inconsistent tick intervals": 0.15674122307817126,
+    "inverted axis": 0.058051016613978684,
+    "inappropriate item order": 0.0409569553071968,
+    "3d": 0.7125615859572214,
+    "misrepresentation": 0.7681721669882149
+   },
+   "SigLIP | real only": {
+    "truncated axis": 0.47969420711519173,
+    "inconsistent tick intervals": 0.385168817558597,
+    "inverted axis": 0.09145490723195926,
+    "inappropriate item order": 0.07735145945012592,
+    "3d": 0.9229905440241031,
+    "misrepresentation": 0.8841638691616511
+   },
+   "SigLIP | synthetic \u2192 real": {
+    "truncated axis": 0.5035689619365761,
+    "inconsistent tick intervals": 0.42636192984161003,
+    "inverted axis": 0.2084818921857839,
+    "inappropriate item order": 0.2126622169478713,
+    "3d": 0.8972123884285614,
+    "misrepresentation": 0.8775563310346512
+   },
+   "SigLIP + OCR text (attention) | real only": {
+    "truncated axis": 0.4746069014903108,
+    "inconsistent tick intervals": 0.36570233857446044,
+    "inverted axis": 0.2323353154904209,
+    "inappropriate item order": 0.18814104586083713,
+    "3d": 0.8843952872857688,
+    "misrepresentation": 0.8687235100114539
+   },
+   "SigLIP + OCR text (attention) | synthetic \u2192 real": {
+    "truncated axis": 0.5359478230528574,
+    "inconsistent tick intervals": 0.4273962006666451,
+    "inverted axis": 0.10229650488237693,
+    "inappropriate item order": 0.17115468766641537,
+    "3d": 0.9134370318074625,
+    "misrepresentation": 0.8872134805125982
+   }
+  },
+  "appendix": {
+   "EfficientNetB0 + 12 OCR rule features | real only | seed 42": {
+    "caught": 0.7664835164835165,
+    "Hit@2": 0.782967032967033,
+    "roc": 0.9088711920990402,
+    "pr_auc truncated axis": 0.3321371663789671,
+    "pr_auc inconsistent tick intervals": 0.15497618067562413,
+    "pr_auc inverted axis": 0.04392083973407586,
+    "pr_auc inappropriate item order": 0.05067028156342783,
+    "pr_auc 3d": 0.7822404701230932,
+    "pr_auc misrepresentation": 0.7569744837593746
+   },
+   "EfficientNetB0 + 12 OCR rule features | real only | seed 7": {
+    "caught": 0.7445054945054945,
+    "Hit@2": 0.7857142857142857,
+    "roc": 0.9002642926693559,
+    "pr_auc truncated axis": 0.36517839020050463,
+    "pr_auc inconsistent tick intervals": 0.16099306473036626,
+    "pr_auc inverted axis": 0.08243224682209636,
+    "pr_auc inappropriate item order": 0.11012290002660877,
+    "pr_auc 3d": 0.7735546123432736,
+    "pr_auc misrepresentation": 0.760644766245655
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic only | seed 42": {
+    "caught": 0.11538461538461539,
+    "Hit@2": 0.3708791208791209,
+    "roc": 0.5282723605508415,
+    "pr_auc truncated axis": 0.22030778556924543,
+    "pr_auc inconsistent tick intervals": 0.06978033359285493,
+    "pr_auc inverted axis": 0.042674807076980986,
+    "pr_auc inappropriate item order": 0.03025404794050797,
+    "pr_auc 3d": 0.27101749318809193,
+    "pr_auc misrepresentation": 0.4554920216201368
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic only | seed 7": {
+    "caught": 0.06868131868131869,
+    "Hit@2": 0.40934065934065933,
+    "roc": 0.5339929058283489,
+    "pr_auc truncated axis": 0.2569438681296071,
+    "pr_auc inconsistent tick intervals": 0.10169835581290508,
+    "pr_auc inverted axis": 0.09755180381633871,
+    "pr_auc inappropriate item order": 0.02416878128384911,
+    "pr_auc 3d": 0.15978127095205114,
+    "pr_auc misrepresentation": 0.3835764475714216
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic \u2192 real | seed 42": {
+    "caught": 0.7527472527472527,
+    "Hit@2": 0.7664835164835165,
+    "roc": 0.9214772569202949,
+    "pr_auc truncated axis": 0.3245694513786087,
+    "pr_auc inconsistent tick intervals": 0.15174454478695037,
+    "pr_auc inverted axis": 0.055239416765781243,
+    "pr_auc inappropriate item order": 0.10728298725430527,
+    "pr_auc 3d": 0.7416787728003637,
+    "pr_auc misrepresentation": 0.7450068804507357
+   },
+   "EfficientNetB0 + 12 OCR rule features | synthetic \u2192 real | seed 7": {
+    "caught": 0.8296703296703297,
+    "Hit@2": 0.7802197802197802,
+    "roc": 0.9263284184170262,
+    "pr_auc truncated axis": 0.49058577630239636,
+    "pr_auc inconsistent tick intervals": 0.17039120759010398,
+    "pr_auc inverted axis": 0.07203364922632986,
+    "pr_auc inappropriate item order": 0.0243981118871284,
+    "pr_auc 3d": 0.7597099205995964,
+    "pr_auc misrepresentation": 0.7899465624833211
+   },
+   "EfficientNetB0 + OCR box set | real only | seed 42": {
+    "caught": 0.7554945054945055,
+    "Hit@2": 0.760989010989011,
+    "roc": 0.9065412435665601,
+    "pr_auc truncated axis": 0.3395710232273259,
+    "pr_auc inconsistent tick intervals": 0.1942605614275188,
+    "pr_auc inverted axis": 0.08618705855547962,
+    "pr_auc inappropriate item order": 0.08559372494700695,
+    "pr_auc 3d": 0.7399892975766016,
+    "pr_auc misrepresentation": 0.7418667724371995
+   },
+   "EfficientNetB0 + OCR box set | real only | seed 7": {
+    "caught": 0.7554945054945055,
+    "Hit@2": 0.7884615384615384,
+    "roc": 0.9001078035888164,
+    "pr_auc truncated axis": 0.27097806182875617,
+    "pr_auc inconsistent tick intervals": 0.2211885420708937,
+    "pr_auc inverted axis": 0.04942972191201931,
+    "pr_auc inappropriate item order": 0.05592070138032119,
+    "pr_auc 3d": 0.774597130180546,
+    "pr_auc misrepresentation": 0.7772937025195208
+   },
+   "EfficientNetB0 + OCR box set | synthetic only | seed 42": {
+    "caught": 0.04395604395604396,
+    "Hit@2": 0.510989010989011,
+    "roc": 0.4947141466128808,
+    "pr_auc truncated axis": 0.16376115864135524,
+    "pr_auc inconsistent tick intervals": 0.066214790368284,
+    "pr_auc inverted axis": 0.046735735151810814,
+    "pr_auc inappropriate item order": 0.031796605016101556,
+    "pr_auc 3d": 0.18947104853177554,
+    "pr_auc misrepresentation": 0.5075439935125162
+   },
+   "EfficientNetB0 + OCR box set | synthetic only | seed 7": {
+    "caught": 0.06868131868131869,
+    "Hit@2": 0.3241758241758242,
+    "roc": 0.5097370983446933,
+    "pr_auc truncated axis": 0.1732651489069223,
+    "pr_auc inconsistent tick intervals": 0.07466366503525337,
+    "pr_auc inverted axis": 0.029622494387143056,
+    "pr_auc inappropriate item order": 0.019148525555342688,
+    "pr_auc 3d": 0.16331942483339745,
+    "pr_auc misrepresentation": 0.40461197309361396
+   },
+   "EfficientNetB0 + OCR box set | synthetic \u2192 real | seed 42": {
+    "caught": 0.7417582417582418,
+    "Hit@2": 0.8131868131868132,
+    "roc": 0.9127486437613019,
+    "pr_auc truncated axis": 0.4976642156297594,
+    "pr_auc inconsistent tick intervals": 0.16313838699381095,
+    "pr_auc inverted axis": 0.04485104947310994,
+    "pr_auc inappropriate item order": 0.09060754469078774,
+    "pr_auc 3d": 0.7465679212047467,
+    "pr_auc misrepresentation": 0.7986490803630777
+   },
+   "EfficientNetB0 + OCR box set | synthetic \u2192 real | seed 7": {
+    "caught": 0.739010989010989,
+    "Hit@2": 0.782967032967033,
+    "roc": 0.9187821671998888,
+    "pr_auc truncated axis": 0.4251819600083857,
+    "pr_auc inconsistent tick intervals": 0.17522641421725407,
+    "pr_auc inverted axis": 0.03966081654040953,
+    "pr_auc inappropriate item order": 0.05776187921301313,
+    "pr_auc 3d": 0.7665859733790575,
+    "pr_auc misrepresentation": 0.7632477332204163
+   },
+   "SigLIP + 12 OCR rule features | real only | seed 42": {
+    "caught": 0.9340659340659341,
+    "Hit@2": 0.8598901098901099,
+    "roc": 0.9781089164000557,
+    "pr_auc truncated axis": 0.5271835047349215,
+    "pr_auc inconsistent tick intervals": 0.46072941674339546,
+    "pr_auc inverted axis": 0.08290862290862289,
+    "pr_auc inappropriate item order": 0.09696068798003456,
+    "pr_auc 3d": 0.887210619547712,
+    "pr_auc misrepresentation": 0.8646496866882168
+   },
+   "SigLIP + OCR box set | real only | seed 42": {
+    "caught": 0.9148351648351648,
+    "Hit@2": 0.8269230769230769,
+    "roc": 0.9775351231047433,
+    "pr_auc truncated axis": 0.4176180108273973,
+    "pr_auc inconsistent tick intervals": 0.42096798077481723,
+    "pr_auc inverted axis": 0.06781847781847783,
+    "pr_auc inappropriate item order": 0.10960360091369707,
+    "pr_auc 3d": 0.8951173317487057,
+    "pr_auc misrepresentation": 0.875260922698067
+   }
+  },
+  "ladder_vs_baselines": {
+   "E8 fine-tuned small CNN from scratch, real charts only": {
+    "caught": 0.5824175824175825,
+    "Hit@2": 0.6263736263736264,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.20330162477290475,
+        "ci95": [
+         -0.3943333521435597,
+         -0.049464142628205074
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.20330162477290475,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.0707766054750096,
+        "ci95": [
+         -0.11749096286559314,
+         -0.01823680701085928
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.0707766054750096,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5596534749379936,
+        "ci95": [
+         0.3625213456284153,
+         0.714205182072829
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.5596534749379936,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.0018257632543975221,
+        "ci95": [
+         -0.04579301898346608,
+         0.04615074455393036
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.0018257632543975221,
+      "verdict": "\u2796 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned small CNN from scratch, synthetic pretraining": {
+    "caught": 0.5357142857142857,
+    "Hit@2": 0.5796703296703297,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.22770733728569023,
+        "ci95": [
+         -0.3613295277161397,
+         -0.0908088235294118
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.22770733728569023,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.11507616795201168,
+        "ci95": [
+         -0.180050958780009,
+         -0.055226009229315816
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.11507616795201168,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.5352477624252081,
+        "ci95": [
+         0.40836379689581465,
+         0.6561820448128791
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.5352477624252081,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": -0.046125325731399595,
+        "ci95": [
+         -0.11129079682446336,
+         0.010746309537538981
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.046125325731399595,
+      "verdict": "\u2796 (1 seed)"
+     }
+    }
+   },
+   "E1 real only: effb0": {
+    "caught": 0.7005494505494505,
+    "Hit@2": 0.771978021978022,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.05958124012091235,
+        "ci95": [
+         -0.145292033538256,
+         0.03162517032082248
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.05958124012091235,
+      "verdict": "\u2796 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.07642164346092813,
+        "ci95": [
+         0.03092770655270657,
+         0.12201397942923364
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.07642164346092813,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.703373859589986,
+        "ci95": [
+         0.6260337549431926,
+         0.7753920530469203
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.703373859589986,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1453724856815402,
+        "ci95": [
+         0.104136700913242,
+         0.1921121505735605
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1453724856815402,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E1 real only: siglip_so400m + clip_l336": {
+    "caught": 0.8791208791208791,
+    "Hit@2": 0.8269230769230769,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.11152515903929372,
+        "ci95": [
+         0.0013013698630136947,
+         0.17994572829131653
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11152515903929372,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.13216846482599037,
+        "ci95": [
+         0.09103273201724534,
+         0.17885792349726778
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.13216846482599037,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.874480258750192,
+        "ci95": [
+         0.7674494885603788,
+         0.9318725330856744
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.874480258750192,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2011193070466024,
+        "ci95": [
+         0.15832413489668162,
+         0.24901719901719904
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2011193070466024,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB0, synthetic pretraining, website-balanced": {
+    "caught": 0.6895604395604396,
+    "Hit@2": 0.7252747252747253,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.05103023137091372,
+        "ci95": [
+         -0.1681818181818182,
+         0.04937037982945259
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.05103023137091372,
+      "verdict": "\u2796 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.03060297874193611,
+        "ci95": [
+         -0.022771213748657367,
+         0.08621994173153018
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": 0.03060297874193611,
+      "verdict": "\u2796 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7119248683399847,
+        "ci95": [
+         0.5999005255255255,
+         0.8091221156971076
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7119248683399847,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.09955382096254818,
+        "ci95": [
+         0.04582432432432431,
+         0.1512314374814375
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.09955382096254818,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB3 300 px, synthetic pretraining, website-balanced": {
+    "caught": 0.717032967032967,
+    "Hit@2": 0.7802197802197802,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.06193510543821276,
+        "ci95": [
+         -0.18865014185456175,
+         0.0767101459748518
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.06193510543821276,
+      "verdict": "\u2796 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08637082132618787,
+        "ci95": [
+         0.03378571428571432,
+         0.14245789716809035
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08637082132618787,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7010199942726856,
+        "ci95": [
+         0.585192651329015,
+         0.8354459366391185
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7010199942726856,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15532166354679997,
+        "ci95": [
+         0.10540296495956873,
+         0.20900011802659538
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15532166354679997,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB0, ImageNet start": {
+    "caught": 0.7692307692307693,
+    "Hit@2": 0.7774725274725275,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.0028646617331069333,
+        "ci95": [
+         -0.08888326780758556,
+         0.06577235039653931
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": 0.0028646617331069333,
+      "verdict": "\u2796 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08221714162429604,
+        "ci95": [
+         0.03402063770355404,
+         0.12888741524359615
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08221714162429604,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7658197614440053,
+        "ci95": [
+         0.6881559634415761,
+         0.8235310766231819
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7658197614440053,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15116798384490812,
+        "ci95": [
+         0.10238256130790187,
+         0.19602122015915113
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15116798384490812,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E8 fine-tuned EfficientNetB0, synthetic pretraining": {
+    "caught": 0.7417582417582418,
+    "Hit@2": 0.7774725274725275,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.029884214490995854,
+        "ci95": [
+         -0.1523578811369509,
+         0.06666666666666665
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.029884214490995854,
+      "verdict": "\u2796 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.08210579863090339,
+        "ci95": [
+         0.031859793655682186,
+         0.13732972910574107
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.08210579863090339,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.7330708852199026,
+        "ci95": [
+         0.6161047882822076,
+         0.8335962387848381
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.7330708852199026,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15105664085151546,
+        "ci95": [
+         0.1067839686460594,
+         0.20054830287206268
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15105664085151546,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E14a curated labels (near-duplicates merged)": {
+    "caught": 0.8846153846153846,
+    "Hit@2": 0.8269230769230769,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.11514028752321752,
+        "ci95": [
+         0.01192459525709724,
+         0.18222086648983196
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11514028752321752,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.13216846482599037,
+        "ci95": [
+         0.09103273201724534,
+         0.17885792349726778
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.13216846482599037,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8780953872341161,
+        "ci95": [
+         0.7852782392026578,
+         0.9325735294117647
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8780953872341161,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2011193070466024,
+        "ci95": [
+         0.15832413489668162,
+         0.24901719901719904
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2011193070466024,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E14b curated labels + likely mislabelled left out": {
+    "caught": 0.8653846153846154,
+    "Hit@2": 0.8241758241758241,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.10697939500670425,
+        "ci95": [
+         0.012084093290387638,
+         0.1795682305619795
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.10697939500670425,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.12989171084710804,
+        "ci95": [
+         0.08827892154615073,
+         0.17607287043885594
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.12989171084710804,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8699344947176026,
+        "ci95": [
+         0.7870506434205065,
+         0.9269662921348315
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8699344947176026,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.1988425530677201,
+        "ci95": [
+         0.15636816950173116,
+         0.24666874221668744
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.1988425530677201,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E17 LLM zero-shot (Claude Haiku 5.5, no training)": {
+    "caught": 0.5604395604395604,
+    "Hit@2": 0.8461538461538461,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": -0.2656235075114219,
+        "ci95": [
+         -0.496680216802168,
+         -0.10774051490514908
+        ],
+        "beats": false
+       }
+      ],
+      "mean_diff": -0.2656235075114219,
+      "verdict": "\ud83d\udd3b (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.15147645721533834,
+        "ci95": [
+         0.10238049631805218,
+         0.19422814207650277
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15147645721533834,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.4973315921994764,
+        "ci95": [
+         0.2761270491803279,
+         0.6464962536895482
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.4973315921994764,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2204272994359505,
+        "ci95": [
+         0.1746132428046039,
+         0.2624168853541127
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2204272994359505,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E18 image embedding + LLM chart facts": {
+    "caught": 0.9093406593406593,
+    "Hit@2": 0.8983516483516484,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.15584249804508968,
+        "ci95": [
+         0.09508466514459663,
+         0.21038413048617124
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15584249804508968,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.2028377212666849,
+        "ci95": [
+         0.15425950508991698,
+         0.2560430675632404
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.2028377212666849,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9187975977559879,
+        "ci95": [
+         0.8710080645161291,
+         0.965801282051282
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9187975977559879,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.271788563487297,
+        "ci95": [
+         0.22192460388425908,
+         0.32054063360881535
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.271788563487297,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E15 stacked: E14b | E8": {
+    "caught": 0.8846153846153846,
+    "Hit@2": 0.8681318681318682,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.11971101343774677,
+        "ci95": [
+         0.03655396763610075,
+         0.18366302709123294
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.11971101343774677,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.17281684626482335,
+        "ci95": [
+         0.12784032091097305,
+         0.2201872154228695
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.17281684626482335,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.8826661131486452,
+        "ci95": [
+         0.8155293411514843,
+         0.9272896553120002
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.8826661131486452,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.24176768848543542,
+        "ci95": [
+         0.1986263105674683,
+         0.28668025953313037
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.24176768848543542,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   },
+   "E19 stacked with the LLM: E14b | E8 | E17 | E18": {
+    "caught": 0.9203296703296703,
+    "Hit@2": 0.9148351648351648,
+    "website only": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.15727316483723844,
+        "ci95": [
+         0.10168856583729384,
+         0.20540168539325843
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.15727316483723844,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.218548388438218,
+        "ci95": [
+         0.16609903186302824,
+         0.2714656742418244
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.218548388438218,
+      "verdict": "\u2705 (1 seed)"
+     }
+    },
+    "dummy": {
+     "caught": {
+      "seeds": [
+       {
+        "diff": 0.9202282645481368,
+        "ci95": [
+         0.8804295889762498,
+         0.9519055801138427
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.9202282645481368,
+      "verdict": "\u2705 (1 seed)"
+     },
+     "Hit@2": {
+      "seeds": [
+       {
+        "diff": 0.28749923065883004,
+        "ci95": [
+         0.23967558558626345,
+         0.33692172345721394
+        ],
+        "beats": true
+       }
+      ],
+      "mean_diff": 0.28749923065883004,
+      "verdict": "\u2705 (1 seed)"
+     }
+    }
+   }
+  }
+ }
+}

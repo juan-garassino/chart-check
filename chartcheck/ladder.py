@@ -18,7 +18,7 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from chartcheck.ml_logic.data import DATA, LABELS, ROOT
+from chartcheck.ml_logic.data import ALL_LABELS, DATA, LABELS, ROOT
 from chartcheck.ml_logic.metrics import COMPARE, TARGETS, bootstrap_ci, evaluate, paired_diff_ci, selection_score, thresholds
 
 SEED = 42
@@ -233,9 +233,9 @@ def reviewed_labels(df: pd.DataFrame, track: str) -> pd.DataFrame | None:
         if not m.any():
             continue
         new = [x for x in str(r.new_labels).split(";") if x and x != "nan"]
-        for lab in LABELS:
+        for lab in ALL_LABELS:
             out.loc[m, lab] = int(lab in new) if r.decision == "relabel" else max(int(out.loc[m, lab].iloc[0]), int(lab in new))
-        out.loc[m, "misleading"] = int(out.loc[m, LABELS].to_numpy().any())
+        out.loc[m, "misleading"] = int(out.loc[m, ALL_LABELS].to_numpy().any())
     return out
 
 
@@ -253,7 +253,7 @@ def haiku(df: pd.DataFrame) -> tuple[np.ndarray, np.ndarray] | None:
     types = ["bar", "line", "pie", "scatter", "map", "area", "table", "other"]
     starts = ["yes", "no", "no_value_axis", "unclear"]
     pies = ["yes", "no", "not_a_pie", "unclear"]
-    F = np.zeros((len(df), len(types) + len(starts) + len(pies) + 7 + len(LABELS)), np.float32)
+    F = np.zeros((len(df), len(types) + len(starts) + len(pies) + 7 + len(ALL_LABELS)), np.float32)
     P = np.full((len(df), len(TARGETS)), 0.5, np.float32)
     for i, k in enumerate(df.key):
         a = ans.get(k)
@@ -263,7 +263,7 @@ def haiku(df: pd.DataFrame) -> tuple[np.ndarray, np.ndarray] | None:
         row = [a["chart_type"] == t for t in types] + [a["y_axis_starts_at_zero"] == t for t in starts] + \
               [a["pie_parts_sum_to_100"] == t for t in pies] + \
               [a["is_3d"], a["has_two_y_axes"], a["y_axis_inverted"], a["uneven_tick_intervals"], np.log1p(max(0, a["number_of_categories"])),
-               a["misleading"], conf] + [lab in a["issues"] for lab in LABELS]
+               a["misleading"], conf] + [lab in a["issues"] for lab in ALL_LABELS]  # features: all 12
         F[i] = np.asarray(row, np.float32)
         P[i, 0] = 0.5 * conf + 0.5 * float(a["misleading"])
         P[i, 1:] = [0.6 + 0.4 * conf if lab in a["issues"] else 0.1 * conf for lab in LABELS]
@@ -338,6 +338,7 @@ def main() -> None:
     broken_file = DATA / "curation" / "broken.csv"
     broken = set(pd.read_csv(broken_file).key) if broken_file.exists() else set()
     version = os.getenv("DATA_VERSION", "v1")
+    tag = f"_{os.environ['RUN_TAG']}" if os.getenv("RUN_TAG") else ""  # e.g. _drop3: never overwrite the 12-label reports
     if version != "v1":  # curated datasets (v2, v3): training labels curated, broken images out of training
         cur = pd.read_parquet(DATA / f"charts_{version}.parquet").reset_index(drop=True)
         assert (cur.key.to_numpy() == df.key.to_numpy()).all()
@@ -443,7 +444,9 @@ def main() -> None:
         for f_oof in sorted(ft.glob(f"oof_{track}_*.npy")):
             variant = f_oof.stem.removeprefix(f"oof_{track}_")
             f_te = ft / f"test_{track}_{variant}.npy"
-            if f_te.exists():  # align by row: charts excluded later (broken images) are simply skipped
+            if f_te.exists() and np.load(f_oof).shape[1] != len(TARGETS):  # e.g. 12-label outputs in a DROP_LABELS run
+                log.warning("skip %s: %d columns, this run has %d targets (retrain it with the same DROP_LABELS)", f_oof.name, np.load(f_oof).shape[1], len(TARGETS))
+            elif f_te.exists():  # align by row: charts excluded later (broken images) are simply skipped
                 pos_tr = pd.Series(np.arange(len(np.load(ft / f"rows_{track}_train.npy"))), index=np.load(ft / f"rows_{track}_train.npy"))
                 pos_te = pd.Series(np.arange(len(np.load(ft / f"rows_{track}_test.npy"))), index=np.load(ft / f"rows_{track}_test.npy"))
                 record(f"E8 fine-tuned {names_ft.get(variant, variant)}", np.load(f_oof)[pos_tr.loc[tr.index].to_numpy()],
@@ -505,7 +508,7 @@ def main() -> None:
                 tested[name] = ev
         # test predictions of every story rung, for paired comparisons across data versions (chartcheck.compare)
         joblib.dump({"keys": te.key.to_numpy(), "rungs": {n: (preds[n][1], preds[n][2]) for n in tested}},
-                    ROOT / "reports" / f"preds_{version}_{track}.joblib")
+                    ROOT / "reports" / f"preds_{version}{tag}_{track}.joblib")
         # is the chosen model above the baselines? Paired bootstrap on the same charts, CV (out-of-fold) and test.
         versus = {}
         for model in dict.fromkeys([chosen, chosen_inside]):
@@ -518,13 +521,13 @@ def main() -> None:
         rep["tracks"].setdefault(track, {})
         rep["tracks"][track] = {"versus_baselines": versus, "train_charts": len(tr), "test_charts": len(te), "cv": R, "chosen": chosen, "chosen_inside_website": chosen_inside, "test": tested,
                                 "leave_one_website_out": leave_one_website_out(df, E, track)}
-        if track == "t1":
+        if track == "t1" and not tag:  # the API's heads: only from the 12-label run
             joblib.dump({"encoders": names, "chosen": chosen, "thresholds": preds[best_e1][2]}, ROOT / "models" / "heads_meta.joblib") if (ROOT / "models").exists() else None
     rep["seconds"] = time.perf_counter() - t0
     rep["scored_at"] = datetime.now(timezone.utc).isoformat()
     (ROOT / "reports").mkdir(exist_ok=True)
     rep["data_version"] = version
-    (ROOT / "reports" / os.getenv("LADDER_OUT", f"ladder_{version}.json")).write_text(json.dumps(rep, indent=1, default=float))
+    (ROOT / "reports" / os.getenv("LADDER_OUT", f"ladder_{version}{tag}.json")).write_text(json.dumps(rep, indent=1, default=float))
     log.info("done in %.0f s", rep["seconds"])
 
 

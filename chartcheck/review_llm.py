@@ -24,7 +24,8 @@ import anthropic
 import numpy as np
 import pandas as pd
 
-from chartcheck.ml_logic.data import DATA, LABELS
+from chartcheck.ml_logic.data import DATA
+from chartcheck.ml_logic.data import ALL_LABELS as LABELS
 from chartcheck.vlm import SYSTEM as DEFINITIONS
 
 MODEL = "claude-sonnet-5-5"

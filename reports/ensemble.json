@@ -1,0 +1,136 @@
+{
+ "t1": {
+  "test": {
+   "SigLIP real only, seed 42": {
+    "caught": 0.8965277777777778,
+    "Hit@2": 0.8104166666666667
+   },
+   "SigLIP real only, seed 7": {
+    "caught": 0.8763888888888889,
+    "Hit@2": 0.8215277777777777
+   },
+   "SigLIP real only, 2 seeds averaged": {
+    "caught": 0.8965277777777778,
+    "Hit@2": 0.84375
+   },
+   "SigLIP synthetic \u2192 real, 2 seeds averaged": {
+    "caught": 0.89375,
+    "Hit@2": 0.86875
+   },
+   "SigLIP 4 networks averaged (real only \u00d72 + synthetic \u2192 real \u00d72)": {
+    "caught": 0.9152777777777777,
+    "Hit@2": 0.8833333333333333
+   },
+   "SigLIP \u00d72 + EfficientNetB0 \u00d72 averaged": {
+    "caught": 0.8847222222222222,
+    "Hit@2": 0.8381944444444445
+   }
+  },
+  "paired": {
+   "SigLIP 4 networks averaged (real only \u00d72 + synthetic \u2192 real \u00d72) \u2212 seed 42": {
+    "caught": {
+     "diff": 0.01893774427409897,
+     "ci95": [
+      0.003097762844847982,
+      0.03800534030874195
+     ],
+     "beats": true
+    },
+    "Hit@2": {
+     "diff": 0.07230816756536361,
+     "ci95": [
+      0.05485378587016902,
+      0.09141069513303705
+     ],
+     "beats": true
+    }
+   },
+   "SigLIP 4 networks averaged (real only \u00d72 + synthetic \u2192 real \u00d72) \u2212 seed 7": {
+    "caught": {
+     "diff": 0.0336217567297265,
+     "ci95": [
+      0.015725972120322822,
+      0.05575018848595418
+     ],
+     "beats": true
+    },
+    "Hit@2": {
+     "diff": 0.06202235512980426,
+     "ci95": [
+      0.04610458850209355,
+      0.078934146766097
+     ],
+     "beats": true
+    }
+   }
+  },
+  "test_charts": 2073
+ },
+ "t2": {
+  "test": {
+   "SigLIP real only, seed 42": {
+    "caught": 0.9285714285714286,
+    "Hit@2": 0.8379120879120879
+   },
+   "SigLIP real only, seed 7": {
+    "caught": 0.9010989010989011,
+    "Hit@2": 0.8351648351648352
+   },
+   "SigLIP real only, 2 seeds averaged": {
+    "caught": 0.9230769230769231,
+    "Hit@2": 0.8818681318681318
+   },
+   "SigLIP synthetic \u2192 real, 2 seeds averaged": {
+    "caught": 0.9423076923076923,
+    "Hit@2": 0.9175824175824175
+   },
+   "SigLIP 4 networks averaged (real only \u00d72 + synthetic \u2192 real \u00d72)": {
+    "caught": 0.9395604395604396,
+    "Hit@2": 0.9120879120879121
+   },
+   "SigLIP \u00d72 + EfficientNetB0 \u00d72 averaged": {
+    "caught": 0.8983516483516484,
+    "Hit@2": 0.8681318681318682
+   }
+  },
+  "paired": {
+   "SigLIP 4 networks averaged (real only \u00d72 + synthetic \u2192 real \u00d72) \u2212 seed 42": {
+    "caught": {
+     "diff": 0.014447102781686871,
+     "ci95": [
+      -0.015049007889074865,
+      0.05488711540896427
+     ],
+     "beats": false
+    },
+    "Hit@2": {
+     "diff": 0.07307591018557066,
+     "ci95": [
+      0.04217566965705921,
+      0.10228296703296699
+     ],
+     "beats": true
+    }
+   },
+   "SigLIP 4 networks averaged (real only \u00d72 + synthetic \u2192 real \u00d72) \u2212 seed 7": {
+    "caught": {
+     "diff": 0.03698765221550368,
+     "ci95": [
+      0.002644619422572175,
+      0.07358005167498217
+     ],
+     "beats": true
+    },
+    "Hit@2": {
+     "diff": 0.07625270410610907,
+     "ci95": [
+      0.04682047584715214,
+      0.10999371701432517
+     ],
+     "beats": true
+    }
+   }
+  },
+  "test_charts": 522
+ }
+}
