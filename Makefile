@@ -1,5 +1,5 @@
 .PHONY: help data prepare gpu-embed gpu-finetune pull ladder api app test
-RUNPOD = cd ../runpod && uv run python launch.py start --data charts.tar --pip "keras-hub==0.33.0 keras==3.15.1 pandas pyarrow pillow" --budget 2700 --disk 40
+RUNPOD = cd runpod && uv run python launch.py start --data charts.tar --pip "keras-hub==0.33.0 keras==3.15.1 pandas pyarrow pillow" --budget 2700 --disk 40
 help:
 	@echo "data | prepare | gpu-embed | gpu-finetune (RunPod) | pull RUN=<id> | ladder | api | app | test"
 data:
