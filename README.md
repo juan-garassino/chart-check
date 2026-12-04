@@ -125,8 +125,8 @@ scratch, EfficientNetB0 and SigLIP, seeds 42 and 7.
 | models × recipes, paired against the website shortcut | `reports/setups.md` (`chartcheck.compare_setups`) |
 | learning curve: 526 → 2,077 real charts, the same 510 test charts | `reports/curve.md` (`chartcheck.curve`) |
 | averaging trained SigLIPs (4 networks: 91.5% / 94% caught) | `reports/ensemble.md` (`chartcheck.ensemble`) |
-| real vs synthetic in embedding space (UMAP 2D/3D, AUC 1.00) | `reports/domain_gap.{html,png}` (`chartcheck.domain_gap`) |
-| deck: data, models, curve, real vs synthetic, conclusion | `slides/same-data.html` |
+| real vs synthetic in embedding space (UMAP 2D/3D, AUC 1.00) + statistics: PCA explained variance, MMD permutation test, KS per PC, the same tests on two halves of the real charts | `reports/domain_gap.{html,png,json}`, `reports/domain_gap_stats.png` (`chartcheck.domain_gap`) |
+| deck: data, models, curve, real vs synthetic (map + statistics), conclusion | `slides/chart-check.html` (the earlier combined deck: `slides/same-data.html`) |
 
 **Data for teams:** `chartcheck.build_arrow` writes Hugging Face Arrow datasets with every split ready
 (`real/`: track 1, track 2, learning curve · `synth_13855/` · `synth_all/` 57,665 charts); `chartcheck.arrow_to_files`
@@ -147,7 +147,7 @@ make data        # real images (Wayback fallback) + synthetic sample → data/
 make prepare     # standardise images, near-duplicate groups, splits → data/charts.parquet
 make gpu-embed   # RunPod: EfficientNetB0/B3, CLIP B/32 + L/14-336, SigLIP → data/emb/ (pull with make pull RUN=…)
 make gpu-finetune  # RunPod: fine-tuned CNNs (PRESET, SIZE, BALANCE, VARIANTS, CURATED env vars) → data/ft*/
-../runpod/run_siglip.sh  # SigLIP so400m fine-tuned (t2; run_siglip_t1.sh for t1) → data/ft_next/
+runpod/run_siglip.sh  # SigLIP so400m fine-tuned (t2; run_siglip_t1.sh for t1) → data/ft_next/
 uv run python -m chartcheck.next_steps                # E20-E27 → reports/next_steps.json
 uv run python -m chartcheck.vlm                       # Claude Haiku reads every real chart (~$0.75)
 uv run python -m chartcheck.curate                    # dataset v2 from data/curation/
@@ -165,7 +165,7 @@ the RunPod run, thresholds from CV), not the final stack: Grad-CAM needs a CNN, 
 large encoders per request. Serving the stack (encoders + one Haiku call, ~$0.0003 per chart) is the next step.
 
 The Anthropic key comes from the shell (`ANTHROPIC_API_KEY`), never from a file in this folder. RunPod pods
-self-terminate and are watched with a deadline (`../runpod/launch.py watch`).
+self-terminate and are watched with a deadline (`runpod/launch.py watch`).
 
 ## Files
 
