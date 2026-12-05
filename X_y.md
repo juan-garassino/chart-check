@@ -25,7 +25,7 @@ never used for any choice.
 
 **Does adding real charts help?** (learning curve) One test for every point: the 510 charts in both tests, minus
 near-duplicates of any training chart. Training: the paper's 526 charts ("just drop the moved ones"), then + 500,
-+ 1,000, + all 1,553 charts that track 2 moved out of the paper's test ("add them").
++ 1,000, + all 1,551 charts that track 2 moved out of the paper's test ("add them").
 
 ## Preprocessing: the same for every model
 1. **Once, for every image** (`ml_logic/data.py`): RGB, transparency → white, padded to a white square (never

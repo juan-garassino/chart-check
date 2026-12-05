@@ -159,10 +159,10 @@ table.mini th { font-family:'Space Grotesk'; font-weight:600; border-bottom:3px 
 <table class="mini">
 <tr><th>data</th><th>training</th><th>test</th></tr>
 <tr><td>Track 1: the paper's split</td><td>526 real</td><td>2,073 real</td></tr>
-<tr><td>Track 2: + 1,553 test charts moved to training</td><td>2,077 real</td><td>522 real</td></tr>
+<tr><td>Track 2: + 1,551 test charts moved to training</td><td>2,077 real</td><td>522 real</td></tr>
 <tr><td>Synthetic sample</td><td>11,997</td><td>never</td></tr>
 </table>
-<p class="small">Near-duplicates stay on one side. Augmentation only on synthetic charts (JPEG, blur, colour), never flips.</p>
+<p class="small">Track 2 keeps near-duplicates on one side (the paper's split shares 10 groups between training and test). Augmentation only on synthetic charts (JPEG, blur, colour), never flips.</p>
 </div>
 </div>
 <p class="explain">Every model gets the same images and the same preprocessing. Only the size and the pixel scale change, because each pretrained model expects its own.</p>
